@@ -1,155 +1,128 @@
 [
   {
-    "title": "To Think or Not to Think: AI tools and the loss of engineering fundamentals",
-    "url": "https://ristonthomas.com/essays/to_think_or_not_to_think/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50675401",
-    "source": "ristonthomas.com",
-    "date": "2026-11-28T07:03:08Z",
-    "timestamp": 1795849388,
+    "title": "Language Modeling Is Compression [pdf]",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681474",
+    "source": "proceedings.iclr.cc",
+    "date": "2026-11-28T20:03:12Z",
+    "timestamp": 1795896192,
     "category": "Machine Learning"
   },
   {
-    "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-    "discussion_url": "https://news.ycombinator.com/item?id=50675303",
+    "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
+    "url": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681379",
+    "source": "griffinproduct.co",
+    "date": "2026-11-28T19:52:40Z",
+    "timestamp": 1795895560,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: A Forum for AI Agents",
+    "url": "https://github.com/GyanmargGuru/gunik-talk",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680968",
+    "source": "github.com",
+    "date": "2026-11-28T19:08:09Z",
+    "timestamp": 1795892889,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
+    "url": "https://news.ycombinator.com/item?id=50680919",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680919",
+    "source": "news.ycombinator.com",
+    "date": "2026-11-28T19:03:21Z",
+    "timestamp": 1795892601,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+    "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680578",
+    "source": "wsj.com",
+    "date": "2026-11-28T18:35:21Z",
+    "timestamp": 1795890921,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI agents are coming for big business",
+    "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680342",
+    "source": "ft.com",
+    "date": "2026-11-28T18:11:35Z",
+    "timestamp": 1795889495,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680097",
+    "source": "simonwillison.net",
+    "date": "2026-11-28T17:46:08Z",
+    "timestamp": 1795887968,
+    "category": "Computer Vision"
+  },
+  {
+    "title": "Zml/Llmd Supports Inkling 2 Mini, Hy4 Flash, and EmbeddingGemma2",
+    "url": "https://zml.ai/posts/llmd-2026.11.4/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679592",
+    "source": "zml.ai",
+    "date": "2026-11-28T16:59:35Z",
+    "timestamp": 1795885175,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI chatbots often notice when teens need help but don't always act on it",
+    "url": "https://www.vals.ai/blogs/teen-chatbot-reasoning-traces",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679554",
+    "source": "vals.ai",
+    "date": "2026-11-28T16:54:48Z",
+    "timestamp": 1795884888,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679282",
     "source": "theguardian.com",
-    "date": "2026-11-28T06:43:19Z",
-    "timestamp": 1795848199,
+    "date": "2026-11-28T16:34:36Z",
+    "timestamp": 1795883676,
     "category": "Machine Learning"
   },
   {
-    "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI",
-    "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50675139",
-    "source": "thenewstack.io",
-    "date": "2026-11-28T06:01:54Z",
-    "timestamp": 1795845714,
+    "title": "Ask HN: How can humans prove to AI that we are conscious?",
+    "url": "https://news.ycombinator.com/item?id=50679123",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679123",
+    "source": "news.ycombinator.com",
+    "date": "2026-11-28T16:19:53Z",
+    "timestamp": 1795882793,
     "category": "Machine Learning"
   },
   {
-    "title": "Google adding official Google AI plan support to Pi coding agent",
-    "url": "https://github.com/earendil-works/pi/pull/12614",
-    "discussion_url": "https://news.ycombinator.com/item?id=50675069",
+    "title": "If AI takes every job who will buy things?",
+    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679023",
+    "source": "coryalthoff.com",
+    "date": "2026-11-28T16:09:11Z",
+    "timestamp": 1795882151,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Tiny Robots Deliver Treatments to the Brain",
+    "url": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain",
+    "discussion_url": "https://news.ycombinator.com/item?id=50678971",
+    "source": "caltech.edu",
+    "date": "2026-11-28T16:03:47Z",
+    "timestamp": 1795881827,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+    "url": "https://github.com/Ri4dH/ramgod",
+    "discussion_url": "https://news.ycombinator.com/item?id=50678956",
     "source": "github.com",
-    "date": "2026-11-28T05:42:49Z",
-    "timestamp": 1795844569,
+    "date": "2026-11-28T16:02:11Z",
+    "timestamp": 1795881731,
     "category": "Machine Learning"
-  },
-  {
-    "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
-    "url": "https://twitter.com/superalesha/status/2125682626056839259",
-    "discussion_url": "https://news.ycombinator.com/item?id=50675022",
-    "source": "twitter.com",
-    "date": "2026-11-28T05:30:51Z",
-    "timestamp": 1795843851,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: WikiVectors – makes any LLM smarter",
-    "url": "https://wikivectors.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674887",
-    "source": "wikivectors.com",
-    "date": "2026-11-28T05:06:05Z",
-    "timestamp": 1795842365,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "What It Takes to Let AI Agents Work While You Walk Away",
-    "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674708",
-    "source": "ivankahl.com",
-    "date": "2026-11-28T04:32:38Z",
-    "timestamp": 1795840358,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "What Happens When AI Aligns Itself?",
-    "url": "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674692",
-    "source": "rameznaam.com",
-    "date": "2026-11-28T04:29:03Z",
-    "timestamp": 1795840143,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Intel Razor Lake-AX May Pack 52 CPU Cores and 192 GB of Memory",
-    "url": "https://vgtimes.com/tech-and-hardware/176003-intel-razor-lake-ax-may-pack-52-cpu-cores-and-192-gb-of-memory.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674601",
-    "source": "vgtimes.com",
-    "date": "2026-11-28T04:12:18Z",
-    "timestamp": 1795839138,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "AI micro dramas turn China's entertainment industry on its head",
-    "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674540",
-    "source": "abc.net.au",
-    "date": "2026-11-28T04:01:59Z",
-    "timestamp": 1795838519,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Estimating LLM decode speed and the price of a token per second",
-    "url": "https://wanabai.com/build-finder/paper.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674533",
-    "source": "wanabai.com",
-    "date": "2026-11-28T04:01:14Z",
-    "timestamp": 1795838474,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Llm.asm – Pure x86-64 Assembly for LLM Inference and Training",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674381",
-    "source": "github.com",
-    "date": "2026-11-28T03:39:41Z",
-    "timestamp": 1795837181,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Frontier models need only one text to unmask its human or AI author",
-    "url": "https://arxiv.org/abs/2611.26216",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674338",
-    "source": "arxiv.org",
-    "date": "2026-11-28T03:32:57Z",
-    "timestamp": 1795836777,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Turkish wedding party receives Nvidia RTX 5090, RAM, and CPU as wedding gifts",
-    "url": "https://www.tomshardware.com/pc-components/ddr5/turkish-wedding-party-receive-rtx-5090-ram-and-intel-cpu-wedding-gifts-a-turkish-tech-delight-for-the-ai-age",
-    "discussion_url": "https://news.ycombinator.com/item?id=50674108",
-    "source": "tomshardware.com",
-    "date": "2026-11-28T03:05:27Z",
-    "timestamp": 1795835127,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "GTA 6 Recompiled for WebGPU",
-    "url": "https://grandtheftgta.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50673912",
-    "source": "grandtheftgta.com",
-    "date": "2026-11-28T02:40:16Z",
-    "timestamp": 1795833616,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "A shallow dive into open-source chip design",
-    "url": "https://vitalik.eth.limo/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50672344",
-    "source": "vitalik.eth.limo",
-    "date": "2026-11-27T22:33:18Z",
-    "timestamp": 1795818798,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
-    "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
-    "discussion_url": "https://news.ycombinator.com/item?id=50671606",
-    "source": "newsletter.semianalysis.com",
-    "date": "2026-11-27T21:02:13Z",
-    "timestamp": 1795813333,
-    "category": "Computer Architecture"
   }
 ]
