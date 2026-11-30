@@ -1,164 +1,164 @@
 [
   {
-    "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-    "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
-    "discussion_url": "https://news.ycombinator.com/item?id=50691796",
-    "source": "wsj.com",
-    "date": "2026-11-29T20:31:02Z",
-    "timestamp": 1795984262,
+    "title": "'I told it to never call me again': AI bots wreak havoc with restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "discussion_url": "https://news.ycombinator.com/item?id=50697044",
+    "source": "theguardian.com",
+    "date": "2026-11-30T08:03:21Z",
+    "timestamp": 1796025801,
     "category": "Machine Learning"
   },
   {
-    "title": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
-    "url": "https://www.quantable.com/analytics/how-much-agentic-traffic/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50691666",
-    "source": "quantable.com",
-    "date": "2026-11-29T20:15:17Z",
-    "timestamp": 1795983317,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
-    "url": "https://github.com/onlychaos420/Evolve-guardian",
-    "discussion_url": "https://news.ycombinator.com/item?id=50691099",
-    "source": "github.com",
-    "date": "2026-11-29T19:15:18Z",
-    "timestamp": 1795979718,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Why Can Language Models Think?",
-    "url": "https://jichu4n.com/posts/why-can-language-models-think/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50691067",
-    "source": "jichu4n.com",
-    "date": "2026-11-29T19:12:23Z",
-    "timestamp": 1795979543,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "College Board says hackers likely used AI to access student accounts",
-    "url": "https://text.npr.org/nx-s1-6057155",
-    "discussion_url": "https://news.ycombinator.com/item?id=50691010",
-    "source": "text.npr.org",
-    "date": "2026-11-29T19:05:46Z",
-    "timestamp": 1795979146,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
-    "url": "https://ntlddata.com/applications/applicant/vercel-inc",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690834",
-    "source": "ntlddata.com",
-    "date": "2026-11-29T18:49:21Z",
-    "timestamp": 1795978161,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Flat fee inference limited by speed, not tokens",
-    "url": "https://wideband.dev/app?promo=HACKERNEWS",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690687",
-    "source": "wideband.dev",
-    "date": "2026-11-29T18:35:17Z",
-    "timestamp": 1795977317,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "China's AI Models Face Their Darkest Hour",
-    "url": "https://www.baiguan.news/p/chinas-ai-models-face-their-darkest",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690385",
-    "source": "baiguan.news",
-    "date": "2026-11-29T18:01:50Z",
-    "timestamp": 1795975310,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
-    "url": "https://github.com/policygate-ai/evidence-verifier",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690382",
-    "source": "github.com",
-    "date": "2026-11-29T18:01:44Z",
-    "timestamp": 1795975304,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Does AI Help Cyber Attackers or Defenders?",
-    "url": "https://arxiv.org/abs/2610.06584",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690339",
-    "source": "arxiv.org",
-    "date": "2026-11-29T17:56:47Z",
-    "timestamp": 1795975007,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The National Security Case for Public AI (2024) [pdf]",
-    "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2024/09/27201409/VPA-Paper-National-Security-Case-for-AI.pdf",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690215",
-    "source": "cdn.vanderbilt.edu",
-    "date": "2026-11-29T17:43:37Z",
-    "timestamp": 1795974217,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI boom leaves network operators waiting up to 18 months for kit",
-    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
-    "discussion_url": "https://news.ycombinator.com/item?id=50690163",
-    "source": "theregister.com",
-    "date": "2026-11-29T17:38:19Z",
-    "timestamp": 1795973899,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Teaching an M4 CPU to Tell Stories with XOR, Popcount and SDOT",
-    "url": "https://dnhkng.github.io/posts/m4-tinystories/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50689861",
-    "source": "dnhkng.github.io",
-    "date": "2026-11-29T17:08:00Z",
-    "timestamp": 1795972080,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
-    "url": "https://www.youtube.com/watch?v=oHVWdP_qSEE",
-    "discussion_url": "https://news.ycombinator.com/item?id=50689742",
-    "source": "youtube.com",
-    "date": "2026-11-29T16:56:31Z",
-    "timestamp": 1795971391,
+    "title": "SK Telecom to roll out standalone 5G for robots, factories",
+    "url": "https://www.techinasia.com/news/sk-telecom-roll-standalone-5g-robots-factories",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696827",
+    "source": "techinasia.com",
+    "date": "2026-11-30T07:35:42Z",
+    "timestamp": 1796024142,
     "category": "Physical AI"
   },
   {
-    "title": "Gigabyte GPU stutters traced to RGB lighting software",
-    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
-    "discussion_url": "https://news.ycombinator.com/item?id=50689520",
-    "source": "tomshardware.com",
-    "date": "2026-11-29T16:37:00Z",
-    "timestamp": 1795970220,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
-    "url": "https://github.com/MrRetslav/veltra-public",
-    "discussion_url": "https://news.ycombinator.com/item?id=50689488",
+    "title": "Crawling individual hiring posts on X/LinkedIn with BERT instead of an LLM",
+    "url": "https://github.com/samyak112/Good-Job",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696758",
     "source": "github.com",
-    "date": "2026-11-29T16:34:40Z",
-    "timestamp": 1795970080,
+    "date": "2026-11-30T07:28:31Z",
+    "timestamp": 1796023711,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Rumors that one of the frontier AI labs cracked 2048-bit RSA",
+    "url": "https://twitter.com/franzbruckhoff/status/2126472666718613584",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696721",
+    "source": "twitter.com",
+    "date": "2026-11-30T07:21:32Z",
+    "timestamp": 1796023292,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation",
+    "url": "https://github.com/next-edge-ai-ishihara/cpu-eval",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696698",
+    "source": "github.com",
+    "date": "2026-11-30T07:17:38Z",
+    "timestamp": 1796023058,
     "category": "Computer Architecture"
   },
   {
-    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50689270",
-    "source": "simonwillison.net",
-    "date": "2026-11-29T16:12:12Z",
-    "timestamp": 1795968732,
-    "category": "Computer Vision"
+    "title": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
+    "url": "https://mingent.org/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696223",
+    "source": "mingent.org",
+    "date": "2026-11-30T05:55:21Z",
+    "timestamp": 1796018121,
+    "category": "Machine Learning"
   },
   {
-    "title": "ETH robot hiked 10 km down from the Matterhorn alone",
-    "url": "https://roboticsweekly.news/stories/eth-anymal-matterhorn-autonomous-hike-vlm-risk-map",
-    "discussion_url": "https://news.ycombinator.com/item?id=50688233",
-    "source": "roboticsweekly.news",
-    "date": "2026-11-29T14:30:51Z",
-    "timestamp": 1795962651,
+    "title": "Acorn – earn money running AI jobs on your Mac",
+    "url": "https://acorncompute.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696159",
+    "source": "acorncompute.com",
+    "date": "2026-11-30T05:48:00Z",
+    "timestamp": 1796017680,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "TrenTorch: Learn machine learning by building it",
+    "url": "https://trentorch.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50696035",
+    "source": "trentorch.com",
+    "date": "2026-11-30T05:25:11Z",
+    "timestamp": 1796016311,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "I built a open source firewall for AI agents because prompts aren't security",
+    "url": "https://quaspar.com/technologies/charavyuha",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695919",
+    "source": "quaspar.com",
+    "date": "2026-11-30T05:03:18Z",
+    "timestamp": 1796014998,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+    "url": "https://news.ycombinator.com/item?id=50695664",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695664",
+    "source": "news.ycombinator.com",
+    "date": "2026-11-30T04:12:57Z",
+    "timestamp": 1796011977,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What does the future of AI look like?",
+    "url": "https://news.ycombinator.com/item?id=50695640",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695640",
+    "source": "news.ycombinator.com",
+    "date": "2026-11-30T04:08:09Z",
+    "timestamp": 1796011689,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Is AI making you gain weight?",
+    "url": "https://news.ycombinator.com/item?id=50695592",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695592",
+    "source": "news.ycombinator.com",
+    "date": "2026-11-30T03:59:57Z",
+    "timestamp": 1796011197,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "RISC-V Vector Bit Compress/Expand Project",
+    "url": "https://fprox.substack.com/p/risc-v-vector-bit-compressexpand",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695570",
+    "source": "fprox.substack.com",
+    "date": "2026-11-30T03:55:36Z",
+    "timestamp": 1796010936,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "AI and the Burden of Thinking",
+    "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695431",
+    "source": "journal.nyphilosophy.org",
+    "date": "2026-11-30T03:31:09Z",
+    "timestamp": 1796009469,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
+    "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
+    "discussion_url": "https://news.ycombinator.com/item?id=50695103",
+    "source": "apps.apple.com",
+    "date": "2026-11-30T02:38:45Z",
+    "timestamp": 1796006325,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "discussion_url": "https://news.ycombinator.com/item?id=50694304",
+    "source": "videocardz.com",
+    "date": "2026-11-30T00:53:27Z",
+    "timestamp": 1796000007,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Run DeepSeek v4.1 1017 Flash(2-bit) on a single 80GB VRAM GPU at 100 tok/s",
+    "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100",
+    "discussion_url": "https://news.ycombinator.com/item?id=50692907",
+    "source": "github.com",
+    "date": "2026-11-29T22:18:10Z",
+    "timestamp": 1795990690,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50692592",
+    "source": "vedder.io",
+    "date": "2026-11-29T21:48:10Z",
+    "timestamp": 1795988890,
     "category": "Physical AI"
   }
 ]
