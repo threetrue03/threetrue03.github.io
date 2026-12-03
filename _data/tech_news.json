@@ -1,12 +1,165 @@
 [
   {
-    "title": "Ask HN: What do you think of this YouTube AI slop ad I was just served? [video]",
-    "url": "https://www.youtube.com/watch?v=ASPimIeI-_8",
-    "discussion_url": "https://news.ycombinator.com/item?id=50724036",
-    "source": "youtube.com",
-    "date": "2026-12-02T01:59:14Z",
-    "timestamp": 1796176754,
+    "title": "Sans AI – A Font that can't be read by AI",
+    "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50741119",
+    "source": "rmit.edu.au",
+    "date": "2026-12-03T05:28:12Z",
+    "timestamp": 1796275692,
     "category": "Machine Learning"
+  },
+  {
+    "title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+    "url": "https://nand2mario.github.io/posts/2026/z86/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740863",
+    "source": "nand2mario.github.io",
+    "date": "2026-12-03T04:48:30Z",
+    "timestamp": 1796273310,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: I built an AI website generator with 38 minutes of human input",
+    "url": "https://60devminutes.substack.com/p/can-ai-build-a-one-stop-shop-for",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740691",
+    "source": "60devminutes.substack.com",
+    "date": "2026-12-03T04:17:24Z",
+    "timestamp": 1796271444,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "AI Makes Individuals Faster but Teams Slower",
+    "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740645",
+    "source": "hbr.org",
+    "date": "2026-12-03T04:09:42Z",
+    "timestamp": 1796270982,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+    "url": "https://news.ycombinator.com/item?id=50740545",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740545",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-03T03:56:54Z",
+    "timestamp": 1796270214,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Transformer Architecture: From Intuition to Implementation",
+    "url": "https://waylandz.com/llm-transformer-book-en/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740404",
+    "source": "waylandz.com",
+    "date": "2026-12-03T03:36:14Z",
+    "timestamp": 1796268974,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Multi-large language model systems exhibit robust semantic collapse",
+    "url": "https://www.nature.com/articles/s42256-026-01345-2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50740094",
+    "source": "nature.com",
+    "date": "2026-12-03T02:52:38Z",
+    "timestamp": 1796266358,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+    "url": "https://heyatom.ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739595",
+    "source": "heyatom.ai",
+    "date": "2026-12-03T01:53:54Z",
+    "timestamp": 1796262834,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Sanders Declares a National Emergency on AI",
+    "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739428",
+    "source": "sanders.senate.gov",
+    "date": "2026-12-03T01:34:12Z",
+    "timestamp": 1796261652,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenAI warns employees not to use AI on factoring, discrete log, crypto math",
+    "url": "https://twitter.com/theinformation/status/2128164816128745570",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739356",
+    "source": "twitter.com",
+    "date": "2026-12-03T01:26:26Z",
+    "timestamp": 1796261186,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask: Devin AI Replacement?",
+    "url": "https://www.agentconnect.md/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739264",
+    "source": "agentconnect.md",
+    "date": "2026-12-03T01:15:35Z",
+    "timestamp": 1796260535,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Let me be clear: AI is a national emergency",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739258",
+    "source": "theguardian.com",
+    "date": "2026-12-03T01:15:12Z",
+    "timestamp": 1796260512,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "14 LLMs fought 314 Street Fighter matches. Here's who won (2024)",
+    "url": "https://builder.aws.com/content/2dbNlQiqKvUtTBV15mHBqivckmo/14-llms-fought-314-street-fighter-matches-heres-who-won",
+    "discussion_url": "https://news.ycombinator.com/item?id=50739157",
+    "source": "builder.aws.com",
+    "date": "2026-12-03T01:01:56Z",
+    "timestamp": 1796259716,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+    "discussion_url": "https://news.ycombinator.com/item?id=50738805",
+    "source": "tomshardware.com",
+    "date": "2026-12-03T00:23:12Z",
+    "timestamp": 1796257392,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "CUDA Compilation Multiverse: Exploring Kernel Fusion Strategies for GPU DBMS [pdf]",
+    "url": "https://www.vldb.org/pvldb/vol19/p4658-schule.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50738321",
+    "source": "vldb.org",
+    "date": "2026-12-02T23:43:36Z",
+    "timestamp": 1796255016,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "How I Made a RISC-V CPU in Minecraft",
+    "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50732698",
+    "source": "pureengineering.com",
+    "date": "2026-12-02T17:49:36Z",
+    "timestamp": 1796233776,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50730725",
+    "source": "praveenperera.com",
+    "date": "2026-12-02T15:51:19Z",
+    "timestamp": 1796226679,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+    "url": "https://pryzmera.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50730306",
+    "source": "pryzmera.com",
+    "date": "2026-12-02T15:27:15Z",
+    "timestamp": 1796225235,
+    "category": "Computer Architecture"
   },
   {
     "title": "Code-driven AI illustrations are more useful than images from image models",
@@ -18,129 +171,12 @@
     "category": "Computer Vision"
   },
   {
-    "title": "No sign of autonomous AI in spending data",
-    "url": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
-    "discussion_url": "https://news.ycombinator.com/item?id=50723963",
-    "source": "ramp.com",
-    "date": "2026-12-02T01:47:47Z",
-    "timestamp": 1796176067,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
-    "url": "https://harnessboard.dev/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50723077",
-    "source": "harnessboard.dev",
-    "date": "2026-12-02T00:06:23Z",
-    "timestamp": 1796169983,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%",
-    "url": "https://nitter.cf/itspdfu/status/2126710709337948615",
-    "discussion_url": "https://news.ycombinator.com/item?id=50722499",
-    "source": "nitter.cf",
-    "date": "2026-12-01T23:21:09Z",
-    "timestamp": 1796167269,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Bel-0 is the first end-to-end encrypted LLM",
-    "url": "https://bel.belfortlabs.com/about/how-bel-0-works",
-    "discussion_url": "https://news.ycombinator.com/item?id=50722108",
-    "source": "bel.belfortlabs.com",
-    "date": "2026-12-01T22:42:54Z",
-    "timestamp": 1796164974,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Dial AI Coding Agent",
-    "url": "https://dial.rootatlas.dev/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50722072",
-    "source": "dial.rootatlas.dev",
-    "date": "2026-12-01T22:38:36Z",
-    "timestamp": 1796164716,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Google AI mode for privacy aware individuals",
-    "url": "https://github.com/MoserMichael/tips_on_using_google_ai_mode",
-    "discussion_url": "https://news.ycombinator.com/item?id=50722053",
-    "source": "github.com",
-    "date": "2026-12-01T22:36:35Z",
-    "timestamp": 1796164595,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
-    "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50722022",
-    "source": "journalofdemocracy.org",
-    "date": "2026-12-01T22:33:58Z",
-    "timestamp": 1796164438,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-    "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721971",
-    "source": "macobserver.com",
-    "date": "2026-12-01T22:28:49Z",
-    "timestamp": 1796164129,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "How to dehumanize AI chatbots",
-    "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721908",
-    "source": "machinesociety.ai",
-    "date": "2026-12-01T22:23:17Z",
-    "timestamp": 1796163797,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
-    "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721885",
-    "source": "scalperless.com",
-    "date": "2026-12-01T22:21:18Z",
-    "timestamp": 1796163678,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Local LLMs as grammar checkers are 5–7 points behind the cheapest cloud models",
-    "url": "https://meboki.com/local-llm-grammar-benchmark",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721766",
-    "source": "meboki.com",
-    "date": "2026-12-01T22:12:35Z",
-    "timestamp": 1796163155,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Empathy – This is a skill that helps AI agents talk to humans",
-    "url": "https://github.com/danielroe/empathy",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721740",
-    "source": "github.com",
-    "date": "2026-12-01T22:09:50Z",
-    "timestamp": 1796162990,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Advent of Microarchitecture [video]",
-    "url": "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc",
-    "discussion_url": "https://news.ycombinator.com/item?id=50721087",
-    "source": "youtube.com",
-    "date": "2026-12-01T21:12:37Z",
-    "timestamp": 1796159557,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "PyTorch in One Hour: From Tensors to Training Neural Networks on Multiple GPUs",
-    "url": "https://sebastianraschka.com/teaching/pytorch-1h/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50708910",
-    "source": "sebastianraschka.com",
-    "date": "2026-12-01T00:22:06Z",
-    "timestamp": 1796084526,
+    "title": "JOP – Java Optimized Processor",
+    "url": "https://www.jopdesign.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50700017",
+    "source": "jopdesign.com",
+    "date": "2026-11-30T14:05:21Z",
+    "timestamp": 1796047521,
     "category": "Computer Architecture"
   },
   {
@@ -150,15 +186,6 @@
     "source": "github.com",
     "date": "2026-11-30T12:24:47Z",
     "timestamp": 1796041487,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-    "url": "https://github.com/0xSufi/fieldforge",
-    "discussion_url": "https://news.ycombinator.com/item?id=50698780",
-    "source": "github.com",
-    "date": "2026-11-30T12:05:44Z",
-    "timestamp": 1796040344,
     "category": "Computer Architecture"
   }
 ]
