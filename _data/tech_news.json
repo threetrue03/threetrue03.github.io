@@ -1,164 +1,173 @@
 [
   {
-    "title": "California Bans AI from Making Medical Decisions on Its Own",
-    "url": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766403",
-    "source": "governing.com",
-    "date": "2026-12-04T20:31:31Z",
-    "timestamp": 1796416291,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI may not be a bubble. But the way we're financing it might be",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766296",
-    "source": "finance.yahoo.com",
-    "date": "2026-12-04T20:23:20Z",
-    "timestamp": 1796415800,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "TensorLean: Formal Verification of Production GPU Kernels",
-    "url": "https://arxiv.org/abs/2612.05654",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766254",
-    "source": "arxiv.org",
-    "date": "2026-12-04T20:19:20Z",
-    "timestamp": 1796415560,
+    "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
+    "url": "https://www.tomhutman.nl/sdf-world/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50771191",
+    "source": "tomhutman.nl",
+    "date": "2026-12-05T07:36:11Z",
+    "timestamp": 1796456171,
     "category": "Computer Architecture"
   },
   {
-    "title": "What do teachers do that AI tutors cannot?",
-    "url": "https://punyamishra.com/2026/12/04/what-do-teachers-do-that-ai-tutors-cannot/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766177",
-    "source": "punyamishra.com",
-    "date": "2026-12-04T20:12:10Z",
-    "timestamp": 1796415130,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI is making capital and labor interchangeable",
-    "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766121",
-    "source": "blog.eladgil.com",
-    "date": "2026-12-04T20:07:43Z",
-    "timestamp": 1796414863,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
-    "url": "https://bastian.rieck.me/blog/2026/further/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50766066",
-    "source": "bastian.rieck.me",
-    "date": "2026-12-04T20:03:59Z",
-    "timestamp": 1796414639,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture",
-    "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765976",
-    "source": "global.fujitsu",
-    "date": "2026-12-04T19:56:26Z",
-    "timestamp": 1796414186,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "An $80K breach forced us to own our AI stack. We're never going back",
-    "url": "https://www.dreamworkhq.com/blog/why-we-pulled-our-stack-back-in",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765964",
-    "source": "dreamworkhq.com",
-    "date": "2026-12-04T19:55:13Z",
-    "timestamp": 1796414113,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "GPU chips could be vital for quantum computing as well as AI",
-    "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765935",
-    "source": "newscientist.com",
-    "date": "2026-12-04T19:52:37Z",
-    "timestamp": 1796413957,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Can AI agents secretly play chess?",
-    "url": "https://infotheorylab.github.io/Covert_Chess/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765872",
-    "source": "infotheorylab.github.io",
-    "date": "2026-12-04T19:47:14Z",
-    "timestamp": 1796413634,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI Red Pill",
-    "url": "https://ai-redpill.org/humans",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765869",
-    "source": "ai-redpill.org",
-    "date": "2026-12-04T19:46:48Z",
-    "timestamp": 1796413608,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "LLM on an Amiga 1200",
-    "url": "https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765842",
-    "source": "blog.alb42.de",
-    "date": "2026-12-04T19:44:23Z",
-    "timestamp": 1796413463,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "SoftBank Props Up Wall Street Darling ARM to Fund Its AI Empire",
-    "url": "https://hntrbrk.com/investigations/arm",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765774",
-    "source": "hntrbrk.com",
-    "date": "2026-12-04T19:39:53Z",
-    "timestamp": 1796413193,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765708",
-    "source": "github.com",
-    "date": "2026-12-04T19:33:25Z",
-    "timestamp": 1796412805,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Allwinner V883: four RISC-V C907 cores and a 4 TOPS NPU for 4K vision",
-    "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50765453",
-    "source": "cnx-software.com",
-    "date": "2026-12-04T19:15:06Z",
-    "timestamp": 1796411706,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "What work can robots do?",
-    "url": "https://www.anthropic.com/research/what-work-can-robots-do",
-    "discussion_url": "https://news.ycombinator.com/item?id=50764300",
-    "source": "anthropic.com",
-    "date": "2026-12-04T17:52:14Z",
-    "timestamp": 1796406734,
+    "title": "Datasets For Robotics",
+    "url": "https://eyro.si/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50771137",
+    "source": "eyro.si",
+    "date": "2026-12-05T07:22:54Z",
+    "timestamp": 1796455374,
     "category": "Physical AI"
   },
   {
-    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50730725",
-    "source": "praveenperera.com",
-    "date": "2026-12-02T15:51:19Z",
-    "timestamp": 1796226679,
+    "title": "Will AI Kill SaaS Like Streaming Disrupted Vinyl Records?",
+    "url": "https://neatread.net/will-ai-kill-saas-like-streaming-disrupted-vinyl-records",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770740",
+    "source": "neatread.net",
+    "date": "2026-12-05T05:55:19Z",
+    "timestamp": 1796450119,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+    "url": "https://uikits.tech",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770664",
+    "source": "uikits.tech",
+    "date": "2026-12-05T05:39:49Z",
+    "timestamp": 1796449189,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+    "url": "https://github.com/ashwnn/pulse",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770648",
+    "source": "github.com",
+    "date": "2026-12-05T05:36:30Z",
+    "timestamp": 1796448990,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "SF supe weighing limits on AI labs in indu. districts after new Anthropic lease",
+    "url": "https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770622",
+    "source": "sfist.com",
+    "date": "2026-12-05T05:32:07Z",
+    "timestamp": 1796448727,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Dani, a team of AI agents that works on your own computer",
+    "url": "https://dani.danlab.dev",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770524",
+    "source": "dani.danlab.dev",
+    "date": "2026-12-05T05:14:00Z",
+    "timestamp": 1796447640,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "'Like Being Friends with Your Drug Dealer': Inside AA for AI",
+    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770254",
+    "source": "wired.com",
+    "date": "2026-12-05T04:28:29Z",
+    "timestamp": 1796444909,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+    "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770223",
+    "source": "latimes.com",
+    "date": "2026-12-05T04:22:13Z",
+    "timestamp": 1796444533,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Multi-large language model systems exhibit robust semantic collapse",
+    "url": "https://www.nature.com/articles/s42256-026-01345-2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770181",
+    "source": "nature.com",
+    "date": "2026-12-05T04:13:44Z",
+    "timestamp": 1796444024,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nameless.is an AI",
+    "url": "https://news.ycombinator.com/item?id=50770092",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770092",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-05T03:57:11Z",
+    "timestamp": 1796443031,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "No One Should Trust AI to Write Their Code",
+    "url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
+    "discussion_url": "https://news.ycombinator.com/item?id=50769827",
+    "source": "adacore.com",
+    "date": "2026-12-05T03:12:30Z",
+    "timestamp": 1796440350,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "eBay bans sale of AI toys",
+    "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+    "discussion_url": "https://news.ycombinator.com/item?id=50769772",
+    "source": "nbcnews.com",
+    "date": "2026-12-05T03:03:06Z",
+    "timestamp": 1796439786,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI leaders clash over surrendering human free will",
+    "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
+    "discussion_url": "https://news.ycombinator.com/item?id=50769767",
+    "source": "axios.com",
+    "date": "2026-12-05T03:02:47Z",
+    "timestamp": 1796439767,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "China proposes rules to stop people falling in love with humanoid robots",
+    "url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50768689",
+    "source": "independent.co.uk",
+    "date": "2026-12-05T00:15:38Z",
+    "timestamp": 1796429738,
+    "category": "Physical AI"
+  },
+  {
+    "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+    "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+    "discussion_url": "https://news.ycombinator.com/item?id=50768396",
+    "source": "github.com",
+    "date": "2026-12-04T23:36:46Z",
+    "timestamp": 1796427406,
     "category": "Computer Architecture"
   },
   {
-    "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-    "url": "https://pryzmera.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50730306",
-    "source": "pryzmera.com",
-    "date": "2026-12-02T15:27:15Z",
-    "timestamp": 1796225235,
+    "title": "I create a livestream where you control a $4k robot",
+    "url": "https://www.youtube.com/watch?v=XCT6hM58xFM",
+    "discussion_url": "https://news.ycombinator.com/item?id=50767621",
+    "source": "youtube.com",
+    "date": "2026-12-04T22:11:19Z",
+    "timestamp": 1796422279,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50766754",
+    "source": "offlaneai.com",
+    "date": "2026-12-04T20:58:12Z",
+    "timestamp": 1796417892,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+    "url": "https://nand2mario.github.io/posts/2026/z86/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50729878",
+    "source": "nand2mario.github.io",
+    "date": "2026-12-02T15:01:22Z",
+    "timestamp": 1796223682,
     "category": "Computer Architecture"
   }
 ]
