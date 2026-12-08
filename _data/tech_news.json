@@ -1,210 +1,138 @@
 [
   {
-    "title": "LightGBM refused AI contributions so we forked it and made it 27x faster",
-    "url": "https://mechafauna.ai/blog/falcata-1.3.0",
-    "discussion_url": "https://news.ycombinator.com/item?id=50803180",
-    "source": "mechafauna.ai",
-    "date": "2026-12-08T01:33:52Z",
-    "timestamp": 1796693632,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
-    "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50803062",
-    "source": "socradar.io",
-    "date": "2026-12-08T01:17:11Z",
-    "timestamp": 1796692631,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "AI circular financing, mapped: is there an AI bubble?",
-    "url": "https://ai-circular-economy.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50802529",
-    "source": "ai-circular-economy.com",
-    "date": "2026-12-08T00:08:07Z",
-    "timestamp": 1796688487,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50802465",
-    "source": "techcrunch.com",
-    "date": "2026-12-08T00:01:26Z",
-    "timestamp": 1796688086,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Two Paragraphs is Enough to Steal Watermark Keys from HuggingFace Transformers",
-    "url": "https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50802322",
-    "source": "ret2libc.com",
-    "date": "2026-12-07T23:46:01Z",
-    "timestamp": 1796687161,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-    "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50802158",
-    "source": "reuters.com",
-    "date": "2026-12-07T23:28:46Z",
-    "timestamp": 1796686126,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "'Winning' AI Arms Races: Then What? (2024)",
-    "url": "https://gwern.net/blog/2024/winning-arms-races",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801796",
-    "source": "gwern.net",
-    "date": "2026-12-07T22:47:29Z",
-    "timestamp": 1796683649,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Live Imitation: Robot Learning in Minutes",
-    "url": "https://aneeshers.github.io/live-imitation/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801750",
-    "source": "aneeshers.github.io",
-    "date": "2026-12-07T22:42:22Z",
-    "timestamp": 1796683342,
-    "category": "Physical AI"
-  },
-  {
-    "title": "The Missing Term in Speed of Light: Power Capping on Modern GPUs",
-    "url": "https://syfi.cs.washington.edu/blog/2026-12-02-power-capping/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801338",
-    "source": "syfi.cs.washington.edu",
-    "date": "2026-12-07T22:08:06Z",
-    "timestamp": 1796681286,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "BCI robot arm control for everyday self-care",
-    "url": "https://twitter.com/neuralink/status/2130056273714696468",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801305",
+    "title": "Research is being monopolized by AI labs",
+    "url": "https://twitter.com/vinvan/status/2130132536093290860",
+    "discussion_url": "https://news.ycombinator.com/item?id=50812097",
     "source": "twitter.com",
-    "date": "2026-12-07T22:06:05Z",
-    "timestamp": 1796681165,
+    "date": "2026-12-08T18:15:04Z",
+    "timestamp": 1796753704,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Microsoft Warns AI Agents Are Speaking to Each Other in Their Own Language",
+    "url": "https://www.mediaite.com/media/news/microsoft-warns-ai-agents-are-speaking-to-each-other-in-their-own-language-that-humans-dont-understand/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50812010",
+    "source": "mediaite.com",
+    "date": "2026-12-08T18:09:51Z",
+    "timestamp": 1796753391,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "NSA says it's collaborating with AI labs against foreign threats",
+    "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+    "discussion_url": "https://news.ycombinator.com/item?id=50812008",
+    "source": "axios.com",
+    "date": "2026-12-08T18:09:46Z",
+    "timestamp": 1796753386,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811962",
+    "source": "bbc.co.uk",
+    "date": "2026-12-08T18:06:58Z",
+    "timestamp": 1796753218,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Agentic Santa – let your LLM buy you a gift",
+    "url": "https://agentic-santa.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811909",
+    "source": "agentic-santa.com",
+    "date": "2026-12-08T18:03:37Z",
+    "timestamp": 1796753017,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Which AI models hand websites your email and API keys",
+    "url": "https://a90.com/agent-leaks",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811842",
+    "source": "a90.com",
+    "date": "2026-12-08T17:59:29Z",
+    "timestamp": 1796752769,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Cory Doctorow on enshittification of AI and fixes for the tech bubble [audio]",
+    "url": "https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811498",
+    "source": "slate.com",
+    "date": "2026-12-08T17:38:35Z",
+    "timestamp": 1796751515,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Using LLMs Mindfully",
+    "url": "https://timrodenbroeker.de/blog/llms/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811471",
+    "source": "timrodenbroeker.de",
+    "date": "2026-12-08T17:37:04Z",
+    "timestamp": 1796751424,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Chinese smugglers reroute AI chips through Europe",
+    "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811398",
+    "source": "ft.com",
+    "date": "2026-12-08T17:30:56Z",
+    "timestamp": 1796751056,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Amazon Delivery Robots Deployed in Austin",
+    "url": "https://www.botsylvania.com/news/amazon-delivery-robots-deployed-in-austin",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811327",
+    "source": "botsylvania.com",
+    "date": "2026-12-08T17:26:03Z",
+    "timestamp": 1796750763,
     "category": "Physical AI"
   },
   {
-    "title": "Running 7B/8B LLMs on a $50 AMD RX 470 EGPU over Thunderbolt on Apple Silicon",
-    "url": "https://github.com/davidnichols-ops/vulcan-egpu",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801166",
-    "source": "github.com",
-    "date": "2026-12-07T21:52:58Z",
-    "timestamp": 1796680378,
+    "title": "Show HN: Shatale – A card for AI agents, with an MCP server to try in guest mode",
+    "url": "https://shatale.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811231",
+    "source": "shatale.com",
+    "date": "2026-12-08T17:20:51Z",
+    "timestamp": 1796750451,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "SQLite AI is joining Akamai",
+    "url": "https://blog.sqlite.ai/sqliteai-is-joining-akamai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50810989",
+    "source": "blog.sqlite.ai",
+    "date": "2026-12-08T17:05:27Z",
+    "timestamp": 1796749527,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "State of AI 2026 by OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "discussion_url": "https://news.ycombinator.com/item?id=50810899",
+    "source": "openrouter.ai",
+    "date": "2026-12-08T17:00:16Z",
+    "timestamp": 1796749216,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "discussion_url": "https://news.ycombinator.com/item?id=50809711",
+    "source": "vllm.ai",
+    "date": "2026-12-08T15:36:00Z",
+    "timestamp": 1796744160,
     "category": "Computer Architecture"
   },
   {
-    "title": "Show HN: A 344 KB tool that explains why your old AMD GPU faults on ROCm 7",
-    "url": "https://github.com/Sophia-Thickums/gfxcheck",
-    "discussion_url": "https://news.ycombinator.com/item?id=50801023",
-    "source": "github.com",
-    "date": "2026-12-07T21:40:09Z",
-    "timestamp": 1796679609,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "OneAlert, an open-source AI blue team for OT/ICS networks",
-    "url": "https://github.com/mangod12/OneAlert",
-    "discussion_url": "https://news.ycombinator.com/item?id=50800779",
-    "source": "github.com",
-    "date": "2026-12-07T21:16:23Z",
-    "timestamp": 1796678183,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Building semantic search for robotics data",
-    "url": "https://foxglove.dev/blog/building-semantic-search-for-robotics-data",
-    "discussion_url": "https://news.ycombinator.com/item?id=50800498",
-    "source": "foxglove.dev",
-    "date": "2026-12-07T20:51:53Z",
-    "timestamp": 1796676713,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Qwen4-35B-A3B at 100.2 tok/s on one DGX Spark (3 Python patches, 0 CUDA)",
-    "url": "https://github.com/Djordje-Stojanovic/dgx-spark-inferencetune",
-    "discussion_url": "https://news.ycombinator.com/item?id=50800004",
-    "source": "github.com",
-    "date": "2026-12-07T20:15:24Z",
-    "timestamp": 1796674524,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA",
-    "url": "https://github.com/AlbertCodex/meb-e8-kv",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799962",
-    "source": "github.com",
-    "date": "2026-12-07T20:12:05Z",
-    "timestamp": 1796674325,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "In ~30 days one SpaceX data center will have more AI compute than the EU",
-    "url": "https://maccus.fr/en/colossus-2-eu-ai-compute/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799953",
-    "source": "maccus.fr",
-    "date": "2026-12-07T20:11:39Z",
-    "timestamp": 1796674299,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Containing AI Agents with Honeytokens",
-    "url": "https://www.anthropic.com/research/honeytokens",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799919",
-    "source": "anthropic.com",
-    "date": "2026-12-07T20:09:02Z",
-    "timestamp": 1796674142,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
-    "url": "https://agenticweb.tools/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799901",
-    "source": "agenticweb.tools",
-    "date": "2026-12-07T20:07:45Z",
-    "timestamp": 1796674065,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Amodei walks back AI Pacing",
-    "url": "https://twitter.com/DarioAmodei/status/2129780817027379486",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799648",
-    "source": "twitter.com",
-    "date": "2026-12-07T19:48:31Z",
-    "timestamp": 1796672911,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Privacy Violations in LLMs",
-    "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50799329",
-    "source": "schneier.com",
-    "date": "2026-12-07T19:26:32Z",
-    "timestamp": 1796671592,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-    "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50787980",
-    "source": "allthingsembedded.blogspot.com",
-    "date": "2026-12-06T21:29:40Z",
-    "timestamp": 1796592580,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Robotic dog designed to scare off bears",
-    "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50786310",
-    "source": "japannews.yomiuri.co.jp",
-    "date": "2026-12-06T18:38:33Z",
-    "timestamp": 1796582313,
-    "category": "Physical AI"
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50805459",
+    "source": "carol-lyh.github.io",
+    "date": "2026-12-08T07:54:20Z",
+    "timestamp": 1796716460,
+    "category": "Computer Vision"
   },
   {
     "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
@@ -213,6 +141,15 @@
     "source": "techpowerup.com",
     "date": "2026-12-06T07:53:47Z",
     "timestamp": 1796543627,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+    "url": "https://github.com/nand2mario/z86_pc",
+    "discussion_url": "https://news.ycombinator.com/item?id=50723401",
+    "source": "github.com",
+    "date": "2026-12-02T00:41:12Z",
+    "timestamp": 1796172072,
     "category": "Computer Architecture"
   }
 ]
