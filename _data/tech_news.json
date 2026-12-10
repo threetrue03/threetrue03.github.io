@@ -1,164 +1,137 @@
 [
   {
-    "title": "Show HN: I reduced my LLM API bills by 18%",
-    "url": "https://contextwaise.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=50821277",
-    "source": "contextwaise.com",
-    "date": "2026-12-09T11:24:36Z",
-    "timestamp": 1796815476,
+    "title": "Bipartisan duo wants to trace AI model use",
+    "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832697",
+    "source": "semafor.com",
+    "date": "2026-12-10T02:34:38Z",
+    "timestamp": 1796870078,
     "category": "Machine Learning"
   },
   {
-    "title": "AI Undermines Decades of Research on Effective Problem Solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50821100",
-    "source": "fast.ai",
-    "date": "2026-12-09T11:01:02Z",
-    "timestamp": 1796814062,
+    "title": "The THSC Build on Aarch64: Building a Private AI Cluster",
+    "url": "https://thebsdway.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832589",
+    "source": "thebsdway.com",
+    "date": "2026-12-10T02:23:52Z",
+    "timestamp": 1796869432,
     "category": "Machine Learning"
   },
   {
-    "title": "Qwen3 30B-A3B LLM inference in one ClickHouse SELECT",
-    "url": "http://knoguchi.github.io/2026/12/06/i-asked-clickhouse-for-the-capital-of-japan/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820996",
-    "source": "knoguchi.github.io",
-    "date": "2026-12-09T10:47:28Z",
-    "timestamp": 1796813248,
+    "title": "The Expert Drive: Near-Flash Compute for Local Trillion-Parameter Moe Inference",
+    "url": "https://smlcrft.com/thoughts/expert-drive/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832499",
+    "source": "smlcrft.com",
+    "date": "2026-12-10T02:15:07Z",
+    "timestamp": 1796868907,
     "category": "Machine Learning"
   },
   {
-    "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820816",
-    "source": "theregister.com",
-    "date": "2026-12-09T10:22:03Z",
-    "timestamp": 1796811723,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
-    "url": "https://twitter.com/redp314/status/2130027338125721705",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820622",
-    "source": "twitter.com",
-    "date": "2026-12-09T09:55:27Z",
-    "timestamp": 1796810127,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820484",
-    "source": "bbc.com",
-    "date": "2026-12-09T09:31:54Z",
-    "timestamp": 1796808714,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Delusional, a skill that makes AI agents chase the impossible answer",
-    "url": "https://github.com/amazadfar/delusional",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820428",
+    "title": "Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA",
+    "url": "https://github.com/natsuku-lab/batchplan",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832216",
     "source": "github.com",
-    "date": "2026-12-09T09:23:37Z",
-    "timestamp": 1796808217,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-    "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820389",
-    "source": "cnbc.com",
-    "date": "2026-12-09T09:16:50Z",
-    "timestamp": 1796807810,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs",
-    "url": "https://greencube.app/local-ai-index",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820316",
-    "source": "greencube.app",
-    "date": "2026-12-09T09:06:39Z",
-    "timestamp": 1796807199,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "NemesIIS – the first real and impactful AI assisted security vulnerability",
-    "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820256",
-    "source": "doublepulsar.com",
-    "date": "2026-12-09T08:57:48Z",
-    "timestamp": 1796806668,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Keralam MLAs use AI to spot loopholes in Bills, triggering amendments",
-    "url": "https://www.moneycontrol.com/europe/?url=https%3A%2F%2Fwww.moneycontrol.com%2Fnews%2Fbusiness%2Fkeralam-mlas-use-ai-to-spot-loopholes-in-bills-triggering-thousands-of-amendments-14099337.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820218",
-    "source": "moneycontrol.com",
-    "date": "2026-12-09T08:51:47Z",
-    "timestamp": 1796806307,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "German Manufacturers Eye Opportunity in AI Boom",
-    "url": "https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b",
-    "discussion_url": "https://news.ycombinator.com/item?id=50820145",
-    "source": "wsj.com",
-    "date": "2026-12-09T08:39:42Z",
-    "timestamp": 1796805582,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Microsoft President Warns AI Agents Are Using a Language Humans Can't Understand",
-    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50819383",
-    "source": "blogs.microsoft.com",
-    "date": "2026-12-09T07:02:51Z",
-    "timestamp": 1796799771,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Why AI Has DHH Working 16-Hour Days [video]",
-    "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
-    "discussion_url": "https://news.ycombinator.com/item?id=50819326",
-    "source": "youtube.com",
-    "date": "2026-12-09T06:54:59Z",
-    "timestamp": 1796799299,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "WebGPU for Two Computers",
-    "url": "https://wcandillon.dev/articles/webgpu-for-two-computers",
-    "discussion_url": "https://news.ycombinator.com/item?id=50819028",
-    "source": "wcandillon.dev",
-    "date": "2026-12-09T06:10:54Z",
-    "timestamp": 1796796654,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP",
-    "url": "https://www.reddit.com/r/VFIO/s/2udp4GpP65",
-    "discussion_url": "https://news.ycombinator.com/item?id=50818730",
-    "source": "reddit.com",
-    "date": "2026-12-09T05:18:20Z",
-    "timestamp": 1796793500,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "How Neuralink builds the BCI controlled robotic arm",
-    "url": "https://neuralink.com/updates/robotic-arm-embodiment/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50818122",
-    "source": "neuralink.com",
-    "date": "2026-12-09T03:40:48Z",
-    "timestamp": 1796787648,
+    "date": "2026-12-10T01:44:11Z",
+    "timestamp": 1796867051,
     "category": "Physical AI"
   },
   {
-    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
-    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
-    "discussion_url": "https://news.ycombinator.com/item?id=50809711",
-    "source": "vllm.ai",
-    "date": "2026-12-08T15:36:00Z",
-    "timestamp": 1796744160,
+    "title": "Growing Brain Prize: grow the smallest AI brain from a 100 KB seed",
+    "url": "https://bennylabs.org/prizes/growing-brain/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832079",
+    "source": "bennylabs.org",
+    "date": "2026-12-10T01:29:42Z",
+    "timestamp": 1796866182,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
+    "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+    "discussion_url": "https://news.ycombinator.com/item?id=50832074",
+    "source": "apnews.com",
+    "date": "2026-12-10T01:29:24Z",
+    "timestamp": 1796866164,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "discussion_url": "https://news.ycombinator.com/item?id=50831640",
+    "source": "github.com",
+    "date": "2026-12-10T00:41:24Z",
+    "timestamp": 1796863284,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Paradox Games: How We Use AI",
+    "url": "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50831427",
+    "source": "forum.paradoxplaza.com",
+    "date": "2026-12-10T00:19:46Z",
+    "timestamp": 1796861986,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Agentic AI based HPC simulation platform",
+    "url": "https://avetrion.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50831251",
+    "source": "avetrion.com",
+    "date": "2026-12-10T00:01:13Z",
+    "timestamp": 1796860873,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50831095",
+    "source": "cnbc.com",
+    "date": "2026-12-09T23:49:20Z",
+    "timestamp": 1796860160,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI and the Industrialization of Software",
+    "url": "https://dvshkn.com/blog/2026-01-09-on-ai-and-the-industrialization-of-software/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50830774",
+    "source": "dvshkn.com",
+    "date": "2026-12-09T23:26:00Z",
+    "timestamp": 1796858760,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "People Are Using AI for Divorce Advice and It's Driving Their Lawyers Crazy",
+    "url": "https://www.wsj.com/us-news/law/people-are-using-ai-for-divorce-advice-and-its-driving-their-lawyers-crazy-9b03b123",
+    "discussion_url": "https://news.ycombinator.com/item?id=50830743",
+    "source": "wsj.com",
+    "date": "2026-12-09T23:23:52Z",
+    "timestamp": 1796858632,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
+    "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50830537",
+    "source": "theatlantic.com",
+    "date": "2026-12-09T23:07:23Z",
+    "timestamp": 1796857643,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
+    "url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
+    "discussion_url": "https://news.ycombinator.com/item?id=50830534",
+    "source": "youtube.com",
+    "date": "2026-12-09T23:07:21Z",
+    "timestamp": 1796857641,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "GPUI Has Its Own Repository",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "discussion_url": "https://news.ycombinator.com/item?id=50827147",
+    "source": "zed.dev",
+    "date": "2026-12-09T19:05:35Z",
+    "timestamp": 1796843135,
     "category": "Computer Architecture"
   },
   {
