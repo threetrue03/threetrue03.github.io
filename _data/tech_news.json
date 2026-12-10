@@ -1,129 +1,138 @@
 [
   {
-    "title": "Bipartisan duo wants to trace AI model use",
-    "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832697",
-    "source": "semafor.com",
-    "date": "2026-12-10T02:34:38Z",
-    "timestamp": 1796870078,
+    "title": "Inference from the Makers of Pi",
+    "url": "https://radius.earendil.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50845647",
+    "source": "radius.earendil.com",
+    "date": "2026-12-10T22:30:56Z",
+    "timestamp": 1796941856,
     "category": "Machine Learning"
   },
   {
-    "title": "The THSC Build on Aarch64: Building a Private AI Cluster",
-    "url": "https://thebsdway.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832589",
-    "source": "thebsdway.com",
-    "date": "2026-12-10T02:23:52Z",
-    "timestamp": 1796869432,
+    "title": "AI porn website tops X's US trending list",
+    "url": "https://lovescape.com/lg/lovecutmoviemaker/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50845560",
+    "source": "lovescape.com",
+    "date": "2026-12-10T22:23:18Z",
+    "timestamp": 1796941398,
     "category": "Machine Learning"
   },
   {
-    "title": "The Expert Drive: Near-Flash Compute for Local Trillion-Parameter Moe Inference",
-    "url": "https://smlcrft.com/thoughts/expert-drive/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832499",
-    "source": "smlcrft.com",
-    "date": "2026-12-10T02:15:07Z",
-    "timestamp": 1796868907,
+    "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+    "discussion_url": "https://news.ycombinator.com/item?id=50845217",
+    "source": "bloomberg.com",
+    "date": "2026-12-10T21:56:26Z",
+    "timestamp": 1796939786,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA",
-    "url": "https://github.com/natsuku-lab/batchplan",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832216",
-    "source": "github.com",
-    "date": "2026-12-10T01:44:11Z",
-    "timestamp": 1796867051,
+    "title": "Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
+    "url": "https://bulx.ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50844706",
+    "source": "bulx.ai",
+    "date": "2026-12-10T21:21:55Z",
+    "timestamp": 1796937715,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The AI 'hackpocalypse' is coming for you",
+    "url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+    "discussion_url": "https://news.ycombinator.com/item?id=50844700",
+    "source": "bbc.com",
+    "date": "2026-12-10T21:21:32Z",
+    "timestamp": 1796937692,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Google engineer resigns over 'reckless pace of AI development'",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50844664",
+    "source": "techcrunch.com",
+    "date": "2026-12-10T21:19:36Z",
+    "timestamp": 1796937576,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Fly.io LLM Leaderboard",
+    "url": "https://fly.io/evals",
+    "discussion_url": "https://news.ycombinator.com/item?id=50844601",
+    "source": "fly.io",
+    "date": "2026-12-10T21:15:16Z",
+    "timestamp": 1796937316,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Horsemen of the Attention Economy Apocalypse Want You Hooked on Endless AI Slop",
+    "url": "https://www.404media.co/perfect-intelligent-media/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50844167",
+    "source": "404media.co",
+    "date": "2026-12-10T20:46:34Z",
+    "timestamp": 1796935594,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+    "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843641",
+    "source": "techcrunch.com",
+    "date": "2026-12-10T20:07:50Z",
+    "timestamp": 1796933270,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Sunflower's AI email app is designed to make your inbox a calmer place",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843609",
+    "source": "techcrunch.com",
+    "date": "2026-12-10T20:05:55Z",
+    "timestamp": 1796933155,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI can now do your taxes with readable Lean proofs",
+    "url": "https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843453",
+    "source": "pramaanalabs.ai",
+    "date": "2026-12-10T19:57:01Z",
+    "timestamp": 1796932621,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenAI Erlang SDK: Native AI Integration for Erlang/OTP",
+    "url": "https://medium.com/@vkatsuba/openai-erlang-sdk-native-ai-integration-for-erlang-otp-2b5ca4d97fe8",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843448",
+    "source": "medium.com",
+    "date": "2026-12-10T19:56:46Z",
+    "timestamp": 1796932606,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers",
+    "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+    "discussion_url": "https://news.ycombinator.com/item?id=50842546",
+    "source": "theguardian.com",
+    "date": "2026-12-10T19:01:52Z",
+    "timestamp": 1796929312,
     "category": "Physical AI"
   },
   {
-    "title": "Growing Brain Prize: grow the smallest AI brain from a 100 KB seed",
-    "url": "https://bennylabs.org/prizes/growing-brain/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832079",
-    "source": "bennylabs.org",
-    "date": "2026-12-10T01:29:42Z",
-    "timestamp": 1796866182,
-    "category": "Machine Learning"
+    "title": "A Denver man is trapping and egging Waymo's self-driving cars, police say",
+    "url": "https://www.washingtonpost.com/technology/2026/11/27/denver-man-is-trapping-egging-waymos-self-driving-cars-police-say/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50842312",
+    "source": "washingtonpost.com",
+    "date": "2026-12-10T18:47:34Z",
+    "timestamp": 1796928454,
+    "category": "Physical AI"
   },
   {
-    "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
-    "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-    "discussion_url": "https://news.ycombinator.com/item?id=50832074",
-    "source": "apnews.com",
-    "date": "2026-12-10T01:29:24Z",
-    "timestamp": 1796866164,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "discussion_url": "https://news.ycombinator.com/item?id=50831640",
-    "source": "github.com",
-    "date": "2026-12-10T00:41:24Z",
-    "timestamp": 1796863284,
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50838629",
+    "source": "techcrunch.com",
+    "date": "2026-12-10T14:25:32Z",
+    "timestamp": 1796912732,
     "category": "Computer Architecture"
-  },
-  {
-    "title": "Paradox Games: How We Use AI",
-    "url": "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50831427",
-    "source": "forum.paradoxplaza.com",
-    "date": "2026-12-10T00:19:46Z",
-    "timestamp": 1796861986,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Agentic AI based HPC simulation platform",
-    "url": "https://avetrion.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50831251",
-    "source": "avetrion.com",
-    "date": "2026-12-10T00:01:13Z",
-    "timestamp": 1796860873,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50831095",
-    "source": "cnbc.com",
-    "date": "2026-12-09T23:49:20Z",
-    "timestamp": 1796860160,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI and the Industrialization of Software",
-    "url": "https://dvshkn.com/blog/2026-01-09-on-ai-and-the-industrialization-of-software/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50830774",
-    "source": "dvshkn.com",
-    "date": "2026-12-09T23:26:00Z",
-    "timestamp": 1796858760,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "People Are Using AI for Divorce Advice and It's Driving Their Lawyers Crazy",
-    "url": "https://www.wsj.com/us-news/law/people-are-using-ai-for-divorce-advice-and-its-driving-their-lawyers-crazy-9b03b123",
-    "discussion_url": "https://news.ycombinator.com/item?id=50830743",
-    "source": "wsj.com",
-    "date": "2026-12-09T23:23:52Z",
-    "timestamp": 1796858632,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
-    "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50830537",
-    "source": "theatlantic.com",
-    "date": "2026-12-09T23:07:23Z",
-    "timestamp": 1796857643,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
-    "url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
-    "discussion_url": "https://news.ycombinator.com/item?id=50830534",
-    "source": "youtube.com",
-    "date": "2026-12-09T23:07:21Z",
-    "timestamp": 1796857641,
-    "category": "Machine Learning"
   },
   {
     "title": "GPUI Has Its Own Repository",
@@ -135,21 +144,12 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "url": "https://carol-lyh.github.io/Jeveration/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50805459",
-    "source": "carol-lyh.github.io",
-    "date": "2026-12-08T07:54:20Z",
-    "timestamp": 1796716460,
-    "category": "Computer Vision"
-  },
-  {
-    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-    "discussion_url": "https://news.ycombinator.com/item?id=50781892",
-    "source": "techpowerup.com",
-    "date": "2026-12-06T07:53:47Z",
-    "timestamp": 1796543627,
+    "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+    "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50793339",
+    "source": "causisresearch.com",
+    "date": "2026-12-07T10:05:13Z",
+    "timestamp": 1796637913,
     "category": "Computer Architecture"
   }
 ]
