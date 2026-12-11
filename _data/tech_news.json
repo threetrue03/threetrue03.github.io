@@ -1,138 +1,129 @@
 [
   {
-    "title": "Inference from the Makers of Pi",
-    "url": "https://radius.earendil.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50845647",
-    "source": "radius.earendil.com",
-    "date": "2026-12-10T22:30:56Z",
-    "timestamp": 1796941856,
+    "title": "U.S. Air Force to test Agility's Digit humanoid in aircraft inspections",
+    "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853828",
+    "source": "therobotreport.com",
+    "date": "2026-12-11T14:49:27Z",
+    "timestamp": 1797000567,
+    "category": "Physical AI"
+  },
+  {
+    "title": "US TRACE Act against open weight AI [pdf]",
+    "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853685",
+    "source": "d12t4t5x3vyizu.cloudfront.net",
+    "date": "2026-12-11T14:37:25Z",
+    "timestamp": 1796999845,
     "category": "Machine Learning"
   },
   {
-    "title": "AI porn website tops X's US trending list",
-    "url": "https://lovescape.com/lg/lovecutmoviemaker/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50845560",
-    "source": "lovescape.com",
-    "date": "2026-12-10T22:23:18Z",
-    "timestamp": 1796941398,
+    "title": "EU plans carve-outs on AI monitoring of workers' 'brain data'",
+    "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853659",
+    "source": "politico.eu",
+    "date": "2026-12-11T14:34:56Z",
+    "timestamp": 1796999696,
     "category": "Machine Learning"
   },
   {
-    "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
-    "discussion_url": "https://news.ycombinator.com/item?id=50845217",
-    "source": "bloomberg.com",
-    "date": "2026-12-10T21:56:26Z",
-    "timestamp": 1796939786,
+    "title": "Learn Über Claudish – Advent of AI Slop",
+    "url": "https://nablaone.github.io/advent-of-slop-08-learning-languages/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853431",
+    "source": "nablaone.github.io",
+    "date": "2026-12-11T14:19:30Z",
+    "timestamp": 1796998770,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
-    "url": "https://bulx.ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=50844706",
-    "source": "bulx.ai",
-    "date": "2026-12-10T21:21:55Z",
-    "timestamp": 1796937715,
+    "title": "Training an open-source, open-data AI detector",
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853341",
+    "source": "argmin.net",
+    "date": "2026-12-11T14:13:23Z",
+    "timestamp": 1796998403,
     "category": "Machine Learning"
   },
   {
-    "title": "The AI 'hackpocalypse' is coming for you",
-    "url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
-    "discussion_url": "https://news.ycombinator.com/item?id=50844700",
-    "source": "bbc.com",
-    "date": "2026-12-10T21:21:32Z",
-    "timestamp": 1796937692,
+    "title": "Ask HN: Should it be humans vs. AI or humans and AI?",
+    "url": "https://news.ycombinator.com/item?id=50853038",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853038",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-11T13:52:08Z",
+    "timestamp": 1796997128,
     "category": "Machine Learning"
   },
   {
-    "title": "Google engineer resigns over 'reckless pace of AI development'",
-    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50844664",
-    "source": "techcrunch.com",
-    "date": "2026-12-10T21:19:36Z",
-    "timestamp": 1796937576,
+    "title": "AI scrapers getting past Anubis? Add JavaScript so they can mine crypto",
+    "url": "https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852599",
+    "source": "gladeart.com",
+    "date": "2026-12-11T13:27:17Z",
+    "timestamp": 1796995637,
     "category": "Machine Learning"
   },
   {
-    "title": "Fly.io LLM Leaderboard",
-    "url": "https://fly.io/evals",
-    "discussion_url": "https://news.ycombinator.com/item?id=50844601",
-    "source": "fly.io",
-    "date": "2026-12-10T21:15:16Z",
-    "timestamp": 1796937316,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Horsemen of the Attention Economy Apocalypse Want You Hooked on Endless AI Slop",
-    "url": "https://www.404media.co/perfect-intelligent-media/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50844167",
-    "source": "404media.co",
-    "date": "2026-12-10T20:46:34Z",
-    "timestamp": 1796935594,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-    "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50843641",
-    "source": "techcrunch.com",
-    "date": "2026-12-10T20:07:50Z",
-    "timestamp": 1796933270,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Sunflower's AI email app is designed to make your inbox a calmer place",
-    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50843609",
-    "source": "techcrunch.com",
-    "date": "2026-12-10T20:05:55Z",
-    "timestamp": 1796933155,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI can now do your taxes with readable Lean proofs",
-    "url": "https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs",
-    "discussion_url": "https://news.ycombinator.com/item?id=50843453",
-    "source": "pramaanalabs.ai",
-    "date": "2026-12-10T19:57:01Z",
-    "timestamp": 1796932621,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "OpenAI Erlang SDK: Native AI Integration for Erlang/OTP",
-    "url": "https://medium.com/@vkatsuba/openai-erlang-sdk-native-ai-integration-for-erlang-otp-2b5ca4d97fe8",
-    "discussion_url": "https://news.ycombinator.com/item?id=50843448",
-    "source": "medium.com",
-    "date": "2026-12-10T19:56:46Z",
-    "timestamp": 1796932606,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers",
-    "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-    "discussion_url": "https://news.ycombinator.com/item?id=50842546",
+    "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'",
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852374",
     "source": "theguardian.com",
-    "date": "2026-12-10T19:01:52Z",
-    "timestamp": 1796929312,
+    "date": "2026-12-11T13:07:54Z",
+    "timestamp": 1796994474,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Qwen 4 lowers the barrier for local AI by offloading 20B params to SSD or RAM",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852285",
+    "source": "tomshardware.com",
+    "date": "2026-12-11T12:58:43Z",
+    "timestamp": 1796993923,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Europeans split on Tesla's self-driving tech as EU vote nears",
+    "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852264",
+    "source": "reuters.com",
+    "date": "2026-12-11T12:56:22Z",
+    "timestamp": 1796993782,
     "category": "Physical AI"
   },
   {
-    "title": "A Denver man is trapping and egging Waymo's self-driving cars, police say",
-    "url": "https://www.washingtonpost.com/technology/2026/11/27/denver-man-is-trapping-egging-waymos-self-driving-cars-police-say/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50842312",
-    "source": "washingtonpost.com",
-    "date": "2026-12-10T18:47:34Z",
-    "timestamp": 1796928454,
-    "category": "Physical AI"
+    "title": "Finish engineering – the half AI doesn't make cheap",
+    "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852245",
+    "source": "roderick.dev",
+    "date": "2026-12-11T12:53:56Z",
+    "timestamp": 1796993636,
+    "category": "Machine Learning"
   },
   {
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50838629",
-    "source": "techcrunch.com",
-    "date": "2026-12-10T14:25:32Z",
-    "timestamp": 1796912732,
-    "category": "Computer Architecture"
+    "title": "Google Stops Working on TensorFlow",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852167",
+    "source": "theregister.com",
+    "date": "2026-12-11T12:45:46Z",
+    "timestamp": 1796993146,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenEvolve experiment: a textbook algorithm outperformed LLM-generated solutions [video]",
+    "url": "https://www.youtube.com/watch?v=awDqhZmY58A",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852130",
+    "source": "youtube.com",
+    "date": "2026-12-11T12:42:08Z",
+    "timestamp": 1796992928,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+    "source": "impidev.substack.com",
+    "date": "2026-12-11T12:28:05Z",
+    "timestamp": 1796992085,
+    "category": "Machine Learning"
   },
   {
     "title": "GPUI Has Its Own Repository",
@@ -150,6 +141,15 @@
     "source": "causisresearch.com",
     "date": "2026-12-07T10:05:13Z",
     "timestamp": 1796637913,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+    "discussion_url": "https://news.ycombinator.com/item?id=50781892",
+    "source": "techpowerup.com",
+    "date": "2026-12-06T07:53:47Z",
+    "timestamp": 1796543627,
     "category": "Computer Architecture"
   }
 ]
