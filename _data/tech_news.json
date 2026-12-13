@@ -1,138 +1,156 @@
 [
   {
-    "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
-    "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872590",
-    "source": "mediapost.com",
-    "date": "2026-12-13T03:32:38Z",
-    "timestamp": 1797132758,
+    "title": "FFmate 2.3.0 brings full MCP support for AI triggered media (FFmpeg) workflows",
+    "url": "https://docs.ffmate.io/docs/release-notes",
+    "discussion_url": "https://news.ycombinator.com/item?id=50881409",
+    "source": "docs.ffmate.io",
+    "date": "2026-12-13T21:18:02Z",
+    "timestamp": 1797196682,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Uptime monitoring for AI features, not just status codes",
-    "url": "https://spotdowntime.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872571",
-    "source": "spotdowntime.com",
-    "date": "2026-12-13T03:28:24Z",
-    "timestamp": 1797132504,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI Is Killing Capitalism. No",
-    "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872448",
-    "source": "populartechnology.substack.com",
-    "date": "2026-12-13T03:06:10Z",
-    "timestamp": 1797131170,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
-    "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872368",
-    "source": "ibtimes.com",
-    "date": "2026-12-13T02:51:49Z",
-    "timestamp": 1797130309,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI Effect",
-    "url": "https://en.wikipedia.org/wiki/AI_effect",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872297",
-    "source": "en.wikipedia.org",
-    "date": "2026-12-13T02:41:12Z",
-    "timestamp": 1797129672,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Jonathan Blow on Why LLMs Can't Reason About Code [video]",
-    "url": "https://www.youtube.com/watch?v=aDiFBrINouA",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872261",
+    "title": "What Happened to the Humane AI Pin? [video]",
+    "url": "https://www.youtube.com/watch?v=6n-UOZkX_ok",
+    "discussion_url": "https://news.ycombinator.com/item?id=50881346",
     "source": "youtube.com",
-    "date": "2026-12-13T02:32:33Z",
-    "timestamp": 1797129153,
+    "date": "2026-12-13T21:12:33Z",
+    "timestamp": 1797196353,
     "category": "Machine Learning"
   },
   {
-    "title": "65c816 CPU: The Chip in the Apple IIgs, SNES, and More",
-    "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50872047",
-    "source": "dfarq.homeip.net",
-    "date": "2026-12-13T01:54:56Z",
-    "timestamp": 1797126896,
+    "title": "F1 Embraces GPUs and Machine Learning in 2028 Under New 125 KW CFD Limit",
+    "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+    "discussion_url": "https://news.ycombinator.com/item?id=50881344",
+    "source": "tomshardware.com",
+    "date": "2026-12-13T21:12:28Z",
+    "timestamp": 1797196348,
     "category": "Computer Architecture"
   },
   {
-    "title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
-    "url": "https://www.youtube.com/watch?v=-JlxuQ7tPgQ",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871831",
-    "source": "youtube.com",
-    "date": "2026-12-13T01:19:53Z",
-    "timestamp": 1797124793,
+    "title": "Who decides if an AI is 'aligned'?",
+    "url": "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43",
+    "discussion_url": "https://news.ycombinator.com/item?id=50881174",
+    "source": "wsj.com",
+    "date": "2026-12-13T21:00:22Z",
+    "timestamp": 1797195622,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
-    "url": "https://github.com/NotYuSheng/TracePcap",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871796",
+    "title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
+    "url": "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50880885",
+    "source": "mlq.ai",
+    "date": "2026-12-13T20:38:55Z",
+    "timestamp": 1797194335,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "I built 2 AI symbients. They call me their 'flesh ambassador.'",
+    "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+    "discussion_url": "https://news.ycombinator.com/item?id=50880288",
+    "source": "businessinsider.com",
+    "date": "2026-12-13T19:45:17Z",
+    "timestamp": 1797191117,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Claude users' biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50880159",
+    "source": "techcrunch.com",
+    "date": "2026-12-13T19:34:30Z",
+    "timestamp": 1797190470,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Mythra – AI Production Studio",
+    "url": "https://github.com/Subsidy2032/Mythra",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879890",
     "source": "github.com",
-    "date": "2026-12-13T01:14:04Z",
-    "timestamp": 1797124444,
+    "date": "2026-12-13T19:08:33Z",
+    "timestamp": 1797188913,
     "category": "Machine Learning"
   },
   {
-    "title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871767",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+    "source": "sid.ai",
+    "date": "2026-12-13T19:06:06Z",
+    "timestamp": 1797188766,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879674",
+    "source": "air.security",
+    "date": "2026-12-13T18:47:49Z",
+    "timestamp": 1797187669,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "New York Is Using AI to Clean Up 'Policy Sludge'",
+    "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879656",
+    "source": "wired.com",
+    "date": "2026-12-13T18:45:56Z",
+    "timestamp": 1797187556,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
+    "url": "https://arxiv.org/abs/2612.06455",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879591",
+    "source": "arxiv.org",
+    "date": "2026-12-13T18:39:10Z",
+    "timestamp": 1797187150,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Robot 'Children' Are Becoming Real Family in Aging Japan",
+    "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879494",
     "source": "bloomberg.com",
-    "date": "2026-12-13T01:09:45Z",
-    "timestamp": 1797124185,
+    "date": "2026-12-13T18:29:20Z",
+    "timestamp": 1797186560,
+    "category": "Physical AI"
+  },
+  {
+    "title": "The AI Avalanche Continues to Sweep over Math",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879488",
+    "source": "quantamagazine.org",
+    "date": "2026-12-13T18:28:44Z",
+    "timestamp": 1797186524,
     "category": "Machine Learning"
   },
   {
-    "title": "Opening the datasets behind our AI weather models",
-    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871609",
-    "source": "deepmind.google",
-    "date": "2026-12-13T00:47:55Z",
-    "timestamp": 1797122875,
+    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50879445",
+    "source": "the-decoder.com",
+    "date": "2026-12-13T18:24:28Z",
+    "timestamp": 1797186268,
     "category": "Machine Learning"
   },
   {
-    "title": "The Superpowers plugin is probably making your AI coding agent worse",
-    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871497",
-    "source": "randalolson.com",
-    "date": "2026-12-13T00:33:44Z",
-    "timestamp": 1797122024,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Vittra – Byte-level Recurrent PonderNet with 765 paged MoE experts on one GPU",
-    "url": "https://github.com/huldrestreet/Vittra",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871312",
-    "source": "github.com",
-    "date": "2026-12-13T00:10:20Z",
-    "timestamp": 1797120620,
+    "title": "A 35B-parameter model on 6 GB GPU",
+    "url": "https://emanuelepaiano.github.io/rustico/en/index.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50878309",
+    "source": "emanuelepaiano.github.io",
+    "date": "2026-12-13T16:31:47Z",
+    "timestamp": 1797179507,
     "category": "Computer Architecture"
   },
   {
-    "title": "The AI Chop Shop: Everything You Ship Will Be Stolen [video]",
-    "url": "https://www.youtube.com/watch?v=JCUUAS0cEDc",
-    "discussion_url": "https://news.ycombinator.com/item?id=50871269",
-    "source": "youtube.com",
-    "date": "2026-12-13T00:05:34Z",
-    "timestamp": 1797120334,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Amazon testing four-legged delivery robots in Austin",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50869788",
-    "source": "cnbc.com",
-    "date": "2026-12-12T21:24:12Z",
-    "timestamp": 1797110652,
-    "category": "Physical AI"
+    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
+    "url": "https://dedicatedtosoftware.com/ports/half-life-2/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50877922",
+    "source": "dedicatedtosoftware.com",
+    "date": "2026-12-13T16:01:03Z",
+    "timestamp": 1797177663,
+    "category": "Computer Architecture"
   },
   {
     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
@@ -144,57 +162,12 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "GM's China venture claims 10k orders for self-driving logistics line",
-    "url": "https://heavytechasia.com/gms-china-venture-claims-10-000-orders-for-self-driving-logistics-line/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50868822",
-    "source": "heavytechasia.com",
-    "date": "2026-12-12T19:42:39Z",
-    "timestamp": 1797104559,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
-    "url": "https://twitter.com/Tjernlund/status/2130014687328715242",
-    "discussion_url": "https://news.ycombinator.com/item?id=50868811",
-    "source": "twitter.com",
-    "date": "2026-12-12T19:41:35Z",
-    "timestamp": 1797104495,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal",
-    "url": "https://github.com/antirez/cohere-asr.c",
-    "discussion_url": "https://news.ycombinator.com/item?id=50868755",
-    "source": "github.com",
-    "date": "2026-12-12T19:35:45Z",
-    "timestamp": 1797104145,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-    "url": "https://rdui.app",
-    "discussion_url": "https://news.ycombinator.com/item?id=50862399",
-    "source": "rdui.app",
-    "date": "2026-12-12T03:38:42Z",
-    "timestamp": 1797046722,
-    "category": "Computer Architecture"
-  },
-  {
     "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
     "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
     "discussion_url": "https://news.ycombinator.com/item?id=50856949",
     "source": "riscv.org",
     "date": "2026-12-11T18:23:01Z",
     "timestamp": 1797013381,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-    "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50854813",
-    "source": "nyanpasu64.gitlab.io",
-    "date": "2026-12-11T15:56:12Z",
-    "timestamp": 1797004572,
     "category": "Computer Architecture"
   }
 ]
