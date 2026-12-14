@@ -1,155 +1,137 @@
 [
   {
-    "title": "FFmate 2.3.0 brings full MCP support for AI triggered media (FFmpeg) workflows",
-    "url": "https://docs.ffmate.io/docs/release-notes",
-    "discussion_url": "https://news.ycombinator.com/item?id=50881409",
-    "source": "docs.ffmate.io",
-    "date": "2026-12-13T21:18:02Z",
-    "timestamp": 1797196682,
+    "title": "AI Graduated College for Me",
+    "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50889996",
+    "source": "nytimes.com",
+    "date": "2026-12-14T13:55:14Z",
+    "timestamp": 1797256514,
     "category": "Machine Learning"
   },
   {
-    "title": "What Happened to the Humane AI Pin? [video]",
-    "url": "https://www.youtube.com/watch?v=6n-UOZkX_ok",
-    "discussion_url": "https://news.ycombinator.com/item?id=50881346",
-    "source": "youtube.com",
-    "date": "2026-12-13T21:12:33Z",
-    "timestamp": 1797196353,
+    "title": "Current State of AI for Mathemathics",
+    "url": "https://j-stoerk.github.io/post-popping-the-convex-hull.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50889264",
+    "source": "j-stoerk.github.io",
+    "date": "2026-12-14T13:01:08Z",
+    "timestamp": 1797253268,
     "category": "Machine Learning"
   },
   {
-    "title": "F1 Embraces GPUs and Machine Learning in 2028 Under New 125 KW CFD Limit",
-    "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
-    "discussion_url": "https://news.ycombinator.com/item?id=50881344",
+    "title": "Ask HN: Could AI models hide notes for their next generation in public text?",
+    "url": "https://news.ycombinator.com/item?id=50889031",
+    "discussion_url": "https://news.ycombinator.com/item?id=50889031",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-14T12:41:59Z",
+    "timestamp": 1797252119,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Backprop, Occasionally: Training a 3B LLM on Gaming GPUs Over the Internet",
+    "url": "https://ondrejkuchta.github.io/backprop-occasionally/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888927",
+    "source": "ondrejkuchta.github.io",
+    "date": "2026-12-14T12:33:00Z",
+    "timestamp": 1797251580,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888828",
+    "source": "designboom.com",
+    "date": "2026-12-14T12:20:10Z",
+    "timestamp": 1797250810,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Is Not Intelligent",
+    "url": "https://firstthings.com/ai-is-not-intelligent/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888819",
+    "source": "firstthings.com",
+    "date": "2026-12-14T12:19:32Z",
+    "timestamp": 1797250772,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Doomer arguments are surprisingly unpersuasive",
+    "url": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888817",
+    "source": "blog.caseyhandmer.com",
+    "date": "2026-12-14T12:19:29Z",
+    "timestamp": 1797250769,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "When will AI start improving itself recursively?",
+    "url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888783",
+    "source": "economist.com",
+    "date": "2026-12-14T12:15:32Z",
+    "timestamp": 1797250532,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Australian researchers create font to frustrate AI bots",
+    "url": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888669",
+    "source": "techxplore.com",
+    "date": "2026-12-14T12:03:27Z",
+    "timestamp": 1797249807,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: An inference control plane for Kubernetes",
+    "url": "https://kinference.ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888667",
+    "source": "kinference.ai",
+    "date": "2026-12-14T12:03:22Z",
+    "timestamp": 1797249802,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What are you teaching your kids to stay competitive in AI era?",
+    "url": "https://news.ycombinator.com/item?id=50888605",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888605",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-14T11:56:23Z",
+    "timestamp": 1797249383,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Computers",
+    "url": "https://stratechery.com/2026/ai-computers/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888573",
+    "source": "stratechery.com",
+    "date": "2026-12-14T11:52:18Z",
+    "timestamp": 1797249138,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ugh, Fine, Let's Talk About AI",
+    "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888512",
+    "source": "buttondown.com",
+    "date": "2026-12-14T11:40:43Z",
+    "timestamp": 1797248443,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Developer runs Microsoft Word 1.0 inside a GPU shader",
+    "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888456",
     "source": "tomshardware.com",
-    "date": "2026-12-13T21:12:28Z",
-    "timestamp": 1797196348,
+    "date": "2026-12-14T11:33:11Z",
+    "timestamp": 1797247991,
     "category": "Computer Architecture"
   },
   {
-    "title": "Who decides if an AI is 'aligned'?",
-    "url": "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43",
-    "discussion_url": "https://news.ycombinator.com/item?id=50881174",
-    "source": "wsj.com",
-    "date": "2026-12-13T21:00:22Z",
-    "timestamp": 1797195622,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
-    "url": "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50880885",
-    "source": "mlq.ai",
-    "date": "2026-12-13T20:38:55Z",
-    "timestamp": 1797194335,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "I built 2 AI symbients. They call me their 'flesh ambassador.'",
-    "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
-    "discussion_url": "https://news.ycombinator.com/item?id=50880288",
-    "source": "businessinsider.com",
-    "date": "2026-12-13T19:45:17Z",
-    "timestamp": 1797191117,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Claude users' biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50880159",
-    "source": "techcrunch.com",
-    "date": "2026-12-13T19:34:30Z",
-    "timestamp": 1797190470,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Mythra – AI Production Studio",
-    "url": "https://github.com/Subsidy2032/Mythra",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879890",
-    "source": "github.com",
-    "date": "2026-12-13T19:08:33Z",
-    "timestamp": 1797188913,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879862",
-    "source": "sid.ai",
-    "date": "2026-12-13T19:06:06Z",
-    "timestamp": 1797188766,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879674",
-    "source": "air.security",
-    "date": "2026-12-13T18:47:49Z",
-    "timestamp": 1797187669,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "New York Is Using AI to Clean Up 'Policy Sludge'",
-    "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879656",
-    "source": "wired.com",
-    "date": "2026-12-13T18:45:56Z",
-    "timestamp": 1797187556,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
-    "url": "https://arxiv.org/abs/2612.06455",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879591",
-    "source": "arxiv.org",
-    "date": "2026-12-13T18:39:10Z",
-    "timestamp": 1797187150,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Robot 'Children' Are Becoming Real Family in Aging Japan",
-    "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879494",
-    "source": "bloomberg.com",
-    "date": "2026-12-13T18:29:20Z",
-    "timestamp": 1797186560,
-    "category": "Physical AI"
-  },
-  {
-    "title": "The AI Avalanche Continues to Sweep over Math",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879488",
-    "source": "quantamagazine.org",
-    "date": "2026-12-13T18:28:44Z",
-    "timestamp": 1797186524,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50879445",
-    "source": "the-decoder.com",
-    "date": "2026-12-13T18:24:28Z",
-    "timestamp": 1797186268,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "A 35B-parameter model on 6 GB GPU",
-    "url": "https://emanuelepaiano.github.io/rustico/en/index.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50878309",
-    "source": "emanuelepaiano.github.io",
-    "date": "2026-12-13T16:31:47Z",
-    "timestamp": 1797179507,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
-    "url": "https://dedicatedtosoftware.com/ports/half-life-2/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50877922",
-    "source": "dedicatedtosoftware.com",
-    "date": "2026-12-13T16:01:03Z",
-    "timestamp": 1797177663,
+    "title": "SphereLUT – Zero-multiply K(4) lattice LLM runtime (C++20, CUDA/AVX-512, Lean 4)",
+    "url": "https://jordanendres.com/spherelut",
+    "discussion_url": "https://news.ycombinator.com/item?id=50885023",
+    "source": "jordanendres.com",
+    "date": "2026-12-14T04:02:28Z",
+    "timestamp": 1797220948,
     "category": "Computer Architecture"
   },
   {
@@ -159,15 +141,6 @@
     "source": "tunbury.org",
     "date": "2026-12-12T21:13:04Z",
     "timestamp": 1797109984,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50856949",
-    "source": "riscv.org",
-    "date": "2026-12-11T18:23:01Z",
-    "timestamp": 1797013381,
     "category": "Computer Architecture"
   }
 ]
