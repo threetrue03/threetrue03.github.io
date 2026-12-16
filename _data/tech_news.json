@@ -1,155 +1,146 @@
 [
   {
-    "title": "OpenAI pitches new federal, global AI agencies",
-    "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904864",
-    "source": "axios.com",
-    "date": "2026-12-15T13:53:29Z",
-    "timestamp": 1797342809,
+    "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for",
+    "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+    "discussion_url": "https://news.ycombinator.com/item?id=50916495",
+    "source": "euronews.com",
+    "date": "2026-12-16T08:22:45Z",
+    "timestamp": 1797409365,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: What will the post AI society look like?",
-    "url": "https://news.ycombinator.com/item?id=50904573",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904573",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-15T13:30:04Z",
-    "timestamp": 1797341404,
+    "title": "When Google's AI Told a Teen to Cut Off Her Parents",
+    "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+    "discussion_url": "https://news.ycombinator.com/item?id=50916373",
+    "source": "wsj.com",
+    "date": "2026-12-16T08:05:07Z",
+    "timestamp": 1797408307,
     "category": "Machine Learning"
   },
   {
-    "title": "Tailfin – A WebGPU flight simulator for the browser",
-    "url": "https://github.com/felixpy/tailfin",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904528",
-    "source": "github.com",
-    "date": "2026-12-15T13:26:05Z",
-    "timestamp": 1797341165,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Pick Your Apocalypse: Climate vs. AI Doom",
-    "url": "https://electricnotes.news/p/pick-your-apocalypse-climate-vs-ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904524",
-    "source": "electricnotes.news",
-    "date": "2026-12-15T13:25:48Z",
-    "timestamp": 1797341148,
+    "title": "The Top 100 AI Papers in 2026 - alphaXiv",
+    "url": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915853",
+    "source": "alphaxiv.org",
+    "date": "2026-12-16T06:50:50Z",
+    "timestamp": 1797403850,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: NAK (nak://), the web rebuilt as sandboxed RISC-V apps over QUIC",
-    "url": "https://petros-papatheodorou.dev/writing/nak/introducing-nak/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904484",
-    "source": "petros-papatheodorou.dev",
-    "date": "2026-12-15T13:21:08Z",
-    "timestamp": 1797340868,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904408",
-    "source": "marginalrevolution.com",
-    "date": "2026-12-15T13:12:35Z",
-    "timestamp": 1797340355,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Dangerous AI incident could be weeks away, warns UK PM",
-    "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904354",
-    "source": "bbc.com",
-    "date": "2026-12-15T13:07:08Z",
-    "timestamp": 1797340028,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Cloudflare says the world doesn't have enough CPUs to run agents, so it wants to",
-    "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-    "discussion_url": "https://news.ycombinator.com/item?id=50904290",
-    "source": "theregister.com",
-    "date": "2026-12-15T13:01:20Z",
-    "timestamp": 1797339680,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Is AI being built faster than it can pay for itself?",
-    "url": "https://artificialliabilities.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903832",
-    "source": "artificialliabilities.com",
-    "date": "2026-12-15T12:12:16Z",
-    "timestamp": 1797336736,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "LLMs Set Alert Thresholds",
-    "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903767",
-    "source": "entropicthoughts.com",
-    "date": "2026-12-15T12:04:46Z",
-    "timestamp": 1797336286,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
-    "url": "https://swfactory.org/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903665",
-    "source": "swfactory.org",
-    "date": "2026-12-15T11:49:51Z",
-    "timestamp": 1797335391,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The centaur phase is over. The AI labs have set Talos in motion",
-    "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903498",
-    "source": "scholarlyfutures.substack.com",
-    "date": "2026-12-15T11:23:44Z",
-    "timestamp": 1797333824,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "How Can I Prove This Wasn't Written by an LLM?",
-    "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903407",
-    "source": "matduggan.com",
-    "date": "2026-12-15T11:09:00Z",
-    "timestamp": 1797332940,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-    "url": "https://news.ycombinator.com/item?id=50903238",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903238",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-15T10:40:41Z",
-    "timestamp": 1797331241,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ipse: Life as local Markdown files, for any AI via MCP",
-    "url": "https://github.com/Loren844/ipse",
-    "discussion_url": "https://news.ycombinator.com/item?id=50903075",
-    "source": "github.com",
-    "date": "2026-12-15T10:13:57Z",
-    "timestamp": 1797329637,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug)",
-    "url": "https://sloptotal.com/research/distilling-45k-ai-detector-scans-cpu-onnx-2026/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50902728",
-    "source": "sloptotal.com",
-    "date": "2026-12-15T09:23:15Z",
-    "timestamp": 1797326595,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Oracle said it sold Microsoft's abandoned GPUs",
-    "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50901512",
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915812",
     "source": "techcrunch.com",
-    "date": "2026-12-15T06:10:31Z",
-    "timestamp": 1797315031,
+    "date": "2026-12-16T06:45:29Z",
+    "timestamp": 1797403529,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+    "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915677",
+    "source": "ft.com",
+    "date": "2026-12-16T06:22:35Z",
+    "timestamp": 1797402155,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
+    "url": "https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915655",
+    "source": "aivideowatch.com",
+    "date": "2026-12-16T06:18:59Z",
+    "timestamp": 1797401939,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
+    "url": "https://twitter.com/drfeifei/status/2132898744165392806",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915606",
+    "source": "twitter.com",
+    "date": "2026-12-16T06:10:41Z",
+    "timestamp": 1797401441,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50915073",
+    "source": "randalolson.com",
+    "date": "2026-12-16T04:54:24Z",
+    "timestamp": 1797396864,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "url": "https://github.com/yazinsai/localgpt",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914919",
+    "source": "github.com",
+    "date": "2026-12-16T04:35:52Z",
+    "timestamp": 1797395752,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Undermines Decades of Research on Human Happiness",
+    "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914505",
+    "source": "fast.ai",
+    "date": "2026-12-16T03:35:34Z",
+    "timestamp": 1797392134,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914441",
+    "source": "krebsonsecurity.com",
+    "date": "2026-12-16T03:26:39Z",
+    "timestamp": 1797391599,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Allstate Blames Service Outage on AI Cyber Attack",
+    "url": "https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914218",
+    "source": "chicagobusiness.com",
+    "date": "2026-12-16T02:55:35Z",
+    "timestamp": 1797389735,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nepal's Proposed AI Data Centre Should Pay Rent in GPUs",
+    "url": "https://www.jonathanclarke.ie/2026/12/10/nepal-ai-data-centre-should-pay-rent-in-gpus.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914110",
+    "source": "jonathanclarke.ie",
+    "date": "2026-12-16T02:40:33Z",
+    "timestamp": 1797388833,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Paper Simulation for Robotics",
+    "url": "https://github.com/leanmcp/papersolver",
+    "discussion_url": "https://news.ycombinator.com/item?id=50913514",
+    "source": "github.com",
+    "date": "2026-12-16T01:26:33Z",
+    "timestamp": 1797384393,
+    "category": "Physical AI"
+  },
+  {
+    "title": "What if GPUs could share their local storage?",
+    "url": "https://gradientflow.substack.com/p/your-gpus-are-probably-waiting-on",
+    "discussion_url": "https://news.ycombinator.com/item?id=50913495",
+    "source": "gradientflow.substack.com",
+    "date": "2026-12-16T01:24:08Z",
+    "timestamp": 1797384248,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+    "url": "https://github.com/cleett/amda",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906026",
+    "source": "github.com",
+    "date": "2026-12-15T15:21:50Z",
+    "timestamp": 1797348110,
     "category": "Computer Architecture"
   },
   {
@@ -168,15 +159,6 @@
     "source": "notebookcheck.net",
     "date": "2026-12-13T04:18:08Z",
     "timestamp": 1797135488,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-    "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50854813",
-    "source": "nyanpasu64.gitlab.io",
-    "date": "2026-12-11T15:56:12Z",
-    "timestamp": 1797004572,
     "category": "Computer Architecture"
   }
 ]
