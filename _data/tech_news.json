@@ -1,164 +1,146 @@
 [
   {
-    "title": "Did any processor implement an integer square root instruction? (2024)",
-    "url": "https://retrocomputing.stackexchange.com/questions/29787/did-any-processor-implement-an-integer-square-root-instruction",
-    "discussion_url": "https://news.ycombinator.com/item?id=50931105",
-    "source": "retrocomputing.stackexchange.com",
-    "date": "2026-12-17T05:22:16Z",
-    "timestamp": 1797484936,
+    "title": "Signs of the times: AI tools are taking takeaway posters into the uncanny valley",
+    "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934741",
+    "source": "theguardian.com",
+    "date": "2026-12-17T12:25:45Z",
+    "timestamp": 1797510345,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+    "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934735",
+    "source": "wsj.com",
+    "date": "2026-12-17T12:24:57Z",
+    "timestamp": 1797510297,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Expanding choice, control and transparency over Gen AI across Creative Cloud",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934723",
+    "source": "blog.adobe.com",
+    "date": "2026-12-17T12:23:48Z",
+    "timestamp": 1797510228,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Questions (Benedict Evans presentation) [pdf]",
+    "url": "https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934582",
+    "source": "static1.squarespace.com",
+    "date": "2026-12-17T12:08:13Z",
+    "timestamp": 1797509293,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Pentest Agents Are Now Running Supply Chain Attacks",
+    "url": "https://safedep.io/blog/artex-in-the-wild",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934393",
+    "source": "safedep.io",
+    "date": "2026-12-17T11:50:20Z",
+    "timestamp": 1797508220,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: CouncilAI – an LLM council desktop app for Windows, with local models",
+    "url": "https://councilai.ca/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934342",
+    "source": "councilai.ca",
+    "date": "2026-12-17T11:45:10Z",
+    "timestamp": 1797507910,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)",
+    "url": "https://evaldiff.miaodui.workers.dev/try",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934326",
+    "source": "evaldiff.miaodui.workers.dev",
+    "date": "2026-12-17T11:43:35Z",
+    "timestamp": 1797507815,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934239",
+    "source": "arstechnica.com",
+    "date": "2026-12-17T11:32:09Z",
+    "timestamp": 1797507129,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Microsoft appears to skip WinUI for GPUI in rebuilt Xbox PC app",
+    "url": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934103",
+    "source": "windowslatest.com",
+    "date": "2026-12-17T11:14:44Z",
+    "timestamp": 1797506084,
     "category": "Computer Architecture"
   },
   {
-    "title": "SphereLUT – Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
-    "url": "https://github.com/inSeas0n/SphereLUT",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930806",
+    "title": "Workers with Bodycams Are Training AI to Do Their Jobs",
+    "url": "https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782",
+    "discussion_url": "https://news.ycombinator.com/item?id=50934046",
+    "source": "wsj.com",
+    "date": "2026-12-17T11:07:00Z",
+    "timestamp": 1797505620,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)",
+    "url": "https://github.com/zach0028/oxil/blob/main/docs/DIRECT_METAL_ENGINE.md",
+    "discussion_url": "https://news.ycombinator.com/item?id=50933973",
     "source": "github.com",
-    "date": "2026-12-17T04:43:08Z",
-    "timestamp": 1797482588,
+    "date": "2026-12-17T10:59:34Z",
+    "timestamp": 1797505174,
     "category": "Machine Learning"
   },
   {
-    "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides in LLMs",
-    "url": "https://arxiv.org/abs/2612.03914",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930794",
-    "source": "arxiv.org",
-    "date": "2026-12-17T04:40:44Z",
-    "timestamp": 1797482444,
+    "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
+    "url": "https://github.com/inoion/Stream-Next-Fest",
+    "discussion_url": "https://news.ycombinator.com/item?id=50933884",
+    "source": "github.com",
+    "date": "2026-12-17T10:51:28Z",
+    "timestamp": 1797504688,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: Is all AI work \"slop\"? Is solving mathematics conjectures \"slop\"?",
-    "url": "https://news.ycombinator.com/item?id=50930676",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930676",
+    "title": "Huawei Atlas 350 The Atlas 350 is Huawei's 2026 NPU",
+    "url": "https://flopper.io/gpu/huawei-atlas-350",
+    "discussion_url": "https://news.ycombinator.com/item?id=50933628",
+    "source": "flopper.io",
+    "date": "2026-12-17T10:20:44Z",
+    "timestamp": 1797502844,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
+    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+    "discussion_url": "https://news.ycombinator.com/item?id=50933601",
+    "source": "theguardian.com",
+    "date": "2026-12-17T10:17:38Z",
+    "timestamp": 1797502658,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "discussion_url": "https://news.ycombinator.com/item?id=50933107",
     "source": "news.ycombinator.com",
-    "date": "2026-12-17T04:21:06Z",
-    "timestamp": 1797481266,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
-    "url": "https://github.com/Kram-Org/relay",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930618",
-    "source": "github.com",
-    "date": "2026-12-17T04:14:56Z",
-    "timestamp": 1797480896,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "So when AI generates 1M Oscar-worthy movies a day, what then?",
-    "url": "https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930541",
-    "source": "ivanca.github.io",
-    "date": "2026-12-17T04:04:43Z",
-    "timestamp": 1797480283,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
-    "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930501",
-    "source": "reuters.com",
-    "date": "2026-12-17T04:00:23Z",
-    "timestamp": 1797480023,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Desmi: Small Language Model in Stock Desmos",
-    "url": "https://www.desmos.com/calculator/ir7m5hxup3",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930099",
-    "source": "desmos.com",
-    "date": "2026-12-17T03:13:16Z",
-    "timestamp": 1797477196,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI free tier will be abused. Here's what we did about it",
-    "url": "https://trytex.ai/blog/free-credit-is-cash",
-    "discussion_url": "https://news.ycombinator.com/item?id=50930040",
-    "source": "trytex.ai",
-    "date": "2026-12-17T03:06:26Z",
-    "timestamp": 1797476786,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929977",
-    "source": "sarajacobs.house.gov",
-    "date": "2026-12-17T02:59:38Z",
-    "timestamp": 1797476378,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Researchers at a NeurIPS showed AI models struggle with biology",
-    "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929835",
-    "source": "statnews.com",
-    "date": "2026-12-17T02:42:37Z",
-    "timestamp": 1797475357,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "How my family is preparing for a global AI cyber attack",
-    "url": "https://titusblair.com/writing/ai-cyber-attack-family-plan/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929824",
-    "source": "titusblair.com",
-    "date": "2026-12-17T02:41:57Z",
-    "timestamp": 1797475317,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Teaching an image model to erase objects made it better at generating them 24gb",
-    "url": "https://github.com/infectedresearch/kraken-r1",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929822",
-    "source": "github.com",
-    "date": "2026-12-17T02:41:54Z",
-    "timestamp": 1797475314,
-    "category": "Computer Vision"
-  },
-  {
-    "title": "Rob the Bots: Free Robot Mascots in SVG, PNG, WebP, GIF and ICO",
-    "url": "https://robots.dosa.dev/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929599",
-    "source": "robots.dosa.dev",
-    "date": "2026-12-17T02:12:15Z",
-    "timestamp": 1797473535,
-    "category": "Physical AI"
-  },
-  {
-    "title": "The State of AI in Higher Education (2026 faculty survey)",
-    "url": "https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education",
-    "discussion_url": "https://news.ycombinator.com/item?id=50929399",
-    "source": "aaup.org",
-    "date": "2026-12-17T01:51:43Z",
-    "timestamp": 1797472303,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Keyhole –Rust inference engine for MoE larger than your GPU (AMD Optimized)",
-    "url": "https://github.com/iTroy0/Keyhole",
-    "discussion_url": "https://news.ycombinator.com/item?id=50928572",
-    "source": "github.com",
-    "date": "2026-12-17T00:36:22Z",
-    "timestamp": 1797467782,
+    "date": "2026-12-17T09:18:12Z",
+    "timestamp": 1797499092,
     "category": "Computer Architecture"
   },
   {
-    "title": "From GPUs to Wafers: How Gimlet Built the First Heterogeneous Inference Cloud",
-    "url": "https://gimletlabs.ai/blog/gpus-to-wafers",
-    "discussion_url": "https://news.ycombinator.com/item?id=50928066",
-    "source": "gimletlabs.ai",
-    "date": "2026-12-16T23:52:59Z",
-    "timestamp": 1797465179,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
-    "url": "https://pr.tsmc.com/english/news/3364",
-    "discussion_url": "https://news.ycombinator.com/item?id=50927811",
-    "source": "pr.tsmc.com",
-    "date": "2026-12-16T23:28:01Z",
-    "timestamp": 1797463681,
+    "title": "Exploring CPU Caches",
+    "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50932206",
+    "source": "david.alvarezrosa.com",
+    "date": "2026-12-17T07:27:22Z",
+    "timestamp": 1797492442,
     "category": "Computer Architecture"
   },
   {
