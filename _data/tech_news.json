@@ -1,128 +1,128 @@
 [
   {
-    "title": "AI made you vanilla. Congratulations",
-    "url": "https://ajaychavda.com/blog/downvote-this-post",
-    "discussion_url": "https://news.ycombinator.com/item?id=50950606",
-    "source": "ajaychavda.com",
-    "date": "2026-12-18T12:39:54Z",
-    "timestamp": 1797597594,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Duolingo went AI first. Some power users are rage-quitting",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50950388",
-    "source": "wired.com",
-    "date": "2026-12-18T12:16:38Z",
-    "timestamp": 1797596198,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Tribunl- independent Eval and verdicts for AI work",
-    "url": "https://thetribunl.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50950339",
-    "source": "thetribunl.com",
-    "date": "2026-12-18T12:11:49Z",
-    "timestamp": 1797595909,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50950139",
-    "source": "techcrunch.com",
-    "date": "2026-12-18T11:48:23Z",
-    "timestamp": 1797594503,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-    "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50949692",
-    "source": "verticalslice.news",
-    "date": "2026-12-18T10:52:02Z",
-    "timestamp": 1797591122,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-    "url": "https://github.com/nkopylov/hindsight-go-port/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50949571",
-    "source": "github.com",
-    "date": "2026-12-18T10:38:57Z",
-    "timestamp": 1797590337,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Any LiteLLM API key could take over the proxy with one mixed-case header",
-    "url": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent",
-    "discussion_url": "https://news.ycombinator.com/item?id=50949560",
-    "source": "vero.security",
-    "date": "2026-12-18T10:37:31Z",
-    "timestamp": 1797590251,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-    "url": "https://valuationvertigo.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=50949528",
-    "source": "valuationvertigo.com",
-    "date": "2026-12-18T10:33:35Z",
-    "timestamp": 1797590015,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: What is AI not good at?",
-    "url": "https://news.ycombinator.com/item?id=50948807",
-    "discussion_url": "https://news.ycombinator.com/item?id=50948807",
+    "title": "Ask HN: What's the best $20/month AI plan out there?",
+    "url": "https://news.ycombinator.com/item?id=50957706",
+    "discussion_url": "https://news.ycombinator.com/item?id=50957706",
     "source": "news.ycombinator.com",
-    "date": "2026-12-18T09:04:18Z",
-    "timestamp": 1797584658,
+    "date": "2026-12-18T21:39:36Z",
+    "timestamp": 1797629976,
     "category": "Machine Learning"
   },
   {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50948647",
-    "source": "hamel.dev",
-    "date": "2026-12-18T08:44:07Z",
-    "timestamp": 1797583447,
+    "title": "YouTube Labs: Exploring the Potential of AI on YouTube",
+    "url": "https://www.youtube.com/labs",
+    "discussion_url": "https://news.ycombinator.com/item?id=50957055",
+    "source": "youtube.com",
+    "date": "2026-12-18T20:42:44Z",
+    "timestamp": 1797626564,
     "category": "Machine Learning"
   },
   {
-    "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
-    "url": "https://p10node.org/manifesto/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50948588",
-    "source": "p10node.org",
-    "date": "2026-12-18T08:36:56Z",
-    "timestamp": 1797583016,
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956920",
+    "source": "twitter.com",
+    "date": "2026-12-18T20:30:37Z",
+    "timestamp": 1797625837,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
-    "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
-    "discussion_url": "https://news.ycombinator.com/item?id=50948491",
-    "source": "github.com",
-    "date": "2026-12-18T08:24:00Z",
-    "timestamp": 1797582240,
+    "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956464",
+    "source": "theguardian.com",
+    "date": "2026-12-18T19:51:41Z",
+    "timestamp": 1797623501,
     "category": "Machine Learning"
   },
   {
-    "title": "The emerging computer architecture of intelligence",
-    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
-    "discussion_url": "https://news.ycombinator.com/item?id=50947349",
-    "source": "perplexity.ai",
-    "date": "2026-12-18T05:28:14Z",
-    "timestamp": 1797571694,
-    "category": "Computer Architecture"
+    "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
+    "url": "https://www.wired.com/story/artex-ai-hacking-tools/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956343",
+    "source": "wired.com",
+    "date": "2026-12-18T19:40:24Z",
+    "timestamp": 1797622824,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Robinhood users trading with Grok AI can opt out of human controls",
+    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956275",
+    "source": "ft.com",
+    "date": "2026-12-18T19:34:27Z",
+    "timestamp": 1797622467,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956253",
+    "source": "npr.org",
+    "date": "2026-12-18T19:32:48Z",
+    "timestamp": 1797622368,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "url": "https://text.npr.org/nx-s1-6082261",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956025",
+    "source": "text.npr.org",
+    "date": "2026-12-18T19:15:09Z",
+    "timestamp": 1797621309,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Testing the limits of inference scaling for research mathematics",
+    "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+    "discussion_url": "https://news.ycombinator.com/item?id=50955813",
+    "source": "epoch.ai",
+    "date": "2026-12-18T19:00:15Z",
+    "timestamp": 1797620415,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+    "url": "https://chaty2k.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=50955783",
+    "source": "chaty2k.com",
+    "date": "2026-12-18T18:58:42Z",
+    "timestamp": 1797620322,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "What AI surveillance sees in the Borderlands",
+    "url": "https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50955204",
+    "source": "hcn.org",
+    "date": "2026-12-18T18:19:47Z",
+    "timestamp": 1797617987,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "How we moved 80% of our AI workload to a 4B model",
+    "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+    "discussion_url": "https://news.ycombinator.com/item?id=50955200",
+    "source": "morphik.ai",
+    "date": "2026-12-18T18:19:38Z",
+    "timestamp": 1797617978,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Pixel Router, one API for image and video models across 8 providers",
+    "url": "https://pixelrouter.ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50954853",
+    "source": "pixelrouter.ai",
+    "date": "2026-12-18T17:53:11Z",
+    "timestamp": 1797616391,
+    "category": "Computer Vision"
   },
   {
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50944031",
+    "discussion_url": "https://news.ycombinator.com/item?id=50952346",
     "source": "developers.googleblog.com",
-    "date": "2026-12-17T22:41:27Z",
-    "timestamp": 1797547287,
+    "date": "2026-12-18T14:57:47Z",
+    "timestamp": 1797605867,
     "category": "Computer Architecture"
   },
   {
