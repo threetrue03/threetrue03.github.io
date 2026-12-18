@@ -1,129 +1,120 @@
 [
   {
-    "title": "Halucination is still golden in SOTA LLMs",
-    "url": "https://news.ycombinator.com/item?id=50947039",
-    "discussion_url": "https://news.ycombinator.com/item?id=50947039",
+    "title": "AI made you vanilla. Congratulations",
+    "url": "https://ajaychavda.com/blog/downvote-this-post",
+    "discussion_url": "https://news.ycombinator.com/item?id=50950606",
+    "source": "ajaychavda.com",
+    "date": "2026-12-18T12:39:54Z",
+    "timestamp": 1797597594,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Duolingo went AI first. Some power users are rage-quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50950388",
+    "source": "wired.com",
+    "date": "2026-12-18T12:16:38Z",
+    "timestamp": 1797596198,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Tribunl- independent Eval and verdicts for AI work",
+    "url": "https://thetribunl.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50950339",
+    "source": "thetribunl.com",
+    "date": "2026-12-18T12:11:49Z",
+    "timestamp": 1797595909,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50950139",
+    "source": "techcrunch.com",
+    "date": "2026-12-18T11:48:23Z",
+    "timestamp": 1797594503,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+    "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50949692",
+    "source": "verticalslice.news",
+    "date": "2026-12-18T10:52:02Z",
+    "timestamp": 1797591122,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+    "url": "https://github.com/nkopylov/hindsight-go-port/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50949571",
+    "source": "github.com",
+    "date": "2026-12-18T10:38:57Z",
+    "timestamp": 1797590337,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Any LiteLLM API key could take over the proxy with one mixed-case header",
+    "url": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent",
+    "discussion_url": "https://news.ycombinator.com/item?id=50949560",
+    "source": "vero.security",
+    "date": "2026-12-18T10:37:31Z",
+    "timestamp": 1797590251,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "url": "https://valuationvertigo.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=50949528",
+    "source": "valuationvertigo.com",
+    "date": "2026-12-18T10:33:35Z",
+    "timestamp": 1797590015,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What is AI not good at?",
+    "url": "https://news.ycombinator.com/item?id=50948807",
+    "discussion_url": "https://news.ycombinator.com/item?id=50948807",
     "source": "news.ycombinator.com",
-    "date": "2026-12-18T04:37:53Z",
-    "timestamp": 1797568673,
+    "date": "2026-12-18T09:04:18Z",
+    "timestamp": 1797584658,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: I work on LLMs and I turned Chinese metaphysics into ink paintings",
-    "url": "https://paintedfate.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946966",
-    "source": "paintedfate.com",
-    "date": "2026-12-18T04:27:17Z",
-    "timestamp": 1797568037,
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50948647",
+    "source": "hamel.dev",
+    "date": "2026-12-18T08:44:07Z",
+    "timestamp": 1797583447,
     "category": "Machine Learning"
   },
   {
-    "title": "How one AI tool is supercharging hacking",
-    "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946888",
-    "source": "bbc.com",
-    "date": "2026-12-18T04:16:22Z",
-    "timestamp": 1797567382,
+    "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
+    "url": "https://p10node.org/manifesto/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50948588",
+    "source": "p10node.org",
+    "date": "2026-12-18T08:36:56Z",
+    "timestamp": 1797583016,
     "category": "Machine Learning"
   },
   {
-    "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
-    "url": "https://arxiv.org/abs/2611.29513",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946711",
-    "source": "arxiv.org",
-    "date": "2026-12-18T03:46:18Z",
-    "timestamp": 1797565578,
+    "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
+    "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+    "discussion_url": "https://news.ycombinator.com/item?id=50948491",
+    "source": "github.com",
+    "date": "2026-12-18T08:24:00Z",
+    "timestamp": 1797582240,
     "category": "Machine Learning"
   },
   {
-    "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
-    "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946672",
-    "source": "support.servicenow.com",
-    "date": "2026-12-18T03:40:42Z",
-    "timestamp": 1797565242,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Open Bot: AI Coworkers Ready for the Enterprise",
-    "url": "https://open.bot",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946654",
-    "source": "open.bot",
-    "date": "2026-12-18T03:38:58Z",
-    "timestamp": 1797565138,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The day AI saves you is where your sense of what's real came from",
-    "url": "https://pilgrima.ge/p/where-the-feel-comes-from",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946560",
-    "source": "pilgrima.ge",
-    "date": "2026-12-18T03:26:23Z",
-    "timestamp": 1797564383,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
-    "url": "https://www.science.org/content/article/breakthrough-2026",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946534",
-    "source": "science.org",
-    "date": "2026-12-18T03:23:53Z",
-    "timestamp": 1797564233,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "US drafting rule to require location trackers inside AI chips",
-    "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946439",
-    "source": "reuters.com",
-    "date": "2026-12-18T03:11:20Z",
-    "timestamp": 1797563480,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Making a Tiny FPGA and MCU SoM",
-    "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50946212",
-    "source": "serd.es",
-    "date": "2026-12-18T02:36:39Z",
-    "timestamp": 1797561399,
+    "title": "The emerging computer architecture of intelligence",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "discussion_url": "https://news.ycombinator.com/item?id=50947349",
+    "source": "perplexity.ai",
+    "date": "2026-12-18T05:28:14Z",
+    "timestamp": 1797571694,
     "category": "Computer Architecture"
-  },
-  {
-    "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
-    "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50945634",
-    "source": "github.com",
-    "date": "2026-12-18T01:17:10Z",
-    "timestamp": 1797556630,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "A robot-carved marble statue of Aaron Swartz as monument to Internet freedom",
-    "url": "https://www.palladiummag.com/2025/01/03/one-of-you/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50945263",
-    "source": "palladiummag.com",
-    "date": "2026-12-18T00:31:52Z",
-    "timestamp": 1797553912,
-    "category": "Physical AI"
-  },
-  {
-    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-    "url": "https://github.com/12123124/0prompt",
-    "discussion_url": "https://news.ycombinator.com/item?id=50945211",
-    "source": "github.com",
-    "date": "2026-12-18T00:26:19Z",
-    "timestamp": 1797553579,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The year AI blindsided math [video]",
-    "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-    "discussion_url": "https://news.ycombinator.com/item?id=50944882",
-    "source": "youtube.com",
-    "date": "2026-12-17T23:54:03Z",
-    "timestamp": 1797551643,
-    "category": "Machine Learning"
   },
   {
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
