@@ -1,120 +1,138 @@
 [
   {
-    "title": "CSS Refactoring with an AI Safety Net",
-    "url": "https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966899",
-    "source": "danielabaron.me",
-    "date": "2026-12-19T16:41:21Z",
-    "timestamp": 1797698481,
+    "title": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
+    "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969945",
+    "source": "theatlantic.com",
+    "date": "2026-12-19T20:44:33Z",
+    "timestamp": 1797713073,
     "category": "Machine Learning"
   },
   {
-    "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966830",
-    "source": "theguardian.com",
-    "date": "2026-12-19T16:35:38Z",
-    "timestamp": 1797698138,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The Micro-Kitchen Coup: How Sergey Brin Tore Up Google's Playbook to Wage AI War",
-    "url": "https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966775",
-    "source": "sylvainsaurel.substack.com",
-    "date": "2026-12-19T16:29:31Z",
-    "timestamp": 1797697771,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Lean-Verified Backprop for PyTorch",
-    "url": "https://github.com/ahmadmustafaanis/gradsmith",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966501",
+    "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+    "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969812",
     "source": "github.com",
-    "date": "2026-12-19T16:08:37Z",
-    "timestamp": 1797696517,
+    "date": "2026-12-19T20:32:13Z",
+    "timestamp": 1797712333,
     "category": "Machine Learning"
   },
   {
-    "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
-    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966500",
-    "source": "youtube.com",
-    "date": "2026-12-19T16:08:32Z",
-    "timestamp": 1797696512,
+    "title": "UW Nobel laureate David Baker apologizes as AI review flags papers",
+    "url": "https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969712",
+    "source": "seattletimes.com",
+    "date": "2026-12-19T20:24:35Z",
+    "timestamp": 1797711875,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
-    "url": "https://WrapPresents.com",
+    "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969502",
+    "source": "reuters.com",
+    "date": "2026-12-19T20:04:52Z",
+    "timestamp": 1797710692,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "We're Seeing a Desire for National AI Regulation",
+    "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969475",
+    "source": "wsj.com",
+    "date": "2026-12-19T20:02:47Z",
+    "timestamp": 1797710567,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Anthropic debates whether AI chatbot might deserve rights",
+    "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969461",
+    "source": "ft.com",
+    "date": "2026-12-19T20:01:54Z",
+    "timestamp": 1797710514,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Four states are suing AI giants. New Mexico's Attorney General explains why",
+    "url": "https://text.npr.org/nx-s1-6081325",
+    "discussion_url": "https://news.ycombinator.com/item?id=50969085",
+    "source": "text.npr.org",
+    "date": "2026-12-19T19:32:17Z",
+    "timestamp": 1797708737,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "US power grid giant warns of 2027 blackouts over AI demand",
+    "url": "https://www.techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968885",
+    "source": "techradar.com",
+    "date": "2026-12-19T19:16:31Z",
+    "timestamp": 1797707791,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: How could an AI slowdown be made viable?",
+    "url": "https://news.ycombinator.com/item?id=50968692",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968692",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-19T18:59:41Z",
+    "timestamp": 1797706781,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The AI Party: Britain's First Agentic MPs",
+    "url": "https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968625",
+    "source": "mectors.medium.com",
+    "date": "2026-12-19T18:53:32Z",
+    "timestamp": 1797706412,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI will redraw the boundaries of companies",
+    "url": "https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968569",
+    "source": "economist.com",
+    "date": "2026-12-19T18:48:41Z",
+    "timestamp": 1797706121,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "US retail investors' exposure to AI stocks grows to more than a third",
+    "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968446",
+    "source": "ft.com",
+    "date": "2026-12-19T18:37:48Z",
+    "timestamp": 1797705468,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "discussion_url": "https://news.ycombinator.com/item?id=50968330",
+    "source": "spectrum.ieee.org",
+    "date": "2026-12-19T18:27:46Z",
+    "timestamp": 1797704866,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Gamming on a medical GPU for X-rays",
+    "url": "https://www.techspot.com/news/115028-80-medical-gpu-x-rays-can-play-fortnite.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50967168",
+    "source": "techspot.com",
+    "date": "2026-12-19T16:59:27Z",
+    "timestamp": 1797699567,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: A WebGPU Ebru marbling bath that paints your photos onto gift wrap",
+    "url": "https://WrapPresent.com",
     "discussion_url": "https://news.ycombinator.com/item?id=50966361",
-    "source": "wrappresents.com",
+    "source": "wrappresent.com",
     "date": "2026-12-19T15:59:50Z",
     "timestamp": 1797695990,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Forty AI agents took a food multinational apart and extracted 37GB of data",
-    "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966103",
-    "source": "lupovis.io",
-    "date": "2026-12-19T15:40:40Z",
-    "timestamp": 1797694840,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI threat to privacy attracts scrutiny in Senate",
-    "url": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966063",
-    "source": "politico.com",
-    "date": "2026-12-19T15:37:20Z",
-    "timestamp": 1797694640,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
-    "url": "https://news.ycombinator.com/item?id=50966033",
-    "discussion_url": "https://news.ycombinator.com/item?id=50966033",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-19T15:35:35Z",
-    "timestamp": 1797694535,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
-    "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-    "discussion_url": "https://news.ycombinator.com/item?id=50965939",
-    "source": "npr.org",
-    "date": "2026-12-19T15:28:06Z",
-    "timestamp": 1797694086,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "La Gioconda – AI Assisted Landscape Studies",
-    "url": "https://www.emre.computer/gioconda",
-    "discussion_url": "https://news.ycombinator.com/item?id=50965875",
-    "source": "emre.computer",
-    "date": "2026-12-19T15:23:25Z",
-    "timestamp": 1797693805,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "EFF Just the Links: Giving You Control over AI Overviews",
-    "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-    "discussion_url": "https://news.ycombinator.com/item?id=50965561",
-    "source": "eff.org",
-    "date": "2026-12-19T14:56:12Z",
-    "timestamp": 1797692172,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
-    "url": "https://github.com/samarkandiy/eyro.ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=50965387",
-    "source": "github.com",
-    "date": "2026-12-19T14:37:56Z",
-    "timestamp": 1797691076,
-    "category": "Physical AI"
+    "category": "Computer Architecture"
   },
   {
     "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
@@ -132,24 +150,6 @@
     "source": "twitter.com",
     "date": "2026-12-19T12:36:06Z",
     "timestamp": 1797683766,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Keeps getting 503 error when requesting GPUs",
-    "url": "https://colab.research.google.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50964010",
-    "source": "colab.research.google.com",
-    "date": "2026-12-19T11:25:02Z",
-    "timestamp": 1797679502,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "CPU Utilization is Wrong (2017)",
-    "url": "https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963668",
-    "source": "brendangregg.com",
-    "date": "2026-12-19T10:29:46Z",
-    "timestamp": 1797676186,
     "category": "Computer Architecture"
   },
   {
