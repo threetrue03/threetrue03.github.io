@@ -1,12 +1,138 @@
 [
   {
-    "title": "FAA officials push for AI to take some air traffic control duties",
-    "url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50964129",
-    "source": "reuters.com",
-    "date": "2026-12-19T11:49:07Z",
-    "timestamp": 1797680947,
+    "title": "CSS Refactoring with an AI Safety Net",
+    "url": "https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966899",
+    "source": "danielabaron.me",
+    "date": "2026-12-19T16:41:21Z",
+    "timestamp": 1797698481,
     "category": "Machine Learning"
+  },
+  {
+    "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966830",
+    "source": "theguardian.com",
+    "date": "2026-12-19T16:35:38Z",
+    "timestamp": 1797698138,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The Micro-Kitchen Coup: How Sergey Brin Tore Up Google's Playbook to Wage AI War",
+    "url": "https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966775",
+    "source": "sylvainsaurel.substack.com",
+    "date": "2026-12-19T16:29:31Z",
+    "timestamp": 1797697771,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Lean-Verified Backprop for PyTorch",
+    "url": "https://github.com/ahmadmustafaanis/gradsmith",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966501",
+    "source": "github.com",
+    "date": "2026-12-19T16:08:37Z",
+    "timestamp": 1797696517,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966500",
+    "source": "youtube.com",
+    "date": "2026-12-19T16:08:32Z",
+    "timestamp": 1797696512,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
+    "url": "https://WrapPresents.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966361",
+    "source": "wrappresents.com",
+    "date": "2026-12-19T15:59:50Z",
+    "timestamp": 1797695990,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Forty AI agents took a food multinational apart and extracted 37GB of data",
+    "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966103",
+    "source": "lupovis.io",
+    "date": "2026-12-19T15:40:40Z",
+    "timestamp": 1797694840,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI threat to privacy attracts scrutiny in Senate",
+    "url": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966063",
+    "source": "politico.com",
+    "date": "2026-12-19T15:37:20Z",
+    "timestamp": 1797694640,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+    "url": "https://news.ycombinator.com/item?id=50966033",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966033",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-19T15:35:35Z",
+    "timestamp": 1797694535,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965939",
+    "source": "npr.org",
+    "date": "2026-12-19T15:28:06Z",
+    "timestamp": 1797694086,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "La Gioconda – AI Assisted Landscape Studies",
+    "url": "https://www.emre.computer/gioconda",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965875",
+    "source": "emre.computer",
+    "date": "2026-12-19T15:23:25Z",
+    "timestamp": 1797693805,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "EFF Just the Links: Giving You Control over AI Overviews",
+    "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965561",
+    "source": "eff.org",
+    "date": "2026-12-19T14:56:12Z",
+    "timestamp": 1797692172,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+    "url": "https://github.com/samarkandiy/eyro.ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965387",
+    "source": "github.com",
+    "date": "2026-12-19T14:37:56Z",
+    "timestamp": 1797691076,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+    "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50964502",
+    "source": "blog.jetbrains.com",
+    "date": "2026-12-19T12:49:47Z",
+    "timestamp": 1797684587,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+    "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+    "discussion_url": "https://news.ycombinator.com/item?id=50964415",
+    "source": "twitter.com",
+    "date": "2026-12-19T12:36:06Z",
+    "timestamp": 1797683766,
+    "category": "Computer Architecture"
   },
   {
     "title": "Keeps getting 503 error when requesting GPUs",
@@ -18,138 +144,12 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
-    "url": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963954",
-    "source": "github.com",
-    "date": "2026-12-19T11:16:02Z",
-    "timestamp": 1797678962,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
-    "url": "https://aruvisoft.in/ottu",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963882",
-    "source": "aruvisoft.in",
-    "date": "2026-12-19T11:02:39Z",
-    "timestamp": 1797678159,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Commit or die: durable AI agents that survive restarts",
-    "url": "https://folk.software/blog/commit-or-die",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963705",
-    "source": "folk.software",
-    "date": "2026-12-19T10:36:06Z",
-    "timestamp": 1797676566,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Octorun: Run in AI agents in cloud on your hardware",
-    "url": "https://news.ycombinator.com/item?id=50963686",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963686",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-19T10:32:31Z",
-    "timestamp": 1797676351,
-    "category": "Machine Learning"
-  },
-  {
     "title": "CPU Utilization is Wrong (2017)",
     "url": "https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html",
     "discussion_url": "https://news.ycombinator.com/item?id=50963668",
     "source": "brendangregg.com",
     "date": "2026-12-19T10:29:46Z",
     "timestamp": 1797676186,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
-    "url": "https://news.ycombinator.com/item?id=50963622",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963622",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-19T10:23:34Z",
-    "timestamp": 1797675814,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50963093",
-    "source": "reuters.com",
-    "date": "2026-12-19T08:50:35Z",
-    "timestamp": 1797670235,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
-    "url": "https://news.ycombinator.com/item?id=50962878",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962878",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-19T08:14:14Z",
-    "timestamp": 1797668054,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Measuring AI in stock photo search with two result counts",
-    "url": "https://github.com/inoion/synthetic-stock-index",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962740",
-    "source": "github.com",
-    "date": "2026-12-19T07:55:29Z",
-    "timestamp": 1797666929,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
-    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962712",
-    "source": "reuters.com",
-    "date": "2026-12-19T07:50:55Z",
-    "timestamp": 1797666655,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: ML News – Hacker News for machine learning related content",
-    "url": "https://mlnews.fyi/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962553",
-    "source": "mlnews.fyi",
-    "date": "2026-12-19T07:25:36Z",
-    "timestamp": 1797665136,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
-    "url": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962425",
-    "source": "bbc.com",
-    "date": "2026-12-19T07:06:04Z",
-    "timestamp": 1797663964,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The emerging computer architecture of intelligence",
-    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
-    "discussion_url": "https://news.ycombinator.com/item?id=50962233",
-    "source": "perplexity.ai",
-    "date": "2026-12-19T06:35:18Z",
-    "timestamp": 1797662118,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-    "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-    "discussion_url": "https://news.ycombinator.com/item?id=50961785",
-    "source": "git.exil.es",
-    "date": "2026-12-19T05:22:59Z",
-    "timestamp": 1797657779,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-    "discussion_url": "https://news.ycombinator.com/item?id=50961631",
-    "source": "tomshardware.com",
-    "date": "2026-12-19T05:02:02Z",
-    "timestamp": 1797656522,
     "category": "Computer Architecture"
   },
   {
@@ -168,15 +168,6 @@
     "source": "developers.googleblog.com",
     "date": "2026-12-18T14:57:47Z",
     "timestamp": 1797605867,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-    "url": "https://news.ycombinator.com/item?id=50933107",
-    "discussion_url": "https://news.ycombinator.com/item?id=50933107",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-17T09:18:12Z",
-    "timestamp": 1797499092,
     "category": "Computer Architecture"
   },
   {
