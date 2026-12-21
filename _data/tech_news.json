@@ -1,147 +1,129 @@
 [
   {
-    "title": "China's AI industry is in a dark mood",
-    "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
-    "discussion_url": "https://news.ycombinator.com/item?id=50986111",
-    "source": "ft.com",
-    "date": "2026-12-21T05:23:03Z",
-    "timestamp": 1797830583,
+    "title": "I, a Regular Dude, Just Used AI to Make Multiple Literary Discoveries",
+    "url": "https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991679",
+    "source": "gettheleverage.com",
+    "date": "2026-12-21T15:09:51Z",
+    "timestamp": 1797865791,
     "category": "Machine Learning"
   },
   {
-    "title": "The Scam of AI \"Demand\" [video]",
-    "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985969",
+    "title": "Olivares AI, a Linux server for all your AI",
+    "url": "https://news.ycombinator.com/item?id=50991552",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991552",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-21T14:59:58Z",
+    "timestamp": 1797865198,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Kaiser nurses set to strike across California over union's AI concerns",
+    "url": "https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991504",
+    "source": "calmatters.org",
+    "date": "2026-12-21T14:57:08Z",
+    "timestamp": 1797865028,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+    "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991407",
+    "source": "wsj.com",
+    "date": "2026-12-21T14:51:10Z",
+    "timestamp": 1797864670,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The Psychological Operation of Sentient Artificial Intelligence",
+    "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991354",
+    "source": "sk500.online",
+    "date": "2026-12-21T14:47:59Z",
+    "timestamp": 1797864479,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+    "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991338",
+    "source": "eff.org",
+    "date": "2026-12-21T14:47:00Z",
+    "timestamp": 1797864420,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Age of AI 2",
+    "url": "https://ageofai2.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991332",
+    "source": "ageofai2.com",
+    "date": "2026-12-21T14:46:27Z",
+    "timestamp": 1797864387,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: We built a multiplayer party game in one week using AI agents",
+    "url": "https://playwinterpost.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991117",
+    "source": "playwinterpost.com",
+    "date": "2026-12-21T14:31:41Z",
+    "timestamp": 1797863501,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "discussion_url": "https://news.ycombinator.com/item?id=50990999",
+    "source": "bloomberg.com",
+    "date": "2026-12-21T14:23:21Z",
+    "timestamp": 1797863001,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The Sovereign Ledger – Live billionaire wealth and AI resource ticker",
+    "url": "https://mathildebuusmoller.github.io/sovereign-ledger/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50990836",
+    "source": "mathildebuusmoller.github.io",
+    "date": "2026-12-21T14:11:08Z",
+    "timestamp": 1797862268,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "I Asked an RSA Inventor If AI Could Break His Encryption [video]",
+    "url": "https://www.youtube.com/watch?v=F_amnD9Hw80",
+    "discussion_url": "https://news.ycombinator.com/item?id=50990816",
     "source": "youtube.com",
-    "date": "2026-12-21T05:05:39Z",
-    "timestamp": 1797829539,
+    "date": "2026-12-21T14:09:48Z",
+    "timestamp": 1797862188,
     "category": "Machine Learning"
   },
   {
-    "title": "Napster – Visible AI Agents with Voice, Video and Memory",
-    "url": "https://www.napster.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985821",
-    "source": "napster.com",
-    "date": "2026-12-21T04:46:38Z",
-    "timestamp": 1797828398,
+    "title": "Stripe's co-founders on Buying OpenRouter and how AI is reshaping the economy [video]",
+    "url": "https://www.youtube.com/watch?v=WbdsbwTC70o",
+    "discussion_url": "https://news.ycombinator.com/item?id=50990587",
+    "source": "youtube.com",
+    "date": "2026-12-21T13:50:03Z",
+    "timestamp": 1797861003,
     "category": "Machine Learning"
   },
   {
-    "title": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
-    "url": "https://itsfoss.com/hugging-face-decentralized-alternatives/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985686",
-    "source": "itsfoss.com",
-    "date": "2026-12-21T04:32:19Z",
-    "timestamp": 1797827539,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Timothee Chalamet is a shill for big AI",
-    "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985637",
-    "source": "cnn.com",
-    "date": "2026-12-21T04:26:23Z",
-    "timestamp": 1797827183,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI and the Infinite Beach of Mathematics",
-    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985609",
-    "source": "terrytao.wordpress.com",
-    "date": "2026-12-21T04:22:26Z",
-    "timestamp": 1797826946,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Open-source guardrails for AI coding agents",
-    "url": "https://github.com/sigmashakeinc/sigmashake",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985318",
-    "source": "github.com",
-    "date": "2026-12-21T03:50:33Z",
-    "timestamp": 1797825033,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-    "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50985192",
-    "source": "reuters.com",
-    "date": "2026-12-21T03:37:25Z",
-    "timestamp": 1797824245,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "China could lose lead in humanoid robot race against US, industry experts warn",
-    "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-    "discussion_url": "https://news.ycombinator.com/item?id=50984581",
-    "source": "scmp.com",
-    "date": "2026-12-21T02:37:16Z",
-    "timestamp": 1797820636,
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "discussion_url": "https://news.ycombinator.com/item?id=50989948",
+    "source": "cam.ac.uk",
+    "date": "2026-12-21T12:54:46Z",
+    "timestamp": 1797857686,
     "category": "Physical AI"
   },
   {
-    "title": "Pesto: Self-hosted human memory for AI agents",
-    "url": "https://github.com/junobustos/pesto",
-    "discussion_url": "https://news.ycombinator.com/item?id=50984505",
-    "source": "github.com",
-    "date": "2026-12-21T02:29:13Z",
-    "timestamp": 1797820153,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Trying to Protect Your IP in the Age of AI",
-    "url": "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=50984364",
-    "source": "chessicahq.com",
-    "date": "2026-12-21T02:14:46Z",
-    "timestamp": 1797819286,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
-    "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-    "discussion_url": "https://news.ycombinator.com/item?id=50984358",
-    "source": "wsj.com",
-    "date": "2026-12-21T02:13:55Z",
-    "timestamp": 1797819235,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
-    "url": "https://sillybench.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50984258",
-    "source": "sillybench.com",
-    "date": "2026-12-21T02:00:54Z",
-    "timestamp": 1797818454,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Request for GPU Support in Ant Rattle",
-    "url": "https://github.com/anthropics/rattle/issues/1445",
-    "discussion_url": "https://news.ycombinator.com/item?id=50982500",
-    "source": "github.com",
-    "date": "2026-12-20T22:21:44Z",
-    "timestamp": 1797805304,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "What if a socketed riscv64 CPU existed now? I tried to imagine",
-    "url": "https://qsoe.net/EDS-RV/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50982494",
-    "source": "qsoe.net",
-    "date": "2026-12-20T22:20:56Z",
-    "timestamp": 1797805256,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
-    "url": "https://www.hybridinference.org/",
-    "discussion_url": "https://news.ycombinator.com/item?id=50982169",
-    "source": "hybridinference.org",
-    "date": "2026-12-20T21:47:19Z",
-    "timestamp": 1797803239,
-    "category": "Computer Architecture"
+    "title": "How to Build a Shitty Robot",
+    "url": "https://mariozechner.at/posts/2026-05-30-shitty-robot/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50989878",
+    "source": "mariozechner.at",
+    "date": "2026-12-21T12:47:52Z",
+    "timestamp": 1797857272,
+    "category": "Physical AI"
   },
   {
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
