@@ -1,21 +1,156 @@
 [
   {
-    "title": "How to Tax the AI Economy",
-    "url": "https://www.ippr.org/articles/how-to-tax-the-ai-economy",
-    "discussion_url": "https://news.ycombinator.com/item?id=51015283",
-    "source": "ippr.org",
-    "date": "2026-12-22T22:55:22Z",
-    "timestamp": 1797980122,
+    "title": "Recurrent Neural Networks Are Making a Comeback",
+    "url": "https://spectrum.ieee.org/recurrent-neural-network",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018912",
+    "source": "spectrum.ieee.org",
+    "date": "2026-12-23T05:51:10Z",
+    "timestamp": 1798005070,
     "category": "Machine Learning"
   },
   {
-    "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-    "url": "https://arxiv.org/abs/2612.03914",
-    "discussion_url": "https://news.ycombinator.com/item?id=51015097",
-    "source": "arxiv.org",
-    "date": "2026-12-22T22:41:02Z",
-    "timestamp": 1797979262,
+    "title": "ServiceNow AI Platform – Sandbox Escape Security Issue",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018625",
+    "source": "nvd.nist.gov",
+    "date": "2026-12-23T05:10:58Z",
+    "timestamp": 1798002658,
     "category": "Machine Learning"
+  },
+  {
+    "title": "JP Morgan AI Tracker report [pdf]",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018567",
+    "source": "am.jpmorgan.com",
+    "date": "2026-12-23T05:03:17Z",
+    "timestamp": 1798002197,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Why don't we accelerate AI faster?",
+    "url": "https://news.ycombinator.com/item?id=51018530",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018530",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-23T04:54:25Z",
+    "timestamp": 1798001665,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+    "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018489",
+    "source": "twitter.com",
+    "date": "2026-12-23T04:47:25Z",
+    "timestamp": 1798001245,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+    "url": "https://github.com/ambujone/frugl",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018468",
+    "source": "github.com",
+    "date": "2026-12-23T04:43:21Z",
+    "timestamp": 1798001001,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Weight-lab – Merging, shrinking and repairing the weights of language models",
+    "url": "https://github.com/edgaruribe369/weight-lab",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018006",
+    "source": "github.com",
+    "date": "2026-12-23T03:33:25Z",
+    "timestamp": 1797996805,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "How AI is forcing entry-level workers to 'seniorize'",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017995",
+    "source": "theguardian.com",
+    "date": "2026-12-23T03:31:15Z",
+    "timestamp": 1797996675,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "GronnFalk, the search engine with no AI",
+    "url": "https://github.com/LiamProsser77/gronnfalk",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017984",
+    "source": "github.com",
+    "date": "2026-12-23T03:29:47Z",
+    "timestamp": 1797996587,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The bank emailed a code to make sure it's you. The AI typed it in",
+    "url": "https://recued.github.io/inbox-over-christmas/code.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017854",
+    "source": "recued.github.io",
+    "date": "2026-12-23T03:11:05Z",
+    "timestamp": 1797995465,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "CharAI: 2D character animation engine and AI agent skill",
+    "url": "https://github.com/riponcm/CharAI",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017738",
+    "source": "github.com",
+    "date": "2026-12-23T02:55:10Z",
+    "timestamp": 1797994510,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI didn't replace the craft. It gave us room to think",
+    "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017656",
+    "source": "dustingoodman.dev",
+    "date": "2026-12-23T02:46:30Z",
+    "timestamp": 1797993990,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Who Will Command the Robot Armies? (2016)",
+    "url": "https://idlewords.com/talks/robot_armies.htm",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017119",
+    "source": "idlewords.com",
+    "date": "2026-12-23T01:46:35Z",
+    "timestamp": 1797990395,
+    "category": "Physical AI"
+  },
+  {
+    "title": "3.5× more throughput on the same GPUs, new scheduler",
+    "url": "https://twitter.com/intology/status/2135526846972453149",
+    "discussion_url": "https://news.ycombinator.com/item?id=51016650",
+    "source": "twitter.com",
+    "date": "2026-12-23T00:49:31Z",
+    "timestamp": 1797986971,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Which robots.txt rule is blocking this URL?",
+    "url": "https://hackaday.io/project/207885-which-robotstxt-rule-is-blocking-this-url",
+    "discussion_url": "https://news.ycombinator.com/item?id=51015631",
+    "source": "hackaday.io",
+    "date": "2026-12-22T23:23:45Z",
+    "timestamp": 1797981825,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+    "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51015578",
+    "source": "cia.gov",
+    "date": "2026-12-22T23:19:13Z",
+    "timestamp": 1797981553,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Show HN: I Made an Air Hockey Robot [video]",
+    "url": "https://www.youtube.com/watch?v=AIaGzigoxgw",
+    "discussion_url": "https://news.ycombinator.com/item?id=51015503",
+    "source": "youtube.com",
+    "date": "2026-12-22T23:13:56Z",
+    "timestamp": 1797981236,
+    "category": "Physical AI"
   },
   {
     "title": "Robotics Needs a Long Lake",
@@ -27,31 +162,13 @@
     "category": "Physical AI"
   },
   {
-    "title": "Which LLM reads 18th–19th century Russian handwriting best: December models",
-    "url": "https://verso-genealogy.github.io/articles/en/december/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014871",
-    "source": "verso-genealogy.github.io",
-    "date": "2026-12-22T22:27:38Z",
-    "timestamp": 1797978458,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
-    "url": "https://silkcompute.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014633",
-    "source": "silkcompute.com",
-    "date": "2026-12-22T22:12:15Z",
-    "timestamp": 1797977535,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Do you use AI to create personalized tools for your kid?",
-    "url": "https://news.ycombinator.com/item?id=51014484",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014484",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-22T22:02:51Z",
-    "timestamp": 1797976971,
-    "category": "Machine Learning"
+    "title": "The Greatest Humanoid Bot Demo Ever over 400 Figure Bots at Once",
+    "url": "https://www.youtube.com/watch?v=smGFa8xLJ9k",
+    "discussion_url": "https://news.ycombinator.com/item?id=51014797",
+    "source": "youtube.com",
+    "date": "2026-12-22T22:23:26Z",
+    "timestamp": 1797978206,
+    "category": "Physical AI"
   },
   {
     "title": "The Loop: 400 F.03 robots in an RL feedback loop",
@@ -63,84 +180,21 @@
     "category": "Physical AI"
   },
   {
-    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-    "url": "https://arxiv.org/abs/2611.34703",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014358",
-    "source": "arxiv.org",
-    "date": "2026-12-22T21:55:09Z",
-    "timestamp": 1797976509,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The bursting of the AI bubble risks a generational shock for younger investors",
-    "url": "https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014167",
-    "source": "adamtooze.substack.com",
-    "date": "2026-12-22T21:42:15Z",
-    "timestamp": 1797975735,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
-    "url": "https://truediff.onetothousand.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014124",
-    "source": "truediff.onetothousand.com",
-    "date": "2026-12-22T21:40:07Z",
-    "timestamp": 1797975607,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Raschka launches Ahead of AI to Go podcast",
-    "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014105",
-    "source": "sebastianraschka.com",
-    "date": "2026-12-22T21:38:52Z",
-    "timestamp": 1797975532,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Tell HN: I'm done with AI Providers",
-    "url": "https://news.ycombinator.com/item?id=51014101",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014101",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-22T21:38:35Z",
-    "timestamp": 1797975515,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Hugging Face's Local LLM Leaderboard",
-    "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-    "discussion_url": "https://news.ycombinator.com/item?id=51014003",
-    "source": "huggingface.co",
-    "date": "2026-12-22T21:33:48Z",
-    "timestamp": 1797975228,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Nedo agnostic, neural cloth deformer ported for any GPU",
-    "url": "https://github.com/amarcheschi/nedo_agnostic",
-    "discussion_url": "https://news.ycombinator.com/item?id=51013925",
+    "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+    "url": "https://github.com/rdaum/rekursiv",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991783",
     "source": "github.com",
-    "date": "2026-12-22T21:28:57Z",
-    "timestamp": 1797974937,
+    "date": "2026-12-21T15:17:50Z",
+    "timestamp": 1797866270,
     "category": "Computer Architecture"
   },
   {
-    "title": "Making AI represent knowledge more accurately using less space",
-    "url": "https://arxiv.org/abs/2612.32595",
-    "discussion_url": "https://news.ycombinator.com/item?id=51013783",
-    "source": "arxiv.org",
-    "date": "2026-12-22T21:20:14Z",
-    "timestamp": 1797974414,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "KernelProof: Verify Custom CUDA and Triton",
-    "url": "https://github.com/ahmadmustafaanis/KernelProof",
-    "discussion_url": "https://news.ycombinator.com/item?id=51013669",
+    "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+    "url": "https://github.com/Eginn-33/DuoInput",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991571",
     "source": "github.com",
-    "date": "2026-12-22T21:13:04Z",
-    "timestamp": 1797973984,
+    "date": "2026-12-21T15:01:32Z",
+    "timestamp": 1797865292,
     "category": "Computer Architecture"
   }
 ]
