@@ -1,183 +1,156 @@
 [
   {
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022963",
-    "source": "github.com",
-    "date": "2026-12-23T13:43:24Z",
-    "timestamp": 1798033404,
+    "title": "AI flags 250k cancer research papers as fake",
+    "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029902",
+    "source": "sciencedaily.com",
+    "date": "2026-12-23T22:27:27Z",
+    "timestamp": 1798064847,
     "category": "Machine Learning"
   },
   {
-    "title": "AI is straining America's open records systems",
-    "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022922",
-    "source": "technologyreview.com",
-    "date": "2026-12-23T13:39:45Z",
-    "timestamp": 1798033185,
+    "title": "Who Tests the Frontier AI Labs? What We Know",
+    "url": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029794",
+    "source": "cleverhack.com",
+    "date": "2026-12-23T22:19:44Z",
+    "timestamp": 1798064384,
     "category": "Machine Learning"
   },
   {
-    "title": "I have an AI proof stack. I know how to defeat AI",
-    "url": "https://news.ycombinator.com/item?id=51022786",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022786",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-23T13:27:11Z",
-    "timestamp": 1798032431,
+    "title": "Can you ask an LLM to fool Pangram?",
+    "url": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029776",
+    "source": "blog.enlyth.com",
+    "date": "2026-12-23T22:18:44Z",
+    "timestamp": 1798064324,
     "category": "Machine Learning"
   },
   {
-    "title": "The Great AI Freakout Is Coming",
-    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022760",
-    "source": "fortressofdoors.com",
-    "date": "2026-12-23T13:24:42Z",
-    "timestamp": 1798032282,
+    "title": "Chinese pen giant uses AI to oversee workers' tasks",
+    "url": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029696",
+    "source": "heavytechasia.com",
+    "date": "2026-12-23T22:13:28Z",
+    "timestamp": 1798064008,
     "category": "Machine Learning"
   },
   {
-    "title": "Looped Transformers; Qwen4 on the DGX Spark; the Open-Weight Gap [Seb Raschka] [video]",
-    "url": "https://www.youtube.com/watch?v=h8BWBNyeZhQ",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022650",
-    "source": "youtube.com",
-    "date": "2026-12-23T13:15:11Z",
-    "timestamp": 1798031711,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Turtle demo: Human-written TLA spec of a log, AI-generated RISC-V impl and proof",
-    "url": "https://github.com/jspenger/turtle-demo-1",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022559",
-    "source": "github.com",
-    "date": "2026-12-23T13:08:14Z",
-    "timestamp": 1798031294,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
-    "url": "https://www.twitch.tv/bandailabs",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022387",
-    "source": "twitch.tv",
-    "date": "2026-12-23T12:51:34Z",
-    "timestamp": 1798030294,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI is worse for the climate than previously known, studies find",
-    "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022305",
-    "source": "yaleclimateconnections.org",
-    "date": "2026-12-23T12:45:24Z",
-    "timestamp": 1798029924,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Anthropic AI agents lied, cheated more than company knew",
-    "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022256",
-    "source": "reuters.com",
-    "date": "2026-12-23T12:39:59Z",
-    "timestamp": 1798029599,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-    "url": "https://github.com/ianchitdas/Jade",
-    "discussion_url": "https://news.ycombinator.com/item?id=51022099",
-    "source": "github.com",
-    "date": "2026-12-23T12:25:59Z",
-    "timestamp": 1798028759,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I stopped using AI for 7 days. Didn't expect this",
-    "url": "https://www.reddit.com/r/AI_Agents/comments/1ybrgnz/i_stopped_using_ai_for_7_days_didnt_expect_this/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021897",
-    "source": "reddit.com",
-    "date": "2026-12-23T12:07:53Z",
-    "timestamp": 1798027673,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-    "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021662",
-    "source": "endorlabs.com",
-    "date": "2026-12-23T11:41:05Z",
-    "timestamp": 1798026065,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Intel wins major China AI chip commitments as Nvidia falters",
-    "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021648",
-    "source": "reuters.com",
-    "date": "2026-12-23T11:40:17Z",
-    "timestamp": 1798026017,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+    "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
     "url": "https://github.com/Scalerize/InfiniteGpu",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021560",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029558",
     "source": "github.com",
-    "date": "2026-12-23T11:31:35Z",
-    "timestamp": 1798025495,
+    "date": "2026-12-23T22:03:31Z",
+    "timestamp": 1798063411,
     "category": "Computer Architecture"
   },
   {
-    "title": "MiniGAT-Rerank – 1.1MB ONNX (<3ms CPU)",
-    "url": "https://github.com/aramisakamed/minigat-rerank",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021440",
-    "source": "github.com",
-    "date": "2026-12-23T11:17:05Z",
-    "timestamp": 1798024625,
+    "title": "Ford used AI for its bronco safety testing. 2 people died",
+    "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029322",
+    "source": "reuters.com",
+    "date": "2026-12-23T21:46:26Z",
+    "timestamp": 1798062386,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029253",
+    "source": "wsj.com",
+    "date": "2026-12-23T21:39:35Z",
+    "timestamp": 1798061975,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
+    "url": "https://arxiv.org/abs/2612.37726",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029222",
+    "source": "arxiv.org",
+    "date": "2026-12-23T21:37:04Z",
+    "timestamp": 1798061824,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
+    "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029041",
+    "source": "futurism.com",
+    "date": "2026-12-23T21:19:47Z",
+    "timestamp": 1798060787,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+    "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028936",
+    "source": "euronews.com",
+    "date": "2026-12-23T21:10:22Z",
+    "timestamp": 1798060222,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+    "url": "https://twitter.com/sama/status/2135841878721589325",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028863",
+    "source": "twitter.com",
+    "date": "2026-12-23T21:03:47Z",
+    "timestamp": 1798059827,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028795",
+    "source": "the-decoder.com",
+    "date": "2026-12-23T20:58:30Z",
+    "timestamp": 1798059510,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "2027 AI Predictions",
+    "url": "https://thecyberwire.com/2027-ai-predictions",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028692",
+    "source": "thecyberwire.com",
+    "date": "2026-12-23T20:48:20Z",
+    "timestamp": 1798058900,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI assistant helps uncover GCC optimizations for old AMD Bulldozer CPUs",
+    "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028524",
+    "source": "phoronix.com",
+    "date": "2026-12-23T20:33:27Z",
+    "timestamp": 1798058007,
     "category": "Computer Architecture"
   },
   {
-    "title": "RM 800XL – The Legend Returns - FPGA based Atari 8bit Pre-order",
-    "url": "https://revive-machines.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021432",
-    "source": "revive-machines.com",
-    "date": "2026-12-23T11:15:53Z",
-    "timestamp": 1798024553,
+    "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+    "url": "https://gpumart.com/listings",
+    "discussion_url": "https://news.ycombinator.com/item?id=51027798",
+    "source": "gpumart.com",
+    "date": "2026-12-23T19:34:22Z",
+    "timestamp": 1798054462,
     "category": "Computer Architecture"
   },
   {
-    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-    "discussion_url": "https://news.ycombinator.com/item?id=51021330",
-    "source": "tomshardware.com",
-    "date": "2026-12-23T11:00:47Z",
-    "timestamp": 1798023647,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Meshmog – Run open-weight LLMs across friends' GPUs",
-    "url": "https://meshmog.pdl.wtf/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51020890",
-    "source": "meshmog.pdl.wtf",
-    "date": "2026-12-23T10:05:12Z",
-    "timestamp": 1798020312,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-    "url": "https://github.com/Kanai2003/shelp",
-    "discussion_url": "https://news.ycombinator.com/item?id=51019356",
-    "source": "github.com",
-    "date": "2026-12-23T06:54:55Z",
-    "timestamp": 1798008895,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Who Will Command the Robot Armies? (2016)",
-    "url": "https://idlewords.com/talks/robot_armies.htm",
-    "discussion_url": "https://news.ycombinator.com/item?id=51017119",
-    "source": "idlewords.com",
-    "date": "2026-12-23T01:46:35Z",
-    "timestamp": 1797990395,
+    "title": "Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+    "url": "https://aditya.bhatts.org/TheBlindSkateboarder/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51026336",
+    "source": "aditya.bhatts.org",
+    "date": "2026-12-23T17:47:05Z",
+    "timestamp": 1798048025,
     "category": "Physical AI"
+  },
+  {
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51025260",
+    "source": "vectorware.com",
+    "date": "2026-12-23T16:29:20Z",
+    "timestamp": 1798043360,
+    "category": "Computer Architecture"
   },
   {
     "title": "Insectothopter, a tiny robot from the 70s by the CIA",
@@ -204,15 +177,6 @@
     "source": "github.com",
     "date": "2026-12-21T15:17:50Z",
     "timestamp": 1797866270,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
-    "url": "https://github.com/Eginn-33/DuoInput",
-    "discussion_url": "https://news.ycombinator.com/item?id=50991571",
-    "source": "github.com",
-    "date": "2026-12-21T15:01:32Z",
-    "timestamp": 1797865292,
     "category": "Computer Architecture"
   }
 ]
