@@ -1,11 +1,9 @@
 <script>
-  (()=>{let saved=null;try{saved=localStorage.getItem('sejin-theme')}catch{}const theme=saved==='dark'||saved==='light'?saved:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=theme})();
+  (()=>{let saved=null;try{saved=localStorage.getItem('sejin-theme')}catch{}const incoming=new URLSearchParams(location.search).get('theme');document.documentElement.dataset.theme=incoming==='dark'||incoming==='light'?incoming:saved==='dark'||saved==='light'?saved:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})();
 </script>
+<link rel="stylesheet" href="{{ '/assets/css/site-theme.css' | relative_url }}">
 <style>
-  html{color-scheme:light;--paper:#f7f4ed;--surface:#fbfaf7;--ink:#242424;--muted:#6b6b6b;--line:#d9d4c9;--accent:#1a6b4b;--accent-soft:#e3eee7;--code:#202522}
-  html[data-theme="dark"]{color-scheme:dark;--paper:#141714;--surface:#1c211d;--ink:#edf2ed;--muted:#a7b0a8;--line:#343b35;--accent:#72c69b;--accent-soft:#20392c;--code:#0d1117}
   body{color:var(--ink);background-color:var(--paper)}
-  html[data-theme="dark"] .site-header{background:rgb(20 23 20 / 92%)}
   html[data-theme="dark"] .global-search-overlay{background:rgb(5 7 5 / 72%)}
   html[data-theme="dark"] .post-body code{color:#e6edf3;background:#293029}
   html[data-theme="dark"] .post-body pre code{background:transparent}
@@ -14,16 +12,9 @@
   html[data-theme="dark"] .mobile-menu-panel{box-shadow:-18px 0 50px rgb(0 0 0 / 34%)}
   html[data-theme="dark"] input::placeholder{color:#7f8981}
   body,.site-header,.global-search-panel,.mobile-menu-panel,.mobile-toc-panel,.reader-controls,.toc-details,.post-body th{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
-  .theme-toggle{display:grid;width:40px;height:40px;flex:0 0 auto;padding:0;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--ink);background:transparent;font-size:17px;line-height:1;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,transform .2s ease}
-  .theme-toggle:hover{background:var(--surface);transform:translateY(-1px)}
-  .theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-  .theme-moon{display:none}html[data-theme="dark"] .theme-sun{display:none}html[data-theme="dark"] .theme-moon{display:inline}
   .drawer-theme-toggle{width:100%;height:auto;margin-top:8px;padding:17px 4px;display:flex;align-items:center;justify-content:space-between;border:0;border-bottom:1px solid var(--line);border-radius:0;color:var(--muted);font-size:17px;text-align:left}
   .drawer-theme-toggle:hover{color:var(--accent);background:transparent;transform:none}
   .drawer-theme-label::after{content:'낮 모드'}html[data-theme="dark"] .drawer-theme-label::after{content:'밤 모드'}
-  .site-header{position:sticky;top:0;z-index:70;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px)}
-  .header-inner{width:min(1180px,calc(100% - 40px));height:70px;margin:auto;display:flex;align-items:center;gap:24px}.brand{flex:0 0 auto;font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:-.6px}.brand .dot,.brand .dev{color:var(--accent)}
-  .nav{display:flex;align-items:center;gap:24px;margin-left:auto;color:var(--muted);font-size:13px}.nav a:hover,.nav a[aria-current="page"]{color:var(--ink)}
   .global-search-button{display:grid;width:40px;height:40px;flex:0 0 auto;padding:0;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--ink);background:transparent;cursor:pointer}.global-search-button:hover{background:var(--surface)}.global-search-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   .mobile-toc-button{display:none;height:40px;flex:0 0 auto;padding:0 11px;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:transparent;font-size:11px;font-weight:700;cursor:pointer}.mobile-toc-button:hover{background:var(--surface)}.mobile-toc-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.mobile-toc-button[hidden]{display:none!important}
   .mobile-reader-controls{display:none;height:40px;flex:0 0 auto;overflow:hidden;border:1px solid var(--line);border-radius:999px}.mobile-reader-controls button{width:30px;padding:0;border:0;color:var(--muted);background:transparent;font-size:10px;cursor:pointer}.mobile-reader-controls button+button{border-left:1px solid var(--line)}.mobile-reader-controls button:hover{color:var(--ink);background:var(--accent-soft)}.mobile-reader-controls button:disabled{opacity:.35;cursor:default}.mobile-reader-controls button:focus-visible{position:relative;z-index:1;outline:2px solid var(--accent);outline-offset:-2px}
@@ -35,6 +26,4 @@
   @media(max-width:760px){.mobile-toc-button{display:flex;margin-left:auto}.mobile-reader-controls{display:flex}.mobile-toc-button[hidden]+.mobile-reader-controls{margin-left:auto}.mobile-toc-button~#searchButton{margin-left:0}}
   @media(prefers-reduced-motion:reduce){body,.site-header,.global-search-panel,.mobile-menu-panel,.mobile-toc-panel,.reader-controls,.toc-details,.post-body th,.theme-toggle,.global-search-overlay{transition:none!important}}
 </style>
-<script>
-  addEventListener('DOMContentLoaded',()=>{const root=document.documentElement;const buttons=[...document.querySelectorAll('[data-theme-toggle]')];const sync=()=>{const dark=root.dataset.theme==='dark';buttons.forEach(button=>{button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'낮 모드로 전환':'밤 모드로 전환');button.title=dark?'낮 모드로 전환':'밤 모드로 전환'})};const setTheme=(theme,persist=true)=>{root.dataset.theme=theme;if(persist)try{localStorage.setItem('sejin-theme',theme)}catch{}sync()};buttons.forEach(button=>button.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark')));sync();const media=matchMedia('(prefers-color-scheme: dark)');media.addEventListener?.('change',event=>{let saved=null;try{saved=localStorage.getItem('sejin-theme')}catch{}if(!saved)setTheme(event.matches?'dark':'light',false)})});
-</script>
+<script type="module" src="{{ '/assets/js/site-theme.js' | relative_url }}"></script>

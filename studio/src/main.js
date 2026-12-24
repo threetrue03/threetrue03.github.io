@@ -1,4 +1,5 @@
 import { parse } from 'yaml';
+import '../../assets/js/site-theme.js';
 import './style.css';
 
 const get = id => document.getElementById(id);
@@ -418,6 +419,16 @@ try {
     get('account').textContent = `@${user.login}`;
     get('logout').hidden = false;
   }
+  const mobileNav = document.querySelector('.studio-mobile-nav');
+  document.addEventListener('click', event => {
+    if (mobileNav.open && !mobileNav.contains(event.target)) mobileNav.open = false;
+  });
+  mobileNav.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileNav.open) {
+      mobileNav.open = false;
+      mobileNav.querySelector('summary').focus();
+    }
+  });
   show();
   if (commentsPath) {
     await openComments(user);

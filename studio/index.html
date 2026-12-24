@@ -7,21 +7,41 @@
   <title>글 관리 · sejin.dev</title>
 </head>
 <body>
-  <header class="masthead">
-    <div class="frame nav">
-      <a class="brand" id="site-link" href="https://threetrue03.kro.kr/"><span>dev\</span>sejin</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" id="site-link" href="https://threetrue03.kro.kr/" data-sejin-theme-link><span class="dev">dev\</span>sejin</a>
+      <nav class="nav studio-nav" aria-label="주요 메뉴">
+        <a href="https://threetrue03.kro.kr/notes/" data-sejin-theme-link>Notes</a>
+        <a href="https://threetrue03.kro.kr/news/" data-sejin-theme-link>News</a>
+        <a href="https://threetrue03.kro.kr/papers/" data-sejin-theme-link>Papers</a>
+        <a href="https://threetrue03.kro.kr/books/" data-sejin-theme-link>Books</a>
+        <a href="https://threetrue03.kro.kr/about/" data-sejin-theme-link>About</a>
+        <a href="/" aria-current="page">글 관리</a>
+      </nav>
+      <details class="studio-mobile-nav">
+        <summary aria-label="메뉴"><span></span><span></span><span></span></summary>
+        <nav aria-label="모바일 주요 메뉴">
+          <a href="https://threetrue03.kro.kr/notes/" data-sejin-theme-link>Notes</a>
+          <a href="https://threetrue03.kro.kr/news/" data-sejin-theme-link>News</a>
+          <a href="https://threetrue03.kro.kr/papers/" data-sejin-theme-link>Papers</a>
+          <a href="https://threetrue03.kro.kr/books/" data-sejin-theme-link>Books</a>
+          <a href="https://threetrue03.kro.kr/about/" data-sejin-theme-link>About</a>
+          <a href="/" aria-current="page">글 관리</a>
+        </nav>
+      </details>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="테마 전환" aria-pressed="false"><span class="theme-sun" aria-hidden="true">☀️</span><span class="theme-moon" aria-hidden="true">🌙</span></button>
       <div class="account"><span id="account"></span><button id="logout" class="quiet" type="button" hidden>로그아웃</button></div>
     </div>
   </header>
-  <main class="frame">
-    <p id="notice" class="notice" role="status">로그인 상태를 확인하는 중입니다.</p>
+  <main>
+    <p id="notice" class="frame notice" role="status">로그인 상태를 확인하는 중입니다.</p>
     <section id="gate" class="gate" hidden>
       <h1>글 관리</h1>
       <p id="gate-copy">관리자 계정으로 로그인해 주세요.</p>
       <a id="login" class="button primary" href="/auth/login">GitHub 로그인</a>
     </section>
     <section id="comment-page" class="gate" hidden>
-      <a id="back-to-post" class="back" href="/">← 글로 돌아가기</a>
+      <a id="back-to-post" class="back" href="/" data-sejin-theme-link>← 글로 돌아가기</a>
       <h1>댓글</h1>
       <div id="public-comments"></div>
       <form id="comment-form" hidden>
@@ -34,13 +54,15 @@
     </section>
     <section id="studio" hidden>
       <div class="page-heading">
-        <h1>글 관리</h1>
-        <nav aria-label="관리 메뉴">
-          <button id="notes-tab" class="quiet" type="button" aria-pressed="true">기술 노트</button>
-          <button id="comments-tab" class="quiet" type="button" aria-pressed="false">댓글 승인</button>
-        </nav>
+        <div class="frame page-heading-inner">
+          <h1>글 관리</h1>
+          <nav aria-label="관리 메뉴">
+            <button id="notes-tab" class="quiet" type="button" aria-pressed="true">기술 노트</button>
+            <button id="comments-tab" class="quiet" type="button" aria-pressed="false">댓글 승인</button>
+          </nav>
+        </div>
       </div>
-      <div id="notes-panel" class="workspace">
+      <div id="notes-panel" class="frame workspace">
         <aside class="sidebar" aria-label="글 목록">
           <button id="new-note" class="primary" type="button">+ 새 글</button>
           <details open><summary>초안</summary><ul id="drafts"></ul></details>
@@ -75,10 +97,10 @@
           <div id="rich-editor"></div>
           <label class="source-label" for="source" hidden>Markdown 원문</label>
           <textarea id="source" class="source" spellcheck="false" aria-label="Markdown 원문" hidden></textarea>
-          <a id="posted-link" class="back" hidden>공개 글 열기 ↗</a>
+          <a id="posted-link" class="back" data-sejin-theme-link hidden>공개 글 열기 ↗</a>
         </section>
       </div>
-      <section id="moderation" class="moderation" aria-label="댓글 승인" hidden></section>
+      <section id="moderation" class="frame moderation" aria-label="댓글 승인" hidden></section>
     </section>
   </main>
   <dialog id="topic-dialog">
