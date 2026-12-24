@@ -1,39 +1,183 @@
 [
   {
-    "title": "AI flags 250k cancer research papers as fake",
-    "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029902",
-    "source": "sciencedaily.com",
-    "date": "2026-12-23T22:27:27Z",
-    "timestamp": 1798064847,
+    "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+    "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033881",
+    "source": "firstpost.com",
+    "date": "2026-12-24T06:01:36Z",
+    "timestamp": 1798092096,
     "category": "Machine Learning"
   },
   {
-    "title": "Who Tests the Frontier AI Labs? What We Know",
-    "url": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029794",
-    "source": "cleverhack.com",
-    "date": "2026-12-23T22:19:44Z",
-    "timestamp": 1798064384,
+    "title": "Humanoid Robot Trained in 3 hours on a single GPU",
+    "url": "https://supermimic.github.io/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033846",
+    "source": "supermimic.github.io",
+    "date": "2026-12-24T05:56:42Z",
+    "timestamp": 1798091802,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Ask HN: Software companis in post AI era",
+    "url": "https://news.ycombinator.com/item?id=51033845",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033845",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-24T05:56:41Z",
+    "timestamp": 1798091801,
     "category": "Machine Learning"
   },
   {
-    "title": "Can you ask an LLM to fool Pangram?",
-    "url": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029776",
-    "source": "blog.enlyth.com",
-    "date": "2026-12-23T22:18:44Z",
-    "timestamp": 1798064324,
+    "title": "Slop Sans: The Font That Outwits AI",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033788",
+    "source": "github.com",
+    "date": "2026-12-24T05:49:17Z",
+    "timestamp": 1798091357,
     "category": "Machine Learning"
   },
   {
-    "title": "Chinese pen giant uses AI to oversee workers' tasks",
-    "url": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029696",
-    "source": "heavytechasia.com",
-    "date": "2026-12-23T22:13:28Z",
-    "timestamp": 1798064008,
+    "title": "China's Robot Takeover",
+    "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033655",
+    "source": "ft.com",
+    "date": "2026-12-24T05:29:57Z",
+    "timestamp": 1798090197,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Kansas and Missouri Declare State of Emergency over AI Cyberattacks",
+    "url": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033604",
+    "source": "bsc.news",
+    "date": "2026-12-24T05:23:32Z",
+    "timestamp": 1798089812,
     "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
+    "url": "https://ai-math.io",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033528",
+    "source": "ai-math.io",
+    "date": "2026-12-24T05:13:58Z",
+    "timestamp": 1798089238,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The volume of work AI is now doing at Anthropic is staggering",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033359",
+    "source": "bloomberg.com",
+    "date": "2026-12-24T04:49:20Z",
+    "timestamp": 1798087760,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
+    "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033236",
+    "source": "rameznaam.com",
+    "date": "2026-12-24T04:32:26Z",
+    "timestamp": 1798086746,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033022",
+    "source": "tomshardware.com",
+    "date": "2026-12-24T04:08:48Z",
+    "timestamp": 1798085328,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
+    "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033019",
+    "source": "calcalistech.com",
+    "date": "2026-12-24T04:08:19Z",
+    "timestamp": 1798085299,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nandland Studio – open-source FPGA IDE",
+    "url": "https://github.com/russell-merrick/nandland-studio",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032932",
+    "source": "github.com",
+    "date": "2026-12-24T03:57:28Z",
+    "timestamp": 1798084648,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "An astonishing year in AI (Welch Labs) [video]",
+    "url": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032802",
+    "source": "youtube.com",
+    "date": "2026-12-24T03:39:55Z",
+    "timestamp": 1798083595,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
+    "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032727",
+    "source": "models.bggpt.ai",
+    "date": "2026-12-24T03:26:54Z",
+    "timestamp": 1798082814,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Cost-efficient inference for background agents with Flex and Spot",
+    "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032682",
+    "source": "fireworks.ai",
+    "date": "2026-12-24T03:21:06Z",
+    "timestamp": 1798082466,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "SH4ZAM Fast math library for the Sega Dreamcast's SH4 CPU, and everywhere else",
+    "url": "https://sh4zam.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032019",
+    "source": "sh4zam.com",
+    "date": "2026-12-24T02:03:51Z",
+    "timestamp": 1798077831,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Wails v3.2.0: FluidUl, a GPU-Drawn Ul Toolkit for Go",
+    "url": "https://wails.io/blog/wails-v3-2-released/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51031801",
+    "source": "wails.io",
+    "date": "2026-12-24T01:37:03Z",
+    "timestamp": 1798076223,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Popular programming languages with MySQL: CPU cost and shifting rankings",
+    "url": "https://www.percona.com/blog/popular-programming-languages-with-mysql-cpu-cost-and-shifting-rankings/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51031349",
+    "source": "percona.com",
+    "date": "2026-12-24T00:46:23Z",
+    "timestamp": 1798073183,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Can You Run Local AI on a 6GB GPU?",
+    "url": "https://korybecker.substack.com/p/can-you-run-local-ai-on-a-6gb-gpu",
+    "discussion_url": "https://news.ycombinator.com/item?id=51030553",
+    "source": "korybecker.substack.com",
+    "date": "2026-12-23T23:21:26Z",
+    "timestamp": 1798068086,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: Light Inside – An Interactive Christmas Card (WebGPU, WebXR)",
+    "url": "https://wv.band/xmas/?c=hn",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029875",
+    "source": "wv.band",
+    "date": "2026-12-23T22:24:58Z",
+    "timestamp": 1798064698,
+    "category": "Computer Architecture"
   },
   {
     "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
@@ -45,105 +189,6 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "Ford used AI for its bronco safety testing. 2 people died",
-    "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029322",
-    "source": "reuters.com",
-    "date": "2026-12-23T21:46:26Z",
-    "timestamp": 1798062386,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
-    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029253",
-    "source": "wsj.com",
-    "date": "2026-12-23T21:39:35Z",
-    "timestamp": 1798061975,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
-    "url": "https://arxiv.org/abs/2612.37726",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029222",
-    "source": "arxiv.org",
-    "date": "2026-12-23T21:37:04Z",
-    "timestamp": 1798061824,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
-    "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
-    "discussion_url": "https://news.ycombinator.com/item?id=51029041",
-    "source": "futurism.com",
-    "date": "2026-12-23T21:19:47Z",
-    "timestamp": 1798060787,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
-    "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
-    "discussion_url": "https://news.ycombinator.com/item?id=51028936",
-    "source": "euronews.com",
-    "date": "2026-12-23T21:10:22Z",
-    "timestamp": 1798060222,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
-    "url": "https://twitter.com/sama/status/2135841878721589325",
-    "discussion_url": "https://news.ycombinator.com/item?id=51028863",
-    "source": "twitter.com",
-    "date": "2026-12-23T21:03:47Z",
-    "timestamp": 1798059827,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Anthropic's \"shadow company\" of AI agents",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51028795",
-    "source": "the-decoder.com",
-    "date": "2026-12-23T20:58:30Z",
-    "timestamp": 1798059510,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "2027 AI Predictions",
-    "url": "https://thecyberwire.com/2027-ai-predictions",
-    "discussion_url": "https://news.ycombinator.com/item?id=51028692",
-    "source": "thecyberwire.com",
-    "date": "2026-12-23T20:48:20Z",
-    "timestamp": 1798058900,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI assistant helps uncover GCC optimizations for old AMD Bulldozer CPUs",
-    "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-    "discussion_url": "https://news.ycombinator.com/item?id=51028524",
-    "source": "phoronix.com",
-    "date": "2026-12-23T20:33:27Z",
-    "timestamp": 1798058007,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-    "url": "https://gpumart.com/listings",
-    "discussion_url": "https://news.ycombinator.com/item?id=51027798",
-    "source": "gpumart.com",
-    "date": "2026-12-23T19:34:22Z",
-    "timestamp": 1798054462,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
-    "url": "https://aditya.bhatts.org/TheBlindSkateboarder/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51026336",
-    "source": "aditya.bhatts.org",
-    "date": "2026-12-23T17:47:05Z",
-    "timestamp": 1798048025,
-    "category": "Physical AI"
-  },
-  {
     "title": "Beating optimized CUDA with ordinary Rust",
     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
     "discussion_url": "https://news.ycombinator.com/item?id=51025260",
@@ -153,13 +198,13 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-    "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51015578",
-    "source": "cia.gov",
-    "date": "2026-12-22T23:19:13Z",
-    "timestamp": 1797981553,
-    "category": "Physical AI"
+    "title": "Deterministic GPU training and inference with integers instead of floats",
+    "url": "https://github.com/dj-haley/nocklayer",
+    "discussion_url": "https://news.ycombinator.com/item?id=51007683",
+    "source": "github.com",
+    "date": "2026-12-22T15:01:42Z",
+    "timestamp": 1797951702,
+    "category": "Computer Architecture"
   },
   {
     "title": "Curling Particles – Procedural GPU Patterns",
@@ -168,15 +213,6 @@
     "source": "catlikecoding.com",
     "date": "2026-12-21T23:23:01Z",
     "timestamp": 1797895381,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
-    "url": "https://github.com/rdaum/rekursiv",
-    "discussion_url": "https://news.ycombinator.com/item?id=50991783",
-    "source": "github.com",
-    "date": "2026-12-21T15:17:50Z",
-    "timestamp": 1797866270,
     "category": "Computer Architecture"
   }
 ]
