@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sejin-studio",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-05-01",
+  "assets": { "directory": "./dist", "run_worker_first": ["/api/*", "/auth/*"] },
+  "vars": {
+    "SITE_URL": "https://threetrue03.kro.kr",
+    "ADMIN_GITHUB_ID": "294447716",
+    "GITHUB_REPOSITORY": "threetrue03/threetrue03.github.io",
+    "GITHUB_BRANCH": "main",
+    "GITHUB_AUTHOR": "조세진",
+    "GITHUB_AUTHOR_EMAIL": "294447716+threetrue03@users.noreply.github.com"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "sejin-studio", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ]
+}

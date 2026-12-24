@@ -32,6 +32,7 @@ permalink: /notes/
     .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{color:var(--muted);font-family:var(--mono);font-size:11px}.tag::before{content:'#';color:var(--accent)}.empty{display:none;padding:70px 0;color:var(--muted);text-align:center;border-bottom:1px solid var(--line)}.empty.visible{display:block}
     footer{border-top:1px solid var(--line)}.footer-inner{width:min(1180px,calc(100% - 40px));min-height:100px;margin:auto;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:12px}
     @media(max-width:760px){.page-head-inner,main,.footer-inner{width:calc(100% - 32px)}.page-head-inner{padding:52px 0 40px;align-items:flex-start;flex-direction:column}h1{font-size:56px;letter-spacing:-2.5px}.toolbar{grid-template-columns:1fr}.sort{height:44px}.sort-button{flex:1}.content{grid-template-columns:1fr;gap:32px}.filters{position:static;display:grid;grid-template-columns:1fr 1fr;gap:24px}.filter-section{margin:0}.post h2{font-size:23px}.footer-inner{align-items:flex-start;justify-content:center;flex-direction:column;gap:8px}}
+    .activity-head{flex-wrap:wrap;gap:8px 14px}.activity-head select{padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);font:12px var(--sans)}.activity-summary{margin-left:auto}
   </style>
   {% include theme-head.html %}
 </head>
@@ -59,7 +60,7 @@ permalink: /notes/
     </div>
 
     <section class="activity" aria-labelledby="activityTitle">
-      <div class="activity-head"><h2 class="activity-title" id="activityTitle">기록 활동</h2><span class="activity-summary" id="activitySummary"></span></div>
+      <div class="activity-head"><h2 class="activity-title" id="activityTitle">기록 활동</h2><select id="activityYear" aria-label="기록 연도"><option value="">최근 1년</option></select><span class="activity-summary" id="activitySummary"></span></div>
       <div class="activity-scroll"><div class="activity-grid" id="activityGrid" aria-label="최근 1년 기록 달력"></div></div>
     </section>
 
@@ -90,8 +91,7 @@ permalink: /notes/
       <section aria-label="전체 노트">
         <div class="post-list" id="noteList">
           {% for post in note_posts %}
-            {% capture topics %}{{ post.category }} {{ post.categories | join: ' ' }} {{ post.tags | join: ' ' }}{% endcapture %}
-            <a class="post" href="{{ post.url | relative_url }}" data-topic="{{ topics | downcase | escape }}" data-month="{{ post.date | date: '%Y-%m' }}" data-day="{{ post.date | date: '%Y-%m-%d' }}" data-date="{{ post.date | date: '%s' }}">
+            <a class="post" href="{{ post.url | relative_url }}" data-topic="{{ post.category | downcase | escape }}" data-month="{{ post.date | date: '%Y-%m' }}" data-day="{{ post.date | date: '%Y-%m-%d' }}" data-date="{{ post.date | date: '%s' }}">
               <div class="post-meta"><time>{{ post.date | date: "%Y. %m. %d" }}</time></div>
               <h2>{{ post.title }}</h2>
               <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>
@@ -120,15 +120,40 @@ permalink: /notes/
     const dayCounts = notes.reduce((counts, note) => { counts[note.dataset.day] = (counts[note.dataset.day] || 0) + 1; return counts; }, {});
     const activityGrid = document.querySelector('#activityGrid');
     const activitySummary = document.querySelector('#activitySummary');
-    const today = new Date(); today.setHours(0,0,0,0);
-    const start = new Date(today); start.setDate(start.getDate() - 364 - start.getDay());
-    let activeDays = 0;
-    for (const cursor = new Date(start); cursor <= today; cursor.setDate(cursor.getDate() + 1)) {
-      const key = [cursor.getFullYear(), String(cursor.getMonth()+1).padStart(2,'0'), String(cursor.getDate()).padStart(2,'0')].join('-');
-      const count = dayCounts[key] || 0; if (count) activeDays += 1;
-      const day = document.createElement('span'); day.className = 'activity-day'; day.dataset.level = String(Math.min(count, 3)); day.title = `${key}: ${count}개 기록`; activityGrid.append(day);
+    const activityYear = document.querySelector('#activityYear');
+    const today = new Date(new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10));
+    const years = [...new Set(Object.keys(dayCounts).map(date => date.slice(0, 4)))].sort().reverse();
+    years.forEach(year => activityYear.add(new Option(`${year}년`, year)));
+
+    function renderActivity() {
+      const year = activityYear.value;
+      const first = year ? new Date(`${year}-01-01`) : new Date(today);
+      if (!year) first.setUTCDate(first.getUTCDate() - 364);
+      const end = year ? new Date(`${year}-12-31`) : today;
+      const start = new Date(first);
+      start.setUTCDate(start.getUTCDate() - start.getUTCDay());
+      const cells = document.createDocumentFragment();
+      let activeDays = 0;
+      let total = 0;
+      for (const cursor = new Date(start); cursor <= end; cursor.setUTCDate(cursor.getUTCDate() + 1)) {
+        const key = cursor.toISOString().slice(0, 10);
+        const count = cursor < first ? 0 : dayCounts[key] || 0;
+        if (count) activeDays++;
+        total += count;
+        const day = document.createElement('span');
+        day.className = 'activity-day';
+        day.dataset.level = String(Math.min(count, 3));
+        if (cursor >= first) day.title = `${key}: ${count}개 기록`;
+        else day.style.visibility = 'hidden';
+        cells.append(day);
+      }
+      activityGrid.replaceChildren(cells);
+      activityGrid.setAttribute('aria-label', year ? `${year}년 기록 달력` : '최근 1년 기록 달력');
+      activitySummary.textContent = `${activeDays}일 · ${total}개 노트`;
     }
-    activitySummary.textContent = `최근 1년 ${activeDays}일 · ${notes.length}개 노트`;
+
+    activityYear.addEventListener('change', renderActivity);
+    renderActivity();
 
     function updateTopicUrl(topic) {
       const url = new URL(location.href);
@@ -151,7 +176,7 @@ permalink: /notes/
       let visible = 0;
       notes.forEach(note => {
         const queryMatch = !query || note.textContent.toLowerCase().includes(query);
-        const topicMatch = selectedTopic === 'all' || note.dataset.topic.includes(selectedTopic);
+        const topicMatch = selectedTopic === 'all' || note.dataset.topic === selectedTopic;
         const monthMatch = selectedMonth === 'all' || note.dataset.month === selectedMonth;
         const show = queryMatch && topicMatch && monthMatch;
         note.hidden = !show;
@@ -188,6 +213,8 @@ permalink: /notes/
         button.classList.add('active');
         selectedTopic = 'all';
         selectedMonth = button.dataset.month;
+        activityYear.value = selectedMonth.slice(0, 4);
+        renderActivity();
         updateMonthUrl(selectedMonth);
         applyFilters();
       });

@@ -26,6 +26,7 @@
       <a href="{{ '/papers/' | relative_url }}"{% if page.url contains '/papers/' or page.type == 'paper' %} aria-current="page"{% endif %}>Papers</a>
       <a href="{{ '/books/' | relative_url }}"{% if page.url contains '/books/' or page.type == 'book' %} aria-current="page"{% endif %}>Books</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about/' %} aria-current="page"{% endif %}>About</a>
+      {% if site.studio_url and site.studio_url != '' %}<a href="{{ site.studio_url | escape }}">글 관리</a>{% endif %}
       <a class="external" href="https://github.com/threetrue03-crypto" target="_blank" rel="noreferrer">GitHub</a>
       <a class="external" href="{{ '/feed.xml' | relative_url }}">RSS</a>
       <button class="theme-toggle drawer-theme-toggle" type="button" data-theme-toggle aria-label="밤 모드로 전환" aria-pressed="false"><span class="drawer-theme-label"></span><span><span class="theme-sun" aria-hidden="true">☀️</span><span class="theme-moon" aria-hidden="true">🌙</span></span></button>

@@ -8,3 +8,5 @@
 - [About](https://threetrue03.kro.kr/about/)
 
 글은 `_posts/notes`, `_posts/news`, `_posts/papers`, `_posts/books`에 Markdown으로 기록합니다.
+
+웹 편집기와 댓글 시스템은 [글 관리 배포 가이드](studio/README.md)에 따라 연결합니다.

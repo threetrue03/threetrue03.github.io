@@ -1,0 +1,423 @@
+import { parse } from 'yaml';
+import './style.css';
+
+const get = id => document.getElementById(id);
+const node = (name, text, className) => {
+  const element = document.createElement(name);
+  if (text) element.textContent = text;
+  if (className) element.className = className;
+  return element;
+};
+const controls = Object.fromEntries(['title', 'description', 'category', 'date'].map(key => [key, get(key)]));
+const source = get('source');
+const editor = get('rich-editor');
+const toolbar = get('toggle-source');
+const notice = get('notice');
+const list = get('drafts');
+const commentsPath = new URLSearchParams(location.search).get('comment');
+const complexMarkdown = /<\/?[a-z!][^>]*>|\{[%{]|^\s*\{:[^}]*\}/im;
+let rich;
+let sourceMode = false;
+let swapping = false;
+let renderedMarkdown = '';
+let busy = false;
+let active;
+let topics = [];
+let timer;
+let writes = Promise.resolve();
+let dirty = false;
+let generation = 0;
+let site;
+
+const day = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
+const emptyDraft = () => ({
+  id: crypto.randomUUID(), revision: 0, title: '', description: '', category: '', date: day(), body: '', path: null, sha: null,
+});
+
+async function api(path, method = 'GET', data) {
+  const response = await fetch(path, {
+    method, ...(data === undefined ? {} : { body: JSON.stringify(data), headers: { 'Content-Type': 'application/json' } }),
+  });
+  const output = await response.json();
+  if (!response.ok) {
+    const error = new Error(output.error || '요청에 실패했습니다.');
+    error.status = response.status;
+    throw error;
+  }
+  return output;
+}
+
+function show(message = '', error = false) {
+  notice.textContent = message;
+  notice.classList.toggle('error', error);
+}
+
+function setBusy(value) {
+  busy = value;
+  for (const control of [
+    ...Object.values(controls), source, toolbar, get('save'), get('publish'), get('import'), get('new-topic'),
+    get('new-note'), get('notes-tab'), get('comments-tab'), get('logout'),
+  ]) control.disabled = value;
+  rich?.setReadonly(value);
+}
+
+function value() {
+  return {
+    path: active.path, sha: active.sha, body: active.body,
+    ...Object.fromEntries(Object.entries(controls).map(([key, control]) => [key, control.value])),
+  };
+}
+
+function loadRich(body) {
+  swapping = true;
+  try {
+    rich.setMarkdown(body);
+    renderedMarkdown = rich.getMarkdown();
+  } finally {
+    swapping = false;
+  }
+}
+
+function syncRich() {
+  if (!active || swapping || sourceMode) return;
+  const markdown = rich.getMarkdown();
+  if (markdown === renderedMarkdown) return;
+  renderedMarkdown = markdown;
+  active.body = markdown;
+  markDirty();
+}
+
+function markDirty() {
+  dirty = true;
+  generation++;
+  get('save-state').textContent = '저장 대기';
+  clearTimeout(timer);
+  timer = setTimeout(() => saveDraft().catch(error => show(error.message, true)), 900);
+}
+
+function syncTopics(selected = '') {
+  controls.category.replaceChildren(new Option('토픽 선택', ''));
+  for (const topic of topics) controls.category.add(new Option(topic.title, topic.key));
+  if (selected && !topics.some(topic => topic.key === selected)) controls.category.add(new Option(selected, selected));
+  controls.category.value = selected;
+}
+
+function setSourceMode(enabled) {
+  sourceMode = enabled;
+  source.hidden = !enabled;
+  editor.hidden = enabled;
+  toolbar.setAttribute('aria-pressed', String(enabled));
+  toolbar.textContent = enabled ? '서식 편집' : 'Markdown 원문';
+}
+
+function openDocument(draft) {
+  clearTimeout(timer);
+  active = draft;
+  generation++;
+  dirty = false;
+  for (const [key, control] of Object.entries(controls)) {
+    if (key !== 'category') control.value = draft[key];
+  }
+  syncTopics(draft.category);
+  source.value = draft.body;
+  const raw = complexMarkdown.test(draft.body);
+  setSourceMode(raw);
+  if (!raw) loadRich(draft.body);
+  get('save-state').textContent = draft.revision ? '초안 저장됨' : draft.path ? '게시된 글 편집' : '새 기술 노트';
+  get('publish').textContent = draft.path ? '변경 사항 게시' : '게시';
+  const link = get('posted-link');
+  link.hidden = !draft.url;
+  if (draft.url) link.href = new URL(draft.url, site);
+  show(raw ? '이 글의 HTML 또는 Jekyll 문법을 보존하기 위해 Markdown 원문을 열었습니다.' : '');
+}
+
+function saveDraft(force = false) {
+  syncRich();
+  clearTimeout(timer);
+  const action = writes.catch(() => {}).then(async () => {
+    if (!active || !dirty && !force) return;
+    const intent = active;
+    const edited = generation;
+    const data = value();
+    get('save-state').textContent = '초안 저장 중…';
+    let receipt;
+    try {
+      receipt = await api(`/api/admin/drafts/${intent.id}`, 'PUT', { ...data, revision: intent.revision });
+    } catch (error) {
+      get('save-state').textContent = '초안 저장 실패';
+      throw error;
+    }
+    intent.revision = receipt.revision;
+    if (edited === generation) {
+      dirty = false;
+      get('save-state').textContent = '초안 저장됨';
+    }
+    if (!busy) refreshDrafts().catch(() => {});
+    return receipt;
+  });
+  writes = action;
+  return action;
+}
+
+async function navigate(load) {
+  if (busy) return;
+  setBusy(true);
+  try {
+    await saveDraft();
+    openDocument(await load());
+    await refreshDrafts();
+  } catch (error) {
+    show(error.message, true);
+  } finally {
+    setBusy(false);
+  }
+}
+
+function renderList(target, entries, label, select) {
+  target.replaceChildren();
+  if (!entries.length) return target.append(node('li', '항목 없음', 'muted'));
+  for (const entry of entries) {
+    const item = node('li');
+    const button = node('button', label(entry), 'quiet');
+    button.type = 'button';
+    button.addEventListener('click', () => select(entry));
+    item.append(button);
+    target.append(item);
+  }
+}
+
+let listRequest = 0;
+async function refreshDrafts() {
+  const request = ++listRequest;
+  const records = await api('/api/admin/drafts');
+  if (request !== listRequest) return;
+  renderList(list, records, record => record.title || '제목 없는 글',
+    record => navigate(() => api(`/api/admin/drafts/${record.id}`)));
+}
+
+async function refreshPosts() {
+  const posts = await api('/api/admin/posts');
+  renderList(get('posts'), posts, post => post.label, post => navigate(async () => ({
+    ...emptyDraft(), ...await api(`/api/admin/post?path=${encodeURIComponent(post.path)}`),
+  })));
+}
+
+function displayComments(target, records, moderate = false) {
+  target.replaceChildren();
+  if (!records.length) target.append(node('p', moderate ? '승인 대기 중인 댓글이 없습니다.' : '아직 댓글이 없습니다.', 'muted'));
+  for (const row of records) {
+    const article = node('article', '', 'comment');
+    article.append(node('strong', row.author));
+    const time = node('small', ` · ${new Date(row.created * 1000).toLocaleDateString('ko-KR', { timeZone: 'Asia/Seoul' })}`);
+    article.append(time, node('p', row.body));
+    if (moderate) {
+      const link = node('a', '게시물 보기');
+      link.href = new URL(row.post, site);
+      const actions = node('div', '', 'actions');
+      actions.append(link);
+      for (const [label, status] of [['승인', 'approved'], ['거절', 'rejected']]) {
+        const button = node('button', label, status === 'approved' ? 'primary' : '');
+        button.type = 'button';
+        button.addEventListener('click', async () => {
+          for (const control of actions.querySelectorAll('button')) control.disabled = true;
+          try {
+            await api('/api/admin/comments', 'PATCH', { id: row.id, status });
+            await refreshModeration();
+            show(status === 'approved' ? '댓글을 공개했습니다.' : '댓글을 거절했습니다.');
+          } catch (error) {
+            show(error.message, true);
+            for (const control of actions.querySelectorAll('button')) control.disabled = false;
+          }
+        });
+        actions.append(button);
+      }
+      article.append(actions);
+    }
+    target.append(article);
+  }
+}
+
+async function refreshModeration() {
+  displayComments(get('moderation'), await api('/api/admin/comments'), true);
+}
+
+async function openComments(user) {
+  const endpoint = `/api/comments?post=${encodeURIComponent(commentsPath)}`;
+  displayComments(get('public-comments'), await api(endpoint));
+  const back = new URL(commentsPath, site);
+  back.hash = 'comments';
+  get('back-to-post').href = back.href;
+  get('comment-page').hidden = false;
+  const form = get('comment-form');
+  form.hidden = !user;
+  get('comment-login').hidden = Boolean(user);
+  get('comment-login').href = `/auth/login?comment=${encodeURIComponent(commentsPath)}`;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const submit = form.querySelector('button');
+    submit.disabled = true;
+    try {
+      await api(endpoint, 'POST', { body: get('comment-body').value });
+      form.reset();
+      show('댓글을 접수했습니다. 관리자 승인 뒤 공개됩니다.');
+    } catch (error) {
+      show(error.message, true);
+    } finally {
+      submit.disabled = false;
+    }
+  });
+}
+
+async function openStudio() {
+  const { mountEditor } = await import('./editor.js');
+  rich = await mountEditor(editor, syncRich);
+  controls.date.max = day();
+  get('studio').hidden = false;
+  openDocument(emptyDraft());
+  setBusy(true);
+  try {
+    const result = await Promise.allSettled([api('/api/admin/topics'), refreshPosts(), refreshDrafts()]);
+    if (result[0].status === 'fulfilled') {
+      topics = result[0].value;
+      syncTopics();
+    }
+    const failure = result.find(entry => entry.status === 'rejected');
+    if (failure) show(failure.reason.message, true);
+  } finally {
+    setBusy(false);
+  }
+}
+
+for (const control of Object.values(controls)) control.addEventListener('input', markDirty);
+source.addEventListener('input', () => { active.body = source.value; markDirty(); });
+toolbar.addEventListener('click', () => {
+  if (sourceMode && complexMarkdown.test(active.body)) {
+    show('HTML이나 Jekyll 문법이 포함된 글은 Markdown 원문에서 수정할 수 있습니다.', true);
+    return;
+  }
+  if (sourceMode) {
+    loadRich(active.body);
+  } else {
+    syncRich();
+    source.value = active.body;
+  }
+  setSourceMode(!sourceMode);
+  show();
+});
+get('new-note').addEventListener('click', () => navigate(emptyDraft));
+get('save').addEventListener('click', () => saveDraft(true).then(() => show()).catch(error => show(error.message, true)));
+get('publish').addEventListener('click', async () => {
+  if (busy) return;
+  setBusy(true);
+  try {
+    await saveDraft(!active.revision);
+    get('save-state').textContent = 'GitHub에 게시 중…';
+    const result = await api(`/api/admin/drafts/${active.id}/publish`, 'POST', { revision: active.revision });
+    openDocument({ ...active, ...value(), ...result });
+    get('save-state').textContent = 'GitHub 저장 완료';
+    show('저장했습니다. GitHub Pages 빌드가 끝나면 공개 사이트에 반영됩니다.');
+    Promise.allSettled([refreshDrafts(), refreshPosts()]);
+  } catch (error) {
+    get('save-state').textContent = dirty ? '저장 실패' : '게시 실패';
+    show(error.message, true);
+  } finally {
+    setBusy(false);
+  }
+});
+get('import').addEventListener('click', () => get('import-file').click());
+get('import-file').addEventListener('change', async event => {
+  const file = event.target.files[0];
+  event.target.value = '';
+  if (!file || busy) return;
+  if (file.size > 1_000_000) return show('1MB 이하의 Markdown 파일을 선택해 주세요.', true);
+  if (active.body.trim() && !window.confirm('지금 편집 중인 본문을 선택한 Markdown으로 바꿀까요?')) return;
+  try {
+    const text = (await file.text()).replace(/^\uFEFF/, '');
+    const header = text.match(/^---[ \t]*\r?\n([\s\S]*?)^---[ \t]*(?:\r?\n|$)/m);
+    const hasHeader = header?.index === 0;
+    const meta = hasHeader ? parse(header[1], { maxAliasCount: 30 }) : {};
+    const body = hasHeader ? text.slice(header[0].length).replace(/^\r?\n/, '') : text;
+    const replacement = Object.fromEntries(['title', 'description', 'category'].filter(key => typeof meta?.[key] === 'string').map(key => [key, meta[key]]));
+    openDocument({ ...active, ...value(), ...replacement, body });
+    markDirty();
+  } catch (error) {
+    show(error.message, true);
+  }
+});
+get('new-topic').addEventListener('click', () => {
+  get('topic-form').reset();
+  get('topic-error').hidden = true;
+  get('topic-dialog').showModal();
+});
+get('cancel-topic').addEventListener('click', () => get('topic-dialog').close());
+get('topic-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const submit = event.target.querySelector('[type=submit]');
+  submit.disabled = true;
+  try {
+    const topic = await api('/api/admin/topics', 'POST', { title: get('topic-name').value });
+    topics.push(topic);
+    syncTopics(topic.key);
+    markDirty();
+    get('topic-dialog').close();
+  } catch (error) {
+    get('topic-error').textContent = error.message;
+    get('topic-error').hidden = false;
+  } finally {
+    submit.disabled = false;
+  }
+});
+
+function setTab(moderating) {
+  get('notes-panel').hidden = moderating;
+  get('moderation').hidden = !moderating;
+  get('notes-tab').setAttribute('aria-pressed', String(!moderating));
+  get('comments-tab').setAttribute('aria-pressed', String(moderating));
+  show();
+  if (moderating) refreshModeration().catch(error => show(error.message, true));
+}
+
+get('notes-tab').addEventListener('click', () => setTab(false));
+get('comments-tab').addEventListener('click', () => setTab(true));
+get('logout').addEventListener('click', async () => {
+  setBusy(true);
+  try {
+    await saveDraft();
+    await api('/auth/logout', 'POST', {});
+    location.reload();
+  } catch (error) {
+    show(error.message, true);
+    setBusy(false);
+  }
+});
+window.addEventListener('beforeunload', event => {
+  syncRich();
+  if (dirty || busy && active) {
+    event.preventDefault();
+    event.returnValue = '';
+  }
+});
+
+try {
+  const { user, siteUrl } = await api('/api/session');
+  site = siteUrl;
+  get('site-link').href = site;
+  if (user) {
+    get('account').textContent = `@${user.login}`;
+    get('logout').hidden = false;
+  }
+  show();
+  if (commentsPath) {
+    await openComments(user);
+  } else if (user?.admin) {
+    await openStudio();
+  } else {
+    if (user) {
+      get('gate-copy').textContent = '이 계정에는 글 관리 권한이 없습니다.';
+      get('login').hidden = true;
+    }
+    get('gate').hidden = false;
+  }
+} catch (error) {
+  show(error.message, true);
+}

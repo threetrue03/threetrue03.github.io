@@ -3,3 +3,8 @@ _site/
 .sass-cache/
 __pycache__/
 *.py[cod]
+
+/studio/node_modules/
+/studio/dist/
+/studio/.wrangler/
+/studio/.dev.vars*

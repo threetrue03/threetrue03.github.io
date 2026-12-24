@@ -1,0 +1,19 @@
+<style>
+  .post-comments { width:min(1040px,calc(100% - 32px)); margin:auto; padding:28px 0 40px; border-top:1px solid var(--line); scroll-margin-top:100px; }
+  .post-comments-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+  .post-comments h2 { margin:0; font:500 24px/1.3 var(--serif); }
+  .post-comments a { color:var(--accent); padding:8px 0; text-decoration:underline; text-underline-offset:4px; }
+  .post-comments article { max-width:720px; padding:14px 0; border-bottom:1px solid var(--line); }
+  .post-comments time,.post-comments-status { color:var(--muted); font-size:13px; }
+  .post-comments article p { margin:5px 0 0; white-space:pre-wrap; overflow-wrap:anywhere; }
+</style>
+<section class="post-comments" id="comments" aria-labelledby="post-comments-heading"
+  data-studio="{{ site.studio_url | escape }}" data-post="{{ page.url | escape }}">
+  <div class="post-comments-head">
+    <h2 id="post-comments-heading">댓글</h2>
+    <a href="{{ site.studio_url | escape }}/?comment={{ page.url | uri_escape }}">댓글 쓰기 ↗</a>
+  </div>
+  <p class="post-comments-status" role="status">댓글을 불러오는 중입니다.</p>
+  <div class="post-comments-list"></div>
+</section>
+<script type="module" src="{{ '/assets/js/post-comments.js' | relative_url }}"></script>
