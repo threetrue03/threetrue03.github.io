@@ -10,7 +10,7 @@ author:
   github: "https://github.com/threetrue03-crypto"
 markdown: kramdown
 # Set to the HTTPS origin of the deployed studio to enable its links and comments.
-studio_url: ""
+studio_url: "https://sejin-studio.threetrue03-8ca.workers.dev"
 permalink: /posts/:title/
 exclude:
   - TIL
