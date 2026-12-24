@@ -26,6 +26,7 @@ let topics = [];
 let timer;
 let writes = Promise.resolve();
 let dirty = false;
+let draftConflict = false;
 let generation = 0;
 let site;
 
@@ -115,6 +116,7 @@ function openDocument(draft) {
   active = draft;
   generation++;
   dirty = false;
+  draftConflict = false;
   for (const [key, control] of Object.entries(controls)) {
     if (key !== 'category') control.value = draft[key];
   }
@@ -144,10 +146,12 @@ function saveDraft(force = false) {
     try {
       receipt = await api(`/api/admin/drafts/${intent.id}`, 'PUT', { ...data, revision: intent.revision });
     } catch (error) {
+      draftConflict = error.status === 409;
       get('save-state').textContent = '초안 저장 실패';
       throw error;
     }
     intent.revision = receipt.revision;
+    draftConflict = false;
     if (edited === generation) {
       dirty = false;
       get('save-state').textContent = '초안 저장됨';
@@ -161,9 +165,16 @@ function saveDraft(force = false) {
 
 async function navigate(load) {
   if (busy) return;
+  const replaceConflictingDraft = draftConflict && dirty;
+  if (replaceConflictingDraft && !window.confirm('현재 편집 내용을 버리고 선택한 글을 열까요?')) return;
   setBusy(true);
   try {
-    await saveDraft();
+    if (replaceConflictingDraft) {
+      clearTimeout(timer);
+      await writes.catch(() => {});
+    } else {
+      await saveDraft();
+    }
     openDocument(await load());
     await refreshDrafts();
   } catch (error) {
@@ -384,6 +395,7 @@ get('logout').addEventListener('click', async () => {
   try {
     await saveDraft();
     await api('/auth/logout', 'POST', {});
+    setBusy(false);
     location.reload();
   } catch (error) {
     show(error.message, true);
