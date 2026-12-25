@@ -1,174 +1,120 @@
 [
   {
-    "title": "Spell: A language for self-orchestrating language model agents",
-    "url": "https://github.com/lukejoconnor/spell",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048875",
-    "source": "github.com",
-    "date": "2026-12-25T12:36:40Z",
-    "timestamp": 1798202200,
+    "title": "Show HN: Which AI builds the best 3D models?",
+    "url": "https://rickshawbench.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054664",
+    "source": "rickshawbench.com",
+    "date": "2026-12-25T22:34:47Z",
+    "timestamp": 1798238087,
     "category": "Machine Learning"
   },
   {
-    "title": "Why AI giants publicize their own nightmares",
-    "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048749",
-    "source": "axios.com",
-    "date": "2026-12-25T12:19:40Z",
-    "timestamp": 1798201180,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
-    "url": "https://www.youtube.com/watch?v=jnURKe-svn0",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048593",
-    "source": "youtube.com",
-    "date": "2026-12-25T11:56:58Z",
-    "timestamp": 1798199818,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "A better way to secure LLM agents",
-    "url": "https://computronium.causalens.com/blog/actions-not-keys",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048479",
-    "source": "computronium.causalens.com",
-    "date": "2026-12-25T11:38:34Z",
-    "timestamp": 1798198714,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-    "url": "https://github.com/ZainYoussef/Ephem",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048426",
-    "source": "github.com",
-    "date": "2026-12-25T11:30:14Z",
-    "timestamp": 1798198214,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
-    "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048403",
-    "source": "pydantic.dev",
-    "date": "2026-12-25T11:26:48Z",
-    "timestamp": 1798198008,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "More AI requires more mathematicians",
-    "url": "https://www.science.org/doi/10.1126/science.aen5026",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048291",
-    "source": "science.org",
-    "date": "2026-12-25T11:05:36Z",
-    "timestamp": 1798196736,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Michael Nielsen: Why I took down my neural networks book",
-    "url": "https://michaelnielsenupdates.substack.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048141",
-    "source": "michaelnielsenupdates.substack.com",
-    "date": "2026-12-25T10:41:55Z",
-    "timestamp": 1798195315,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI weddings and a daughter: A human-designed problem, not machine consciousness",
-    "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51048055",
-    "source": "thebulletin.org",
-    "date": "2026-12-25T10:28:51Z",
-    "timestamp": 1798194531,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "South Korea says suspected AI hack exposes data of 860k travellers",
-    "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51047881",
+    "title": "Pope sounds alarm about AI in Christmas sermon",
+    "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054526",
     "source": "reuters.com",
-    "date": "2026-12-25T09:51:33Z",
-    "timestamp": 1798192293,
+    "date": "2026-12-25T22:15:11Z",
+    "timestamp": 1798236911,
     "category": "Machine Learning"
   },
   {
-    "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
-    "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51047690",
-    "source": "fermi-paradox.space",
-    "date": "2026-12-25T09:19:03Z",
-    "timestamp": 1798190343,
+    "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
+    "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054394",
+    "source": "iflscience.com",
+    "date": "2026-12-25T21:59:24Z",
+    "timestamp": 1798235964,
     "category": "Machine Learning"
   },
   {
-    "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
-    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-    "discussion_url": "https://news.ycombinator.com/item?id=51047577",
-    "source": "hms.harvard.edu",
-    "date": "2026-12-25T08:58:27Z",
-    "timestamp": 1798189107,
+    "title": "The case against a zero-sum AI race",
+    "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054250",
+    "source": "restofworld.org",
+    "date": "2026-12-25T21:40:17Z",
+    "timestamp": 1798234817,
     "category": "Machine Learning"
   },
   {
-    "title": "Humanoid Robots Take a Step Back from Legs",
-    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-    "discussion_url": "https://news.ycombinator.com/item?id=51047412",
-    "source": "spectrum.ieee.org",
-    "date": "2026-12-25T08:25:36Z",
-    "timestamp": 1798187136,
-    "category": "Physical AI"
+    "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054102",
+    "source": "apps.apple.com",
+    "date": "2026-12-25T21:23:34Z",
+    "timestamp": 1798233814,
+    "category": "Machine Learning"
   },
   {
-    "title": "Disaggregated Inference on Apple Silicon: NPU Prefill and GPU Decode (2025)",
-    "url": "https://blog.squeezebits.com/disaggregated-inference-on-apple-silicon-npu-prefill-and-gpu-decode-67176",
-    "discussion_url": "https://news.ycombinator.com/item?id=51047084",
-    "source": "blog.squeezebits.com",
-    "date": "2026-12-25T07:29:06Z",
-    "timestamp": 1798183746,
+    "title": "Exposed servers reveal how AI agents are going after the US government",
+    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053782",
+    "source": "cyberscoop.com",
+    "date": "2026-12-25T20:52:23Z",
+    "timestamp": 1798231943,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: AI Self Portraits in SVG",
+    "url": "https://aiselfsvgs.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053644",
+    "source": "aiselfsvgs.com",
+    "date": "2026-12-25T20:39:52Z",
+    "timestamp": 1798231192,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Building a Private AI Homelab",
+    "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053076",
+    "source": "warman.life",
+    "date": "2026-12-25T19:46:29Z",
+    "timestamp": 1798227989,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+    "url": "https://news.ycombinator.com/item?id=51053043",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053043",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-25T19:42:37Z",
+    "timestamp": 1798227757,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Jolt GPU kernels: the native region subset on a GPU",
+    "url": "https://yogthos.net/posts/2026-12-25-gpu-kernels.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51052779",
+    "source": "yogthos.net",
+    "date": "2026-12-25T19:13:04Z",
+    "timestamp": 1798225984,
     "category": "Computer Architecture"
   },
   {
-    "title": "Show HN: Neutrino-2 on Pascal GPUs with CUDA",
-    "url": "https://github.com/sameer-manek/neutrino2-pascal-cuda",
-    "discussion_url": "https://news.ycombinator.com/item?id=51046629",
-    "source": "github.com",
-    "date": "2026-12-25T06:08:54Z",
-    "timestamp": 1798178934,
-    "category": "Computer Architecture"
+    "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+    "url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
+    "discussion_url": "https://news.ycombinator.com/item?id=51052514",
+    "source": "computing.co.uk",
+    "date": "2026-12-25T18:45:37Z",
+    "timestamp": 1798224337,
+    "category": "Machine Learning"
   },
   {
-    "title": "Show HN: SpiralGalaxy – Native Debian ARM64 micro-servers on retired phones",
-    "url": "https://github.com/Jeon1691/spiral-galaxy",
-    "discussion_url": "https://news.ycombinator.com/item?id=51046533",
-    "source": "github.com",
-    "date": "2026-12-25T05:53:36Z",
-    "timestamp": 1798178016,
-    "category": "Computer Architecture"
+    "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+    "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+    "discussion_url": "https://news.ycombinator.com/item?id=51052341",
+    "source": "cnn.com",
+    "date": "2026-12-25T18:29:40Z",
+    "timestamp": 1798223380,
+    "category": "Machine Learning"
   },
   {
-    "title": "Show HN: GPU cloud rental prices as open JSON and a keyless MCP server",
-    "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
-    "discussion_url": "https://news.ycombinator.com/item?id=51045757",
-    "source": "github.com",
-    "date": "2026-12-25T03:23:01Z",
-    "timestamp": 1798168981,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
-    "url": "https://saassubprocessors.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51044907",
-    "source": "saassubprocessors.com",
-    "date": "2026-12-25T01:02:25Z",
-    "timestamp": 1798160545,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "World Model Trains a Humanoid Robot on 1 GPU (SuperMimic Explained)",
-    "url": "https://www.youtube.com/watch?v=PYSHcBntD84",
-    "discussion_url": "https://news.ycombinator.com/item?id=51044626",
-    "source": "youtube.com",
-    "date": "2026-12-25T00:25:31Z",
-    "timestamp": 1798158331,
-    "category": "Physical AI"
+    "title": "Ask HN: How much do you review AI code?",
+    "url": "https://news.ycombinator.com/item?id=51052260",
+    "discussion_url": "https://news.ycombinator.com/item?id=51052260",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-25T18:22:08Z",
+    "timestamp": 1798222928,
+    "category": "Machine Learning"
   },
   {
     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
@@ -177,24 +123,6 @@
     "source": "jeffgeerling.com",
     "date": "2026-12-24T15:42:51Z",
     "timestamp": 1798126971,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51025260",
-    "source": "vectorware.com",
-    "date": "2026-12-23T16:29:20Z",
-    "timestamp": 1798043360,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Deterministic GPU training and inference with integers instead of floats",
-    "url": "https://github.com/dj-haley/nocklayer",
-    "discussion_url": "https://news.ycombinator.com/item?id=51007683",
-    "source": "github.com",
-    "date": "2026-12-22T15:01:42Z",
-    "timestamp": 1797951702,
     "category": "Computer Architecture"
   }
 ]
