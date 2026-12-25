@@ -1,5 +1,149 @@
 [
   {
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "url": "https://github.com/2501224066/yolo-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045912",
+    "source": "github.com",
+    "date": "2026-12-25T03:47:46Z",
+    "timestamp": 1798170466,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: GPU cloud rental prices as open JSON and a keyless MCP server",
+    "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045757",
+    "source": "github.com",
+    "date": "2026-12-25T03:23:01Z",
+    "timestamp": 1798168981,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: Read what AI said about a company you know",
+    "url": "https://app.broadcastwell.com/named",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045699",
+    "source": "app.broadcastwell.com",
+    "date": "2026-12-25T03:11:25Z",
+    "timestamp": 1798168285,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+    "url": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045451",
+    "source": "essays.johnloeber.com",
+    "date": "2026-12-25T02:33:13Z",
+    "timestamp": 1798165993,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Somebody: Humans Replace AI",
+    "url": "https://fake-ai.online/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045431",
+    "source": "fake-ai.online",
+    "date": "2026-12-25T02:29:40Z",
+    "timestamp": 1798165780,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+    "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045230",
+    "source": "vectorwire.ai",
+    "date": "2026-12-25T01:53:57Z",
+    "timestamp": 1798163637,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Tips to distribute AI agent product",
+    "url": "https://news.ycombinator.com/item?id=51045045",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045045",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-25T01:25:50Z",
+    "timestamp": 1798161950,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+    "url": "https://eim1verse.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044950",
+    "source": "eim1verse.com",
+    "date": "2026-12-25T01:07:37Z",
+    "timestamp": 1798160857,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+    "url": "https://saassubprocessors.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044907",
+    "source": "saassubprocessors.com",
+    "date": "2026-12-25T01:02:25Z",
+    "timestamp": 1798160545,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "World Model Trains a Humanoid Robot on 1 GPU (SuperMimic Explained)",
+    "url": "https://www.youtube.com/watch?v=PYSHcBntD84",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044626",
+    "source": "youtube.com",
+    "date": "2026-12-25T00:25:31Z",
+    "timestamp": 1798158331,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Micron's Next Big Memory Scam: Robot RAM \"Demand\" [video]",
+    "url": "https://www.youtube.com/watch?v=U6nmgTvAfgg",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044422",
+    "source": "youtube.com",
+    "date": "2026-12-25T00:01:27Z",
+    "timestamp": 1798156887,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Ask HN: Can We Contain an AI That Generates Code?",
+    "url": "https://news.ycombinator.com/item?id=51044418",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044418",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-25T00:00:45Z",
+    "timestamp": 1798156845,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Teach AI Unconditional Love",
+    "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044299",
+    "source": "arunc.dev",
+    "date": "2026-12-24T23:45:06Z",
+    "timestamp": 1798155906,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "What to Do with Our AI Rage?",
+    "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51044121",
+    "source": "techdirt.com",
+    "date": "2026-12-24T23:25:47Z",
+    "timestamp": 1798154747,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Dropcap Generation with AI",
+    "url": "https://gwern.net/dropcap",
+    "discussion_url": "https://news.ycombinator.com/item?id=51043897",
+    "source": "gwern.net",
+    "date": "2026-12-24T22:59:03Z",
+    "timestamp": 1798153143,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Robots on Fire: The Army's $500M Factory Fiasco",
+    "url": "https://www.propublica.org/podcast/general-dynamics-mesquite-texas-artillery-factory",
+    "discussion_url": "https://news.ycombinator.com/item?id=51043639",
+    "source": "propublica.org",
+    "date": "2026-12-24T22:32:53Z",
+    "timestamp": 1798151573,
+    "category": "Physical AI"
+  },
+  {
     "title": "Real-time security oversight for autonomous AI agents",
     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "discussion_url": "https://news.ycombinator.com/item?id=51043598",
@@ -9,120 +153,12 @@
     "category": "Machine Learning"
   },
   {
-    "title": "AI Rocket Engine",
-    "url": "https://aedengasser.com/ai-rocket-engine",
-    "discussion_url": "https://news.ycombinator.com/item?id=51043491",
-    "source": "aedengasser.com",
-    "date": "2026-12-24T22:17:44Z",
-    "timestamp": 1798150664,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Do new languages matter in this age of LLMs?",
-    "url": "https://news.ycombinator.com/item?id=51043195",
-    "discussion_url": "https://news.ycombinator.com/item?id=51043195",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-24T21:47:17Z",
-    "timestamp": 1798148837,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The Threat from AI to the Infrastructure of Daily Life",
-    "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51043116",
-    "source": "nytimes.com",
-    "date": "2026-12-24T21:38:31Z",
-    "timestamp": 1798148311,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
-    "url": "https://www.vidarholen.net/contents/blog/llm-xmas-pit/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51042786",
-    "source": "vidarholen.net",
-    "date": "2026-12-24T21:08:17Z",
-    "timestamp": 1798146497,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "X-Mas: Towards Building Multi-Agent Systems with Heterogeneous LLMs",
-    "url": "https://arxiv.org/abs/2505.16997",
-    "discussion_url": "https://news.ycombinator.com/item?id=51042751",
-    "source": "arxiv.org",
-    "date": "2026-12-24T21:03:31Z",
-    "timestamp": 1798146211,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: What AI provider lets you do security work?",
-    "url": "https://news.ycombinator.com/item?id=51042375",
-    "discussion_url": "https://news.ycombinator.com/item?id=51042375",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-24T20:26:45Z",
-    "timestamp": 1798144005,
-    "category": "Machine Learning"
-  },
-  {
     "title": "Goin – a 35B model on two 16 GB GPUs, in one Go 13.4 MB binary",
     "url": "https://github.com/alixanderthegreat/goin",
     "discussion_url": "https://news.ycombinator.com/item?id=51042135",
     "source": "github.com",
     "date": "2026-12-24T20:06:25Z",
     "timestamp": 1798142785,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
-    "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-    "discussion_url": "https://news.ycombinator.com/item?id=51041908",
-    "source": "youtube.com",
-    "date": "2026-12-24T19:46:35Z",
-    "timestamp": 1798141595,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "To Kill an AI Company",
-    "url": "https://tornikeo.com/to-kill-an-ai-company/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51041706",
-    "source": "tornikeo.com",
-    "date": "2026-12-24T19:30:15Z",
-    "timestamp": 1798140615,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Agentic AI running nonstop for less than $5 a month",
-    "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51041642",
-    "source": "garrettstimpson.ca",
-    "date": "2026-12-24T19:23:20Z",
-    "timestamp": 1798140200,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Local LLM Leaderboard",
-    "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-    "discussion_url": "https://news.ycombinator.com/item?id=51041457",
-    "source": "huggingface.co",
-    "date": "2026-12-24T19:07:35Z",
-    "timestamp": 1798139255,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
-    "url": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
-    "discussion_url": "https://news.ycombinator.com/item?id=51041362",
-    "source": "cbc.ca",
-    "date": "2026-12-24T18:59:10Z",
-    "timestamp": 1798138750,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: I built a game to smash GPUs",
-    "url": "https://play.google.com/store/apps/details?id=com.gpusmash.game&hl=en_US",
-    "discussion_url": "https://news.ycombinator.com/item?id=51040361",
-    "source": "play.google.com",
-    "date": "2026-12-24T17:30:30Z",
-    "timestamp": 1798133430,
     "category": "Computer Architecture"
   },
   {
