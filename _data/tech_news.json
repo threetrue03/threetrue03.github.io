@@ -1,11 +1,110 @@
 [
   {
-    "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-    "url": "https://github.com/openpol-world/openpol",
-    "discussion_url": "https://news.ycombinator.com/item?id=51057625",
+    "title": "Rethinking Work from First Principles with AI",
+    "url": "https://velocitycurve.substack.com/p/rethinking-work-from-first-principles",
+    "discussion_url": "https://news.ycombinator.com/item?id=51060308",
+    "source": "velocitycurve.substack.com",
+    "date": "2026-12-26T12:22:43Z",
+    "timestamp": 1798287763,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+    "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51060195",
+    "source": "news.ucsc.edu",
+    "date": "2026-12-26T12:06:27Z",
+    "timestamp": 1798286787,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Is Running Out of Internet. You're Next [video]",
+    "url": "https://www.youtube.com/watch?v=ie6jB-1WeVE",
+    "discussion_url": "https://news.ycombinator.com/item?id=51060084",
+    "source": "youtube.com",
+    "date": "2026-12-26T11:51:38Z",
+    "timestamp": 1798285898,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "10-411: Compilers for Machine Learning",
+    "url": "https://10-411.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059982",
+    "source": "10-411.com",
+    "date": "2026-12-26T11:36:45Z",
+    "timestamp": 1798285005,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
+    "url": "https://kosinatti.com/blog/ending-the-two-database-tax/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059870",
+    "source": "kosinatti.com",
+    "date": "2026-12-26T11:19:18Z",
+    "timestamp": 1798283958,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+    "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059657",
+    "source": "huggingface.co",
+    "date": "2026-12-26T10:46:18Z",
+    "timestamp": 1798281978,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+    "url": "https://gigbot.work",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059630",
+    "source": "gigbot.work",
+    "date": "2026-12-26T10:43:34Z",
+    "timestamp": 1798281814,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059615",
+    "source": "bloomberg.com",
+    "date": "2026-12-26T10:41:04Z",
+    "timestamp": 1798281664,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "discussion_url": "https://news.ycombinator.com/item?id=51059077",
+    "source": "biometricupdate.com",
+    "date": "2026-12-26T09:13:51Z",
+    "timestamp": 1798276431,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
+    "url": "https://github.com/tinybigideas/lobe-market",
+    "discussion_url": "https://news.ycombinator.com/item?id=51058846",
     "source": "github.com",
-    "date": "2026-12-26T05:06:00Z",
-    "timestamp": 1798261560,
+    "date": "2026-12-26T08:35:14Z",
+    "timestamp": 1798274114,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Western public opinion towards AI defined by distrust, survey finds",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+    "discussion_url": "https://news.ycombinator.com/item?id=51058814",
+    "source": "theguardian.com",
+    "date": "2026-12-26T08:30:48Z",
+    "timestamp": 1798273848,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving",
+    "url": "https://github.com/BetterWright/betterwright",
+    "discussion_url": "https://news.ycombinator.com/item?id=51058797",
+    "source": "github.com",
+    "date": "2026-12-26T08:27:04Z",
+    "timestamp": 1798273624,
     "category": "Machine Learning"
   },
   {
@@ -18,51 +117,6 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-    "discussion_url": "https://news.ycombinator.com/item?id=51057520",
-    "source": "npr.org",
-    "date": "2026-12-26T04:47:39Z",
-    "timestamp": 1798260459,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
-    "url": "https://twitter.com/shonuudle/status/2136609707129196853",
-    "discussion_url": "https://news.ycombinator.com/item?id=51057366",
-    "source": "twitter.com",
-    "date": "2026-12-26T04:24:11Z",
-    "timestamp": 1798259051,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "People Who Are Serious About AI Should Make Their Own Hardware",
-    "url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
-    "discussion_url": "https://news.ycombinator.com/item?id=51057211",
-    "source": "sahin.io",
-    "date": "2026-12-26T03:56:00Z",
-    "timestamp": 1798257360,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Google admits AI search is making 'far fewer people' visit websites",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "discussion_url": "https://news.ycombinator.com/item?id=51057187",
-    "source": "theverge.com",
-    "date": "2026-12-26T03:52:03Z",
-    "timestamp": 1798257123,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Iran vows to destroy US AI infrastructure if war resumes",
-    "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-    "discussion_url": "https://news.ycombinator.com/item?id=51056597",
-    "source": "foxnews.com",
-    "date": "2026-12-26T02:32:50Z",
-    "timestamp": 1798252370,
-    "category": "Machine Learning"
-  },
-  {
     "title": "Show HN: FilingPulse – Brier-calibrated SEC 8-K/FINRA MCP server in Rust",
     "url": "https://filingpulse.neuramance.com/",
     "discussion_url": "https://news.ycombinator.com/item?id=51056364",
@@ -70,78 +124,6 @@
     "date": "2026-12-26T01:57:42Z",
     "timestamp": 1798250262,
     "category": "Computer Architecture"
-  },
-  {
-    "title": "AI wrote our trading bot in a day. Making it safer took three months",
-    "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055948",
-    "source": "0dtebot.com",
-    "date": "2026-12-26T01:04:26Z",
-    "timestamp": 1798247066,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
-    "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055909",
-    "source": "judi.systems",
-    "date": "2026-12-26T00:59:14Z",
-    "timestamp": 1798246754,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
-    "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055593",
-    "source": "rameznaam.com",
-    "date": "2026-12-26T00:24:43Z",
-    "timestamp": 1798244683,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Hardening Neural Networks for Space",
-    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055548",
-    "source": "bair.berkeley.edu",
-    "date": "2026-12-26T00:19:57Z",
-    "timestamp": 1798244397,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted",
-    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055475",
-    "source": "tomshardware.com",
-    "date": "2026-12-26T00:11:41Z",
-    "timestamp": 1798243901,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
-    "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
-    "discussion_url": "https://news.ycombinator.com/item?id=51055256",
-    "source": "businessinsider.com",
-    "date": "2026-12-25T23:45:56Z",
-    "timestamp": 1798242356,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054983",
-    "source": "lesswrong.com",
-    "date": "2026-12-25T23:17:07Z",
-    "timestamp": 1798240627,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I thought I had a pretty good idea of how we'd make general-purpose robots work",
-    "url": "https://twitter.com/npew/status/2136595923979604240",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054981",
-    "source": "twitter.com",
-    "date": "2026-12-25T23:16:56Z",
-    "timestamp": 1798240616,
-    "category": "Physical AI"
   },
   {
     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
