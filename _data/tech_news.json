@@ -1,120 +1,147 @@
 [
   {
-    "title": "Show HN: Which AI builds the best 3D models?",
-    "url": "https://rickshawbench.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054664",
-    "source": "rickshawbench.com",
-    "date": "2026-12-25T22:34:47Z",
-    "timestamp": 1798238087,
+    "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+    "url": "https://github.com/openpol-world/openpol",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057625",
+    "source": "github.com",
+    "date": "2026-12-26T05:06:00Z",
+    "timestamp": 1798261560,
     "category": "Machine Learning"
   },
   {
-    "title": "Pope sounds alarm about AI in Christmas sermon",
-    "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054526",
-    "source": "reuters.com",
-    "date": "2026-12-25T22:15:11Z",
-    "timestamp": 1798236911,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
-    "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054394",
-    "source": "iflscience.com",
-    "date": "2026-12-25T21:59:24Z",
-    "timestamp": 1798235964,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The case against a zero-sum AI race",
-    "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054250",
-    "source": "restofworld.org",
-    "date": "2026-12-25T21:40:17Z",
-    "timestamp": 1798234817,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-    "discussion_url": "https://news.ycombinator.com/item?id=51054102",
-    "source": "apps.apple.com",
-    "date": "2026-12-25T21:23:34Z",
-    "timestamp": 1798233814,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Exposed servers reveal how AI agents are going after the US government",
-    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51053782",
-    "source": "cyberscoop.com",
-    "date": "2026-12-25T20:52:23Z",
-    "timestamp": 1798231943,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: AI Self Portraits in SVG",
-    "url": "https://aiselfsvgs.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51053644",
-    "source": "aiselfsvgs.com",
-    "date": "2026-12-25T20:39:52Z",
-    "timestamp": 1798231192,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Building a Private AI Homelab",
-    "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51053076",
-    "source": "warman.life",
-    "date": "2026-12-25T19:46:29Z",
-    "timestamp": 1798227989,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-    "url": "https://news.ycombinator.com/item?id=51053043",
-    "discussion_url": "https://news.ycombinator.com/item?id=51053043",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-25T19:42:37Z",
-    "timestamp": 1798227757,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Jolt GPU kernels: the native region subset on a GPU",
-    "url": "https://yogthos.net/posts/2026-12-25-gpu-kernels.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51052779",
-    "source": "yogthos.net",
-    "date": "2026-12-25T19:13:04Z",
-    "timestamp": 1798225984,
+    "title": "I made a simple word processor that proves you didn't use AI to write your novel",
+    "url": "https://github.com/alonsovm47/Inktape",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057552",
+    "source": "github.com",
+    "date": "2026-12-26T04:53:26Z",
+    "timestamp": 1798260806,
     "category": "Computer Architecture"
   },
   {
-    "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
-    "url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
-    "discussion_url": "https://news.ycombinator.com/item?id=51052514",
-    "source": "computing.co.uk",
-    "date": "2026-12-25T18:45:37Z",
-    "timestamp": 1798224337,
+    "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057520",
+    "source": "npr.org",
+    "date": "2026-12-26T04:47:39Z",
+    "timestamp": 1798260459,
     "category": "Machine Learning"
   },
   {
-    "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-    "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-    "discussion_url": "https://news.ycombinator.com/item?id=51052341",
-    "source": "cnn.com",
-    "date": "2026-12-25T18:29:40Z",
-    "timestamp": 1798223380,
+    "title": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
+    "url": "https://twitter.com/shonuudle/status/2136609707129196853",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057366",
+    "source": "twitter.com",
+    "date": "2026-12-26T04:24:11Z",
+    "timestamp": 1798259051,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: How much do you review AI code?",
-    "url": "https://news.ycombinator.com/item?id=51052260",
-    "discussion_url": "https://news.ycombinator.com/item?id=51052260",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-25T18:22:08Z",
-    "timestamp": 1798222928,
+    "title": "People Who Are Serious About AI Should Make Their Own Hardware",
+    "url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057211",
+    "source": "sahin.io",
+    "date": "2026-12-26T03:56:00Z",
+    "timestamp": 1798257360,
     "category": "Machine Learning"
+  },
+  {
+    "title": "Google admits AI search is making 'far fewer people' visit websites",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057187",
+    "source": "theverge.com",
+    "date": "2026-12-26T03:52:03Z",
+    "timestamp": 1798257123,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Iran vows to destroy US AI infrastructure if war resumes",
+    "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+    "discussion_url": "https://news.ycombinator.com/item?id=51056597",
+    "source": "foxnews.com",
+    "date": "2026-12-26T02:32:50Z",
+    "timestamp": 1798252370,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: FilingPulse – Brier-calibrated SEC 8-K/FINRA MCP server in Rust",
+    "url": "https://filingpulse.neuramance.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51056364",
+    "source": "filingpulse.neuramance.com",
+    "date": "2026-12-26T01:57:42Z",
+    "timestamp": 1798250262,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "AI wrote our trading bot in a day. Making it safer took three months",
+    "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055948",
+    "source": "0dtebot.com",
+    "date": "2026-12-26T01:04:26Z",
+    "timestamp": 1798247066,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+    "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055909",
+    "source": "judi.systems",
+    "date": "2026-12-26T00:59:14Z",
+    "timestamp": 1798246754,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+    "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055593",
+    "source": "rameznaam.com",
+    "date": "2026-12-26T00:24:43Z",
+    "timestamp": 1798244683,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Hardening Neural Networks for Space",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055548",
+    "source": "bair.berkeley.edu",
+    "date": "2026-12-26T00:19:57Z",
+    "timestamp": 1798244397,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted",
+    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055475",
+    "source": "tomshardware.com",
+    "date": "2026-12-26T00:11:41Z",
+    "timestamp": 1798243901,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
+    "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055256",
+    "source": "businessinsider.com",
+    "date": "2026-12-25T23:45:56Z",
+    "timestamp": 1798242356,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+    "source": "lesswrong.com",
+    "date": "2026-12-25T23:17:07Z",
+    "timestamp": 1798240627,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "I thought I had a pretty good idea of how we'd make general-purpose robots work",
+    "url": "https://twitter.com/npew/status/2136595923979604240",
+    "discussion_url": "https://news.ycombinator.com/item?id=51054981",
+    "source": "twitter.com",
+    "date": "2026-12-25T23:16:56Z",
+    "timestamp": 1798240616,
+    "category": "Physical AI"
   },
   {
     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
