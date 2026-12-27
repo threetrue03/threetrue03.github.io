@@ -1,5 +1,4 @@
 import { parse } from 'yaml';
-import { requiresSourceMode } from './markdown-mode.js';
 import '../../assets/js/site-theme.js';
 import './style.css';
 
@@ -117,6 +116,12 @@ function setSourceMode(enabled) {
 }
 
 function openDocument(draft) {
+  let richAvailable = true;
+  try {
+    loadRich(draft.body);
+  } catch {
+    richAvailable = false;
+  }
   clearTimeout(timer);
   active = draft;
   generation++;
@@ -127,16 +132,14 @@ function openDocument(draft) {
   }
   syncTopics(draft.category);
   source.value = draft.body;
-  const raw = requiresSourceMode(draft.body);
-  setSourceMode(raw);
-  if (!raw) loadRich(draft.body);
+  setSourceMode(!richAvailable);
   get('save-state').textContent = draft.revision ? '초안 저장됨' : draft.path ? '게시된 글 편집' : '새 기술 노트';
   get('publish').textContent = draft.path ? '변경 사항 게시' : '게시';
   const link = get('posted-link');
   link.hidden = !draft.url;
   if (draft.url) link.href = new URL(draft.url, site);
   renderPosts();
-  show(raw ? '이 글의 HTML 또는 Jekyll 문법을 보존하기 위해 Markdown 원문을 열었습니다.' : '');
+  show(richAvailable ? '' : '이 본문을 서식 편집기로 불러오지 못했습니다. Markdown 원문에서 계속 수정할 수 있습니다.', !richAvailable);
 }
 
 function saveDraft(force = false) {
@@ -359,12 +362,13 @@ for (const control of Object.values(controls)) control.addEventListener('input',
 source.addEventListener('input', () => { active.body = source.value; markDirty(); });
 get('toggle-inline-code').addEventListener('click', () => rich?.toggleCode());
 toolbar.addEventListener('click', () => {
-  if (sourceMode && requiresSourceMode(active.body)) {
-    show('HTML이나 Jekyll 문법이 포함된 글은 Markdown 원문에서 수정할 수 있습니다.', true);
-    return;
-  }
   if (sourceMode) {
-    loadRich(active.body);
+    try {
+      loadRich(active.body);
+    } catch {
+      show('이 Markdown을 서식 편집기로 불러오지 못했습니다. 원문에서 계속 수정할 수 있습니다.', true);
+      return;
+    }
   } else {
     syncRich();
     source.value = active.body;

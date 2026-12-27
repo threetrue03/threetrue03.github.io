@@ -2,10 +2,14 @@ import { Crepe } from '@milkdown/crepe';
 import { editorViewCtx, editorViewOptionsCtx } from '@milkdown/kit/core';
 import { inlineCodeInputRule } from '@milkdown/kit/preset/commonmark';
 import { toggleMark } from '@milkdown/kit/prose/commands';
-import { replaceAll } from '@milkdown/kit/utils';
+import { $remark, replaceAll } from '@milkdown/kit/utils';
 import { codePickerKeys, editingCommands, inlineCode } from './editor-input.js';
+import { markdownLists, originalMarkdownLists, savedMarkupView } from './editor-markdown.js';
+import { remarkJekyll } from './remark-jekyll.js';
 import '@milkdown/crepe/theme/common/style.css';
 import '@milkdown/crepe/theme/frame.css';
+
+const jekyll = $remark('studioJekyll', () => remarkJekyll);
 
 export async function mountEditor(root, onUpdate) {
   const editor = new Crepe({
@@ -20,10 +24,10 @@ export async function mountEditor(root, onUpdate) {
       },
     },
   });
-  await editor.editor.remove(inlineCodeInputRule);
+  await editor.editor.remove([inlineCodeInputRule, ...originalMarkdownLists]);
   editor.editor.config(ctx => {
     ctx.update(editorViewOptionsCtx, options => ({ ...options, attributes: { spellcheck: 'false' } }));
-  }).use(inlineCode).use(editingCommands(root));
+  }).use(markdownLists).use(savedMarkupView).use(jekyll).use(inlineCode).use(editingCommands(root));
   root.addEventListener('keydown', codePickerKeys, true);
   editor.on(listener => listener.markdownUpdated(onUpdate));
   await editor.create();

@@ -89,6 +89,7 @@ input,select,textarea { width: 100%; min-width: 0; background: var(--surface); b
 #rich-editor .milkdown-code-block .tools .language-button { min-height: 34px; border: 1px solid var(--line); }
 #rich-editor .milkdown-code-block .cm-editor { min-width: 0; }
 #rich-editor .milkdown-code-block .cm-scroller { overflow: auto; }
+#rich-editor .studio-saved-markup { padding: 2px 5px; border: 1px solid var(--line); color: var(--muted); font: .8em var(--mono); border-radius: 3px; }
 .studio-slash-menu { position: absolute; z-index: 60; width: min(220px, 100%); max-height: min(270px, 45dvh); overflow: auto; padding: 4px; border: 1px solid var(--line); background: var(--surface); box-shadow: 0 12px 28px rgb(0 0 0 / 16%); }
 .studio-slash-menu [role="option"] { width: 100%; min-height: 34px; justify-content: flex-start; border: 0; padding: 5px 9px; background: transparent; font-size: 13px; }
 .studio-slash-menu [aria-selected="true"],.studio-slash-menu [role="option"]:hover { background: var(--accent-soft); }
