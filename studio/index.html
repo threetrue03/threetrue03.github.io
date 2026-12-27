@@ -66,7 +66,13 @@
         <aside class="sidebar" aria-label="글 목록">
           <button id="new-note" class="primary" type="button">+ 새 글</button>
           <details open><summary>초안</summary><ul id="drafts"></ul></details>
-          <details open><summary>게시된 글</summary><ul id="posts"></ul></details>
+          <section class="posted-library" aria-labelledby="posted-heading">
+            <h2 id="posted-heading">게시된 글</h2>
+            <label for="post-search" class="post-search-label">게시된 글 검색</label>
+            <input id="post-search" type="search" placeholder="제목, 토픽, 태그 검색" autocomplete="off" aria-controls="posts">
+            <p id="post-result-count" class="muted post-result-count" aria-live="polite"></p>
+            <div id="posts" class="posted-groups"></div>
+          </section>
         </aside>
         <section class="editor-panel" aria-label="기술 노트 편집">
           <div class="editor-toolbar">

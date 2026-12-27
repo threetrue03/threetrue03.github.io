@@ -89,6 +89,34 @@ test('comments remain private until approval and public responses expose only co
   sqlite.close();
 });
 
+test('the owner sees published notes with front matter titles, topics, dates, and tags', async t => {
+  const { as, sqlite } = setup();
+  const path = '_posts/notes/2026-06-25-ADC Class.md';
+  t.mock.method(globalThis, 'fetch', async (url, init) => {
+    const route = new URL(url).pathname;
+    if (route.endsWith('/git/ref/heads/main')) return Response.json({ object: { sha: 'head' } });
+    if (route.endsWith('/git/commits/head')) return Response.json({ tree: { sha: 'tree' } });
+    if (route.endsWith('/git/trees/tree')) return Response.json({ tree: [
+      { path, sha: 'a'.repeat(40), type: 'blob' },
+      { path: '_posts/notes/2026-08-01-another.md', sha: 'b'.repeat(40), type: 'blob' },
+    ] });
+    assert.equal(route, '/graphql');
+    const { query } = JSON.parse(init.body);
+    assert.match(query, /note0: object/);
+    assert.match(query, /note1: object/);
+    return Response.json({ data: { repository: {
+      note0: { text: '---\ntitle: ADC 사용법\ncategory: AI-mobility\ndate: 2026-12-12 00:00:00 +0900\ntags: [센서]\n---\n\n내용' },
+      note1: { text: '---\ntitle: Another\ncategory: Python\n---\n\nBody' },
+    } } });
+  });
+  assert.equal((await as('guest', '/api/admin/posts')).status, 403);
+  const { status, body } = await as('admin', '/api/admin/posts');
+  assert.equal(status, 200);
+  assert.deepEqual(body[0], { path, title: 'ADC 사용법', description: '', category: 'AI-mobility', date: '2026-12-12', tags: ['센서'] });
+  assert.equal(body[1].date, '2026-08-01');
+  sqlite.close();
+});
+
 test('publishes date and a new topic in one Git commit while keeping the existing note path', async t => {
   const { as, sqlite } = setup();
   const id = crypto.randomUUID();

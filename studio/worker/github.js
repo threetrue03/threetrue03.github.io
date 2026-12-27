@@ -39,7 +39,9 @@ export function postOutput(path, meta) {
 
 async function github(env, endpoint, method = 'GET', payload) {
   if (!env.GH_PUBLISH_TOKEN) throw new RequestError(503, 'GitHub 게시 연결이 설정되지 않았습니다.');
-  const response = await fetch(`https://api.github.com/repos/${env.GITHUB_REPOSITORY}/${endpoint}`, {
+  const url = endpoint === 'graphql' ? 'https://api.github.com/graphql'
+    : `https://api.github.com/repos/${env.GITHUB_REPOSITORY}/${endpoint}`;
+  const response = await fetch(url, {
     method, headers: {
       Authorization: `Bearer ${env.GH_PUBLISH_TOKEN}`, 'User-Agent': 'sejin-studio',
       Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28',
@@ -86,9 +88,35 @@ export async function listTopics(env) {
 
 export async function listPosts(env) {
   const { files } = await snapshot(env);
-  return [...files.keys()].filter(notePath)
-    .sort((left, right) => right.split('/').at(-1).localeCompare(left.split('/').at(-1)))
-    .map(path => ({ path, label: path.split('/').at(-1).replace(/\.(md|markdown)$/i, '') }));
+  const notes = [...files].filter(([path]) => notePath(path));
+  const [owner, name] = env.GITHUB_REPOSITORY.split('/');
+  const results = [];
+  for (let offset = 0; offset < notes.length; offset += 25) {
+    const batch = notes.slice(offset, offset + 25);
+    const fields = batch.map(([, sha], index) => `note${index}: object(oid: ${JSON.stringify(sha)}) { ... on Blob { text } }`);
+    const query = `query($owner: String!, $name: String!) { repository(owner: $owner, name: $name) { ${fields.join(' ')} } }`;
+    const response = await github(env, 'graphql', 'POST', { query, variables: { owner, name } });
+    const repository = response.data?.repository;
+    if (!repository) throw new RequestError(502, '게시된 글의 분류를 읽을 수 없습니다.');
+    for (const [index, [path]] of batch.entries()) {
+      const filename = path.split('/').at(-1);
+      const fallback = { path, title: postName.exec(filename)[1], description: '', category: '', date: filename.slice(0, 10) };
+      const text = repository[`note${index}`]?.text;
+      try {
+        const { meta } = splitPost(text ?? '');
+        const date = String(meta.date ?? '').slice(0, 10);
+        results.push({
+          ...fallback, title: String(meta.title ?? fallback.title), description: String(meta.description ?? ''),
+          category: String(meta.category ?? ''), date: validDate(date) ? date : fallback.date,
+          tags: Array.isArray(meta.tags) ? meta.tags.map(String) : String(meta.tags ?? '').split(/\s+/),
+        });
+      } catch (error) {
+        if (!(error instanceof RequestError) && error.name !== 'YAMLParseError') throw error;
+        results.push(fallback);
+      }
+    }
+  }
+  return results.sort((left, right) => right.date.localeCompare(left.date) || left.title.localeCompare(right.title, 'ko'));
 }
 
 export async function loadPost(env, path) {

@@ -24,6 +24,9 @@ let renderedMarkdown = '';
 let busy = false;
 let active;
 let topics = [];
+let publishedPosts = [];
+let postsLoaded = false;
+const expandedTopics = new Set();
 let timer;
 let writes = Promise.resolve();
 let dirty = false;
@@ -131,6 +134,7 @@ function openDocument(draft) {
   const link = get('posted-link');
   link.hidden = !draft.url;
   if (draft.url) link.href = new URL(draft.url, site);
+  renderPosts();
   show(raw ? '이 글의 HTML 또는 Jekyll 문법을 보존하기 위해 Markdown 원문을 열었습니다.' : '');
 }
 
@@ -208,10 +212,58 @@ async function refreshDrafts() {
 }
 
 async function refreshPosts() {
-  const posts = await api('/api/admin/posts');
-  renderList(get('posts'), posts, post => post.label, post => navigate(async () => ({
-    ...emptyDraft(), ...await api(`/api/admin/post?path=${encodeURIComponent(post.path)}`),
-  })));
+  publishedPosts = await api('/api/admin/posts');
+  postsLoaded = true;
+  renderPosts();
+}
+
+const normalizeSearch = value => value.normalize('NFKC').toLowerCase();
+function renderPosts() {
+  const target = get('posts');
+  const status = get('post-result-count');
+  const words = normalizeSearch(get('post-search').value.trim()).split(/\s+/).filter(Boolean);
+  const topicNames = new Map(topics.map(topic => [topic.key, topic.title]));
+  const groups = new Map();
+  let matched = 0;
+  for (const post of publishedPosts) {
+    const label = topicNames.get(post.category) || post.category || '미분류';
+    const searchable = normalizeSearch([post.title, post.description, label, post.category, post.date, ...(post.tags ?? [])].join(' '));
+    if (!words.every(word => searchable.includes(word))) continue;
+    if (!groups.has(label)) groups.set(label, []);
+    groups.get(label).push(post);
+    matched++;
+  }
+  target.replaceChildren();
+  status.textContent = postsLoaded ? words.length ? `검색 결과 ${matched}개` : `전체 ${matched}개` : '글 목록 불러오는 중…';
+  if (postsLoaded && !matched) target.append(node('p', words.length ? '일치하는 글이 없습니다.' : '게시된 글이 없습니다.', 'muted'));
+  for (const [label, posts] of [...groups].sort(([left], [right]) => left.localeCompare(right, 'ko'))) {
+    const group = node('details', '', 'posted-topic');
+    group.open = Boolean(words.length || expandedTopics.has(label) || posts.some(post => post.path === active?.path));
+    group.addEventListener('toggle', () => {
+      if (words.length || !group.isConnected) return;
+      if (group.open) expandedTopics.add(label);
+      else expandedTopics.delete(label);
+    });
+    const summary = node('summary');
+    summary.append(node('span', label), node('span', String(posts.length), 'topic-count'));
+    const items = node('ul');
+    for (const post of posts) {
+      const item = node('li');
+      const button = node('button', '', 'quiet posted-note');
+      button.type = 'button';
+      if (post.path === active?.path) button.setAttribute('aria-current', 'true');
+      const date = node('time', post.date);
+      date.dateTime = post.date;
+      button.append(node('span', post.title), date);
+      button.addEventListener('click', () => navigate(async () => ({
+        ...emptyDraft(), ...await api(`/api/admin/post?path=${encodeURIComponent(post.path)}`),
+      })));
+      item.append(button);
+      items.append(item);
+    }
+    group.append(summary, items);
+    target.append(group);
+  }
 }
 
 function displayComments(target, records, moderate = false) {
@@ -292,7 +344,9 @@ async function openStudio() {
     if (result[0].status === 'fulfilled') {
       topics = result[0].value;
       syncTopics();
+      renderPosts();
     }
+    if (result[1].status === 'rejected') get('post-result-count').textContent = '글 목록을 불러오지 못했습니다.';
     const failure = result.find(entry => entry.status === 'rejected');
     if (failure) show(failure.reason.message, true);
   } finally {
@@ -317,6 +371,7 @@ toolbar.addEventListener('click', () => {
   show();
 });
 get('new-note').addEventListener('click', () => navigate(emptyDraft));
+get('post-search').addEventListener('input', renderPosts);
 get('save').addEventListener('click', () => saveDraft(true).then(() => show()).catch(error => show(error.message, true)));
 get('publish').addEventListener('click', async () => {
   if (busy) return;
