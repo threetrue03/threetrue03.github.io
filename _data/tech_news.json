@@ -1,38 +1,137 @@
 [
   {
-    "title": "How Coding with AI Made Me a Dumber Software Engineer",
-    "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-    "discussion_url": "https://news.ycombinator.com/item?id=51066902",
-    "source": "youtube.com",
-    "date": "2026-12-26T21:27:34Z",
-    "timestamp": 1798320454,
+    "title": "Silicon Valley's sex parties where AI insiders indulge in",
+    "url": "https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070358",
+    "source": "dailymail.com",
+    "date": "2026-12-27T04:32:52Z",
+    "timestamp": 1798345972,
     "category": "Machine Learning"
   },
   {
-    "title": "AI Videos are just like Six Seven",
-    "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
-    "discussion_url": "https://news.ycombinator.com/item?id=51066521",
-    "source": "idiallo.com",
-    "date": "2026-12-26T20:54:30Z",
-    "timestamp": 1798318470,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "What I learned about using AI to create a music video",
-    "url": "https://projectnoumenon.substack.com/p/how-the-last-invention-was-made",
-    "discussion_url": "https://news.ycombinator.com/item?id=51066215",
-    "source": "projectnoumenon.substack.com",
-    "date": "2026-12-26T20:25:56Z",
-    "timestamp": 1798316756,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-    "url": "https://news.ycombinator.com/item?id=51066065",
-    "discussion_url": "https://news.ycombinator.com/item?id=51066065",
+    "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+    "url": "https://news.ycombinator.com/item?id=51070265",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070265",
     "source": "news.ycombinator.com",
-    "date": "2026-12-26T20:14:06Z",
-    "timestamp": 1798316046,
+    "date": "2026-12-27T04:17:39Z",
+    "timestamp": 1798345059,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OpenWALDO – The First Open-Source AI Project and Community",
+    "url": "https://openwaldo.org/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070262",
+    "source": "openwaldo.org",
+    "date": "2026-12-27T04:17:03Z",
+    "timestamp": 1798345023,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+    "url": "https://osaidefense.org/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070257",
+    "source": "osaidefense.org",
+    "date": "2026-12-27T04:16:32Z",
+    "timestamp": 1798344992,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "FDARxBench: Testing LLMs on 17,000 questions about FDA drug labels",
+    "url": "https://aclanthology.org/2026.emnlp-main.191/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070017",
+    "source": "aclanthology.org",
+    "date": "2026-12-27T03:37:10Z",
+    "timestamp": 1798342630,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Hater's Guide to the AI Bubble",
+    "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069941",
+    "source": "wheresyoured.at",
+    "date": "2026-12-27T03:27:47Z",
+    "timestamp": 1798342067,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Deep Learning Videos Are Shallow or Confusing, So I Made One from Scratch",
+    "url": "https://www.youtube.com/watch?v=wRuelk58hdU",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069890",
+    "source": "youtube.com",
+    "date": "2026-12-27T03:21:54Z",
+    "timestamp": 1798341714,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+    "url": "https://github.com/everettjf/PocketNT",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069843",
+    "source": "github.com",
+    "date": "2026-12-27T03:17:23Z",
+    "timestamp": 1798341443,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "AI Agent Isn't Working for You",
+    "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069756",
+    "source": "theatlantic.com",
+    "date": "2026-12-27T03:02:45Z",
+    "timestamp": 1798340565,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: How Would AI Smell?",
+    "url": "https://news.ycombinator.com/item?id=51069669",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069669",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-27T02:48:26Z",
+    "timestamp": 1798339706,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Nvidia GPUs and foundation models are obsolete",
+    "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069581",
+    "source": "momandpop.network",
+    "date": "2026-12-27T02:36:47Z",
+    "timestamp": 1798339007,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Keep your AI agent working until it's done",
+    "url": "https://noteai.com/ai-agent-loop-prompt",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069519",
+    "source": "noteai.com",
+    "date": "2026-12-27T02:29:16Z",
+    "timestamp": 1798338556,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+    "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069464",
+    "source": "github.com",
+    "date": "2026-12-27T02:19:58Z",
+    "timestamp": 1798337998,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "NSA is working with AI companies to ward off spies",
+    "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069462",
+    "source": "nextgov.com",
+    "date": "2026-12-27T02:19:39Z",
+    "timestamp": 1798337979,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "How an AI and a medicinal chemist can work together",
+    "url": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069454",
+    "source": "medchemash.substack.com",
+    "date": "2026-12-27T02:18:59Z",
+    "timestamp": 1798337939,
     "category": "Machine Learning"
   },
   {
@@ -43,87 +142,6 @@
     "date": "2026-12-26T20:11:08Z",
     "timestamp": 1798315868,
     "category": "Computer Architecture"
-  },
-  {
-    "title": "Why biology won't fall to AI the way math did",
-    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065739",
-    "source": "bartkolendowski.com",
-    "date": "2026-12-26T19:49:28Z",
-    "timestamp": 1798314568,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Faith leaders warn AI personhood would harm society",
-    "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065582",
-    "source": "npr.org",
-    "date": "2026-12-26T19:36:52Z",
-    "timestamp": 1798313812,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Hack an LLM endpoint in 2 commands",
-    "url": "https://github.com/12123124/0prompt",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065553",
-    "source": "github.com",
-    "date": "2026-12-26T19:34:21Z",
-    "timestamp": 1798313661,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Every AI Tool You Need in 2027",
-    "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065384",
-    "source": "decrypt.co",
-    "date": "2026-12-26T19:20:31Z",
-    "timestamp": 1798312831,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
-    "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065374",
-    "source": "github.com",
-    "date": "2026-12-26T19:19:30Z",
-    "timestamp": 1798312770,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?",
-    "url": "https://news.ycombinator.com/item?id=51065358",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065358",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-26T19:18:49Z",
-    "timestamp": 1798312729,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
-    "url": "https://chinatter.com/p/weibo-5380508830925115/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065316",
-    "source": "chinatter.com",
-    "date": "2026-12-26T19:15:52Z",
-    "timestamp": 1798312552,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Kray: An open-source K8s CLI for AI agents",
-    "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
-    "discussion_url": "https://news.ycombinator.com/item?id=51065054",
-    "source": "groundcover.com",
-    "date": "2026-12-26T18:57:25Z",
-    "timestamp": 1798311445,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "We Read the Robots Files of 1k Sites. Even ChatGPT Locks Out AI Crawlers",
-    "url": "https://newscompass.live/we-read-the-robots-files-of-the-1000-biggest-sites-even-chatgpt-locks-out-ai-crawlers/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51062935",
-    "source": "newscompass.live",
-    "date": "2026-12-26T16:23:14Z",
-    "timestamp": 1798302194,
-    "category": "Physical AI"
   },
   {
     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
