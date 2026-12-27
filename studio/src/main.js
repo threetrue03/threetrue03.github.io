@@ -1,4 +1,5 @@
 import { parse } from 'yaml';
+import { requiresSourceMode } from './markdown-mode.js';
 import '../../assets/js/site-theme.js';
 import './style.css';
 
@@ -16,7 +17,6 @@ const toolbar = get('toggle-source');
 const notice = get('notice');
 const list = get('drafts');
 const commentsPath = new URLSearchParams(location.search).get('comment');
-const complexMarkdown = /<\/?[a-z!][^>]*>|\{[%{]|^\s*\{:[^}]*\}/im;
 let rich;
 let sourceMode = false;
 let swapping = false;
@@ -60,7 +60,7 @@ function show(message = '', error = false) {
 function setBusy(value) {
   busy = value;
   for (const control of [
-    ...Object.values(controls), source, toolbar, get('save'), get('publish'), get('import'), get('new-topic'),
+    ...Object.values(controls), source, toolbar, get('toggle-inline-code'), get('save'), get('publish'), get('import'), get('new-topic'),
     get('new-note'), get('notes-tab'), get('comments-tab'), get('logout'),
   ]) control.disabled = value;
   rich?.setReadonly(value);
@@ -111,6 +111,7 @@ function setSourceMode(enabled) {
   sourceMode = enabled;
   source.hidden = !enabled;
   editor.hidden = enabled;
+  get('toggle-inline-code').hidden = enabled;
   toolbar.setAttribute('aria-pressed', String(enabled));
   toolbar.textContent = enabled ? '서식 편집' : 'Markdown 원문';
 }
@@ -126,7 +127,7 @@ function openDocument(draft) {
   }
   syncTopics(draft.category);
   source.value = draft.body;
-  const raw = complexMarkdown.test(draft.body);
+  const raw = requiresSourceMode(draft.body);
   setSourceMode(raw);
   if (!raw) loadRich(draft.body);
   get('save-state').textContent = draft.revision ? '초안 저장됨' : draft.path ? '게시된 글 편집' : '새 기술 노트';
@@ -356,8 +357,9 @@ async function openStudio() {
 
 for (const control of Object.values(controls)) control.addEventListener('input', markDirty);
 source.addEventListener('input', () => { active.body = source.value; markDirty(); });
+get('toggle-inline-code').addEventListener('click', () => rich?.toggleCode());
 toolbar.addEventListener('click', () => {
-  if (sourceMode && complexMarkdown.test(active.body)) {
+  if (sourceMode && requiresSourceMode(active.body)) {
     show('HTML이나 Jekyll 문법이 포함된 글은 Markdown 원문에서 수정할 수 있습니다.', true);
     return;
   }

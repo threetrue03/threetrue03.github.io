@@ -98,7 +98,10 @@
           </div>
           <div class="body-heading">
             <h2>본문</h2>
-            <button id="toggle-source" class="quiet" type="button" aria-pressed="false">Markdown 원문</button>
+            <div class="actions">
+              <button id="toggle-inline-code" class="quiet" type="button" title="Ctrl 또는 ⌘ + E" aria-keyshortcuts="Control+E Meta+E">인라인 코드</button>
+              <button id="toggle-source" class="quiet" type="button" aria-pressed="false">Markdown 원문</button>
+            </div>
           </div>
           <div id="rich-editor"></div>
           <label class="source-label" for="source" hidden>Markdown 원문</label>

@@ -69,7 +69,7 @@ input,select,textarea { width: 100%; min-width: 0; background: var(--surface); b
 .topic-actions { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 5px; }
 .body-heading { margin-top: 26px; }
 .source { font: 14px/1.65 var(--mono); resize: vertical; min-height: 380px; white-space: pre-wrap; }
-#rich-editor { min-height: 380px; overflow-wrap: anywhere; }
+#rich-editor { position: relative; min-height: 380px; overflow-wrap: anywhere; }
 #rich-editor .milkdown {
   --crepe-color-background: var(--paper); --crepe-color-on-background: var(--ink);
   --crepe-color-surface: var(--surface); --crepe-color-on-surface: var(--ink);
@@ -84,6 +84,15 @@ input,select,textarea { width: 100%; min-width: 0; background: var(--surface); b
 }
 #rich-editor .ProseMirror { min-height: 380px; padding: 12px 20px 24px 30px; }
 #rich-editor .milkdown pre { max-width: 100%; overflow: auto; }
+#rich-editor .milkdown-code-block .tools .language-button,
+#rich-editor .milkdown-code-block .tools .tools-button-group button { opacity: 1; }
+#rich-editor .milkdown-code-block .tools .language-button { min-height: 34px; border: 1px solid var(--line); }
+#rich-editor .milkdown-code-block .cm-editor { min-width: 0; }
+#rich-editor .milkdown-code-block .cm-scroller { overflow: auto; }
+.studio-slash-menu { position: absolute; z-index: 60; width: min(220px, 100%); max-height: min(270px, 45dvh); overflow: auto; padding: 4px; border: 1px solid var(--line); background: var(--surface); box-shadow: 0 12px 28px rgb(0 0 0 / 16%); }
+.studio-slash-menu [role="option"] { width: 100%; min-height: 34px; justify-content: flex-start; border: 0; padding: 5px 9px; background: transparent; font-size: 13px; }
+.studio-slash-menu [aria-selected="true"],.studio-slash-menu [role="option"]:hover { background: var(--accent-soft); }
+@media(pointer: coarse) { #rich-editor .milkdown-code-block .tools .language-button,.studio-slash-menu [role="option"] { min-height: 44px; } }
 .back { display: inline-block; margin-top: 15px; }
 .gate { width: min(720px,calc(100% - 32px)); padding: 62px 0 80px; margin: auto; }
 .gate h1 { margin: 14px 0; }
