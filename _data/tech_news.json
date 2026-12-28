@@ -1,156 +1,120 @@
 [
   {
-    "title": "Mistral Discovery Launches as Open AI Science Research Team",
-    "url": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078419",
-    "source": "emergent.sh",
-    "date": "2026-12-27T21:31:31Z",
-    "timestamp": 1798407091,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI agent automated low commission delivery app",
-    "url": "https://fairforkai.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078386",
-    "source": "fairforkai.com",
-    "date": "2026-12-27T21:26:48Z",
-    "timestamp": 1798406808,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "US AI Compute to More Than Quintuple by 2028",
-    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078365",
-    "source": "apollo.com",
-    "date": "2026-12-27T21:24:28Z",
-    "timestamp": 1798406668,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "EU refuses to surrender frontier AI race to US and China",
-    "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078278",
-    "source": "ft.com",
-    "date": "2026-12-27T21:16:11Z",
-    "timestamp": 1798406171,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Dolphin Emulator on their AI policy",
-    "url": "https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078163",
-    "source": "bsky.app",
-    "date": "2026-12-27T21:02:54Z",
-    "timestamp": 1798405374,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet",
-    "url": "https://arxiv.org/abs/2603.08163",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078084",
-    "source": "arxiv.org",
-    "date": "2026-12-27T20:53:01Z",
-    "timestamp": 1798404781,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The AI coding spectrum: 100 programmers and tech leaders, 7 positions",
-    "url": "https://haktandilber.github.io/ai-coding-spectrum-7-positions/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078069",
-    "source": "haktandilber.github.io",
-    "date": "2026-12-27T20:50:54Z",
-    "timestamp": 1798404654,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Congress \"can't keep up\" with all the AI bills",
-    "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-    "discussion_url": "https://news.ycombinator.com/item?id=51078037",
-    "source": "axios.com",
-    "date": "2026-12-27T20:47:29Z",
-    "timestamp": 1798404449,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The Fault Lines Under the AI Boom",
-    "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077872",
-    "source": "innerkore.com",
-    "date": "2026-12-27T20:29:06Z",
-    "timestamp": 1798403346,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI agents struggle to adapt in conversation",
-    "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077868",
-    "source": "mpg.de",
-    "date": "2026-12-27T20:28:47Z",
-    "timestamp": 1798403327,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Sentiment toward every AI lab except Google got worse over 3 years",
-    "url": "https://talk.safron.io/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077785",
-    "source": "talk.safron.io",
-    "date": "2026-12-27T20:22:12Z",
-    "timestamp": 1798402932,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Vortex86EX2 The two independent cores CPU with I/O configurable",
-    "url": "https://www.vortex86.com/products/Vortex86EX2",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077778",
-    "source": "vortex86.com",
-    "date": "2026-12-27T20:21:36Z",
-    "timestamp": 1798402896,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "You Had No Taste Before AI",
-    "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077529",
-    "source": "matthewsanabria.com",
-    "date": "2026-12-27T19:57:12Z",
-    "timestamp": 1798401432,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Using a Robot to run Instagram [video]",
-    "url": "https://media.ccc.de/v/40c3-3612-counter-automation-intelligence-identifying-humans-on-the-internet",
-    "discussion_url": "https://news.ycombinator.com/item?id=51077407",
-    "source": "media.ccc.de",
-    "date": "2026-12-27T19:44:16Z",
-    "timestamp": 1798400656,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Tyler Cowen: Humans and Robots Aren't Going to Get Along",
-    "url": "https://www.thefp.com/p/tyler-cowen-humans-and-robots-arent",
-    "discussion_url": "https://news.ycombinator.com/item?id=51076396",
-    "source": "thefp.com",
-    "date": "2026-12-27T17:58:27Z",
-    "timestamp": 1798394307,
-    "category": "Physical AI"
-  },
-  {
-    "title": "Radiance: Local AI inference engine for AMD GPUs",
-    "url": "https://git.stilldeadco.de/radiance/radiance-ro",
-    "discussion_url": "https://news.ycombinator.com/item?id=51076240",
-    "source": "git.stilldeadco.de",
-    "date": "2026-12-27T17:44:52Z",
-    "timestamp": 1798393492,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Ask HN: How do I create a website using BrowserGPU",
-    "url": "https://news.ycombinator.com/item?id=51076080",
-    "discussion_url": "https://news.ycombinator.com/item?id=51076080",
+    "title": "Ask HN: Where are all the AI driven cyberattacks?",
+    "url": "https://news.ycombinator.com/item?id=51082690",
+    "discussion_url": "https://news.ycombinator.com/item?id=51082690",
     "source": "news.ycombinator.com",
-    "date": "2026-12-27T17:28:24Z",
-    "timestamp": 1798392504,
+    "date": "2026-12-28T06:16:23Z",
+    "timestamp": 1798438583,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What does AI 2.0 look like?",
+    "url": "https://news.ycombinator.com/item?id=51082303",
+    "discussion_url": "https://news.ycombinator.com/item?id=51082303",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-28T05:26:04Z",
+    "timestamp": 1798435564,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Trump will not sign China AI chip bill but will let it become law",
+    "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081884",
+    "source": "reuters.com",
+    "date": "2026-12-28T04:31:51Z",
+    "timestamp": 1798432311,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "FFmpeg-over-IP: GPU accelerated transcoding over IP",
+    "url": "https://ffmpeg-over-ip.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081852",
+    "source": "ffmpeg-over-ip.com",
+    "date": "2026-12-28T04:28:13Z",
+    "timestamp": 1798432093,
     "category": "Computer Architecture"
+  },
+  {
+    "title": "Ask HN: Is there a GPL for AI training data?",
+    "url": "https://news.ycombinator.com/item?id=51081658",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081658",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-28T04:06:49Z",
+    "timestamp": 1798430809,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Western public opinion towards AI defined by distrust",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081504",
+    "source": "theguardian.com",
+    "date": "2026-12-28T03:48:02Z",
+    "timestamp": 1798429682,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+    "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081490",
+    "source": "windowscentral.com",
+    "date": "2026-12-28T03:46:30Z",
+    "timestamp": 1798429590,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
+    "url": "https://news.ycombinator.com/item?id=51081334",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081334",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-28T03:30:28Z",
+    "timestamp": 1798428628,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Meredith Whittaker explains risks of Agentic AI [video]",
+    "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081299",
+    "source": "youtube.com",
+    "date": "2026-12-28T03:25:45Z",
+    "timestamp": 1798428345,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
+    "url": "https://github.com/snowmoonml/snowmoonml",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081279",
+    "source": "github.com",
+    "date": "2026-12-28T03:24:17Z",
+    "timestamp": 1798428257,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What does your local LLM setup look like?",
+    "url": "https://news.ycombinator.com/item?id=51081027",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081027",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-28T02:54:36Z",
+    "timestamp": 1798426476,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+    "url": "https://www.vexov.app/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080737",
+    "source": "vexov.app",
+    "date": "2026-12-28T02:19:09Z",
+    "timestamp": 1798424349,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
+    "url": "https://news.ycombinator.com/item?id=51080572",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080572",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-28T02:00:00Z",
+    "timestamp": 1798423200,
+    "category": "Machine Learning"
   },
   {
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
