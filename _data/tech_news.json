@@ -1,120 +1,156 @@
 [
   {
-    "title": "Ask HN: Where are all the AI driven cyberattacks?",
-    "url": "https://news.ycombinator.com/item?id=51082690",
-    "discussion_url": "https://news.ycombinator.com/item?id=51082690",
+    "title": "Ask HN: What tools help with AI prompting?",
+    "url": "https://news.ycombinator.com/item?id=51095093",
+    "discussion_url": "https://news.ycombinator.com/item?id=51095093",
     "source": "news.ycombinator.com",
-    "date": "2026-12-28T06:16:23Z",
-    "timestamp": 1798438583,
+    "date": "2026-12-28T21:59:16Z",
+    "timestamp": 1798495156,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: What does AI 2.0 look like?",
-    "url": "https://news.ycombinator.com/item?id=51082303",
-    "discussion_url": "https://news.ycombinator.com/item?id=51082303",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-28T05:26:04Z",
-    "timestamp": 1798435564,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Trump will not sign China AI chip bill but will let it become law",
-    "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081884",
-    "source": "reuters.com",
-    "date": "2026-12-28T04:31:51Z",
-    "timestamp": 1798432311,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "FFmpeg-over-IP: GPU accelerated transcoding over IP",
-    "url": "https://ffmpeg-over-ip.com",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081852",
-    "source": "ffmpeg-over-ip.com",
-    "date": "2026-12-28T04:28:13Z",
-    "timestamp": 1798432093,
+    "title": "Bare-metal GPS: From Python to FPGA [video]",
+    "url": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094846",
+    "source": "media.ccc.de",
+    "date": "2026-12-28T21:43:04Z",
+    "timestamp": 1798494184,
     "category": "Computer Architecture"
   },
   {
-    "title": "Ask HN: Is there a GPL for AI training data?",
-    "url": "https://news.ycombinator.com/item?id=51081658",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081658",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-28T04:06:49Z",
-    "timestamp": 1798430809,
+    "title": "Day: The IBM Spread Report and the Origin of Computer Architecture",
+    "url": "https://hardcoresoftware.learningbyshipping.com/p/on-this-day-the-ibm-spread-report",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094637",
+    "source": "hardcoresoftware.learningbyshipping.com",
+    "date": "2026-12-28T21:28:48Z",
+    "timestamp": 1798493328,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "With robotaxis coming, London's black-cab drivers turn tour guide",
+    "url": "https://www.washingtonpost.com/world/2026/12/28/londons-cabbies-are-bracing-robotaxi-invasion/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094371",
+    "source": "washingtonpost.com",
+    "date": "2026-12-28T21:10:30Z",
+    "timestamp": 1798492230,
+    "category": "Physical AI"
+  },
+  {
+    "title": "LLM beats specialized scientific software",
+    "url": "https://twitter.com/BrainsAndTennis/status/2135968063904440360",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094277",
+    "source": "twitter.com",
+    "date": "2026-12-28T21:04:21Z",
+    "timestamp": 1798491861,
     "category": "Machine Learning"
   },
   {
-    "title": "Western public opinion towards AI defined by distrust",
-    "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081504",
-    "source": "theguardian.com",
-    "date": "2026-12-28T03:48:02Z",
-    "timestamp": 1798429682,
+    "title": "AI is becoming a second brain at the expense of your first one",
+    "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094216",
+    "source": "stackoverflow.blog",
+    "date": "2026-12-28T21:00:54Z",
+    "timestamp": 1798491654,
     "category": "Machine Learning"
   },
   {
-    "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-    "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081490",
-    "source": "windowscentral.com",
-    "date": "2026-12-28T03:46:30Z",
-    "timestamp": 1798429590,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
-    "url": "https://news.ycombinator.com/item?id=51081334",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081334",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-28T03:30:28Z",
-    "timestamp": 1798428628,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-    "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081299",
-    "source": "youtube.com",
-    "date": "2026-12-28T03:25:45Z",
-    "timestamp": 1798428345,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
-    "url": "https://github.com/snowmoonml/snowmoonml",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081279",
+    "title": "Open-source AI trading bot running rule-based strategies vs. the market",
+    "url": "https://github.com/RenwayAILab/automated-ai-trading-bot",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094188",
     "source": "github.com",
-    "date": "2026-12-28T03:24:17Z",
-    "timestamp": 1798428257,
+    "date": "2026-12-28T20:59:04Z",
+    "timestamp": 1798491544,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: What does your local LLM setup look like?",
-    "url": "https://news.ycombinator.com/item?id=51081027",
-    "discussion_url": "https://news.ycombinator.com/item?id=51081027",
+    "title": "LLMs compel us to do more and more, faster and faster, less and less well",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094140",
+    "source": "pnas.org",
+    "date": "2026-12-28T20:56:14Z",
+    "timestamp": 1798491374,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "RedClaw, an open-source red team for AI agents",
+    "url": "https://github.com/1clawAI/redclaw",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093775",
+    "source": "github.com",
+    "date": "2026-12-28T20:32:51Z",
+    "timestamp": 1798489971,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+    "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093726",
+    "source": "research.bioscope.ai",
+    "date": "2026-12-28T20:29:28Z",
+    "timestamp": 1798489768,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093486",
+    "source": "github.com",
+    "date": "2026-12-28T20:15:36Z",
+    "timestamp": 1798488936,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Ask HN: What are you building with LLM?",
+    "url": "https://news.ycombinator.com/item?id=51093465",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093465",
     "source": "news.ycombinator.com",
-    "date": "2026-12-28T02:54:36Z",
-    "timestamp": 1798426476,
+    "date": "2026-12-28T20:13:54Z",
+    "timestamp": 1798488834,
     "category": "Machine Learning"
   },
   {
-    "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
-    "url": "https://www.vexov.app/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51080737",
-    "source": "vexov.app",
-    "date": "2026-12-28T02:19:09Z",
-    "timestamp": 1798424349,
+    "title": "2026 was the year that AI changed security forever",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51092547",
+    "source": "arstechnica.com",
+    "date": "2026-12-28T19:08:57Z",
+    "timestamp": 1798484937,
     "category": "Machine Learning"
   },
   {
-    "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
-    "url": "https://news.ycombinator.com/item?id=51080572",
-    "discussion_url": "https://news.ycombinator.com/item?id=51080572",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-28T02:00:00Z",
-    "timestamp": 1798423200,
+    "title": "Hazardous Computation: a proposal for a public AI safety framework",
+    "url": "https://safebots.ai/hazardous.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51092466",
+    "source": "safebots.ai",
+    "date": "2026-12-28T19:03:58Z",
+    "timestamp": 1798484638,
     "category": "Machine Learning"
+  },
+  {
+    "title": "Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents",
+    "url": "https://arxiv.org/abs/2610.32578",
+    "discussion_url": "https://news.ycombinator.com/item?id=51092431",
+    "source": "arxiv.org",
+    "date": "2026-12-28T19:01:43Z",
+    "timestamp": 1798484503,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Did the Greeks believe in their robots? (2013) [pdf]",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DBC2382196660C31F8269227B05D883/S1750270513000079a.pdf/did_the_greeks_believe_in_their_robots.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=51085457",
+    "source": "cambridge.org",
+    "date": "2026-12-28T10:56:53Z",
+    "timestamp": 1798455413,
+    "category": "Physical AI"
+  },
+  {
+    "title": "Exploring CPU Caches",
+    "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51085152",
+    "source": "david.alvarezrosa.com",
+    "date": "2026-12-28T10:30:31Z",
+    "timestamp": 1798453831,
+    "category": "Computer Architecture"
   },
   {
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
@@ -132,15 +168,6 @@
     "source": "intel.com",
     "date": "2026-12-27T04:46:00Z",
     "timestamp": 1798346760,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-    "url": "https://github.com/MuhammadSadiyev/zllm",
-    "discussion_url": "https://news.ycombinator.com/item?id=51066020",
-    "source": "github.com",
-    "date": "2026-12-26T20:11:08Z",
-    "timestamp": 1798315868,
     "category": "Computer Architecture"
   }
 ]
