@@ -1,155 +1,182 @@
 [
   {
-    "title": "A Journey into Kernel Exploit Development in the LLM Era",
-    "url": "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108550",
-    "source": "phrack.org",
-    "date": "2026-12-29T19:26:08Z",
-    "timestamp": 1798572368,
-    "category": "Machine Learning"
+    "title": "Chinese GPU maker Moore Threads teases Lushan card with 50X more ray tracing",
+    "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+    "discussion_url": "https://news.ycombinator.com/item?id=51115149",
+    "source": "tomshardware.com",
+    "date": "2026-12-30T06:20:09Z",
+    "timestamp": 1798611609,
+    "category": "Computer Architecture"
   },
   {
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-    "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108399",
-    "source": "reuters.com",
-    "date": "2026-12-29T19:14:32Z",
-    "timestamp": 1798571672,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Someone may have proved part of the grand unified theory of mathematics with AI",
-    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108369",
-    "source": "the-decoder.com",
-    "date": "2026-12-29T19:13:08Z",
-    "timestamp": 1798571588,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-    "url": "https://github.com/Ixway-Labs/ixway",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108296",
-    "source": "github.com",
-    "date": "2026-12-29T19:07:27Z",
-    "timestamp": 1798571247,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Best Unified Memory Computers: Mini PCs, Laptops and Desktops for LLMs (2026)",
-    "url": "https://www.hardware-corner.net/computers-with-unified-memory/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108276",
-    "source": "hardware-corner.net",
-    "date": "2026-12-29T19:06:14Z",
-    "timestamp": 1798571174,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Linus Tech Tips: I Replaced a $6000 subscription with Local AI [video]",
-    "url": "https://www.youtube.com/watch?v=zjON__Yeak0",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108249",
-    "source": "youtube.com",
-    "date": "2026-12-29T19:04:12Z",
-    "timestamp": 1798571052,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "The great AI audit of medicine",
-    "url": "https://thedigger.co/p/inside-the-great-ai-audit-of-medicine",
-    "discussion_url": "https://news.ycombinator.com/item?id=51108155",
-    "source": "thedigger.co",
-    "date": "2026-12-29T18:59:06Z",
-    "timestamp": 1798570746,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Run DeepSeek v4.1 Flash on AMD Ryzen AI Max Pro 400 Series Agentic PCs",
-    "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107958",
-    "source": "amd.com",
-    "date": "2026-12-29T18:43:09Z",
-    "timestamp": 1798569789,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "A WebGPU hockey game made in Three.js",
-    "url": "https://twitter.com/AlexStLouis10/status/2137744869544395208",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107816",
+    "title": "Anthropic refused $100k refund to AI researcher",
+    "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114987",
     "source": "twitter.com",
-    "date": "2026-12-29T18:33:16Z",
-    "timestamp": 1798569196,
+    "date": "2026-12-30T05:54:05Z",
+    "timestamp": 1798610045,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Meta AI chief says AI will hollow out economy, uses slur in leaked talk",
+    "url": "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114863",
+    "source": "smh.com.au",
+    "date": "2026-12-30T05:35:01Z",
+    "timestamp": 1798608901,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Turing and LLMs",
+    "url": "https://andre.engineer/blog/turing-and-llms",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114802",
+    "source": "andre.engineer",
+    "date": "2026-12-30T05:25:06Z",
+    "timestamp": 1798608306,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI scribes linked to higher billing as some US patients get surprise bills",
+    "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114338",
+    "source": "thenextweb.com",
+    "date": "2026-12-30T04:23:40Z",
+    "timestamp": 1798604620,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114330",
+    "source": "cloud.google.com",
+    "date": "2026-12-30T04:22:57Z",
+    "timestamp": 1798604577,
     "category": "Computer Architecture"
   },
   {
-    "title": "Second patient undergoes robotic bowel cancer operation",
-    "url": "https://www.hellorayo.co.uk/greatest-hits/devon/news/devon-man-becomes-second-patient-in-the-world-to-undergo-a-new-robotic-procedure",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107524",
-    "source": "hellorayo.co.uk",
-    "date": "2026-12-29T18:10:09Z",
-    "timestamp": 1798567809,
-    "category": "Physical AI"
-  },
-  {
-    "title": "AI is getting crypto's regulatory straitjacket",
-    "url": "https://news.ycombinator.com/item?id=51107476",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107476",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-29T18:06:34Z",
-    "timestamp": 1798567594,
+    "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+    "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114328",
+    "source": "github.com",
+    "date": "2026-12-30T04:22:46Z",
+    "timestamp": 1798604566,
     "category": "Machine Learning"
   },
   {
-    "title": "Tracking how many GPUs China has",
-    "url": "https://github.com/ninjahawk/china-gpu-tracker",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107190",
-    "source": "github.com",
-    "date": "2026-12-29T17:46:33Z",
-    "timestamp": 1798566393,
+    "title": "List of mathematical discoveries made with artificial intelligence",
+    "url": "https://en.wikipedia.org/wiki/List_of_mathematical_discoveries_made_with_artificial_intelligence",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114324",
+    "source": "en.wikipedia.org",
+    "date": "2026-12-30T04:22:33Z",
+    "timestamp": 1798604553,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114290",
+    "source": "tomshardware.com",
+    "date": "2026-12-30T04:17:57Z",
+    "timestamp": 1798604277,
     "category": "Computer Architecture"
   },
   {
-    "title": "1X Neo Home Robot Begins Deliveries",
-    "url": "https://www.1x.tech/discover/1x-2026-update",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107175",
-    "source": "1x.tech",
-    "date": "2026-12-29T17:45:26Z",
-    "timestamp": 1798566326,
+    "title": "China's Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory",
+    "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114113",
+    "source": "techpowerup.com",
+    "date": "2026-12-30T03:50:56Z",
+    "timestamp": 1798602656,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Australian writer who won multiple literary prizes accused of wholesale AI use",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113876",
+    "source": "theguardian.com",
+    "date": "2026-12-30T03:18:31Z",
+    "timestamp": 1798600711,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113761",
+    "source": "theguardian.com",
+    "date": "2026-12-30T03:03:39Z",
+    "timestamp": 1798599819,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113632",
+    "source": "soullessmusic.com",
+    "date": "2026-12-30T02:47:06Z",
+    "timestamp": 1798598826,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+    "url": "https://github.com/Kaiyao-Ge/vg-api",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113247",
+    "source": "github.com",
+    "date": "2026-12-30T02:00:08Z",
+    "timestamp": 1798596008,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Expert predictions for what will happen with AI in 2027",
+    "url": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113209",
+    "source": "theconversation.com",
+    "date": "2026-12-30T01:55:28Z",
+    "timestamp": 1798595728,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Agents: A Bestiary of Our New Familiars",
+    "url": "https://www.science.org/doi/10.1126/science.aek9760",
+    "discussion_url": "https://news.ycombinator.com/item?id=51113206",
+    "source": "science.org",
+    "date": "2026-12-30T01:55:24Z",
+    "timestamp": 1798595724,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "JokeBench – An open humor benchmark evaluating 6 LLMs on 904 jokes",
+    "url": "https://amit.ampup.ai/p/can-machines-write-jokes",
+    "discussion_url": "https://news.ycombinator.com/item?id=51112857",
+    "source": "amit.ampup.ai",
+    "date": "2026-12-30T01:15:06Z",
+    "timestamp": 1798593306,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "What a Robot Does with a Billion Tokens a Day",
+    "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion",
+    "discussion_url": "https://news.ycombinator.com/item?id=51112464",
+    "source": "whattotelltherobot.com",
+    "date": "2026-12-30T00:25:17Z",
+    "timestamp": 1798590317,
     "category": "Physical AI"
   },
   {
-    "title": "AI will listen to us–and record what we say–almost all the time in the future",
-    "url": "https://fortune.com/2026/12/28/otter-ai-will-listen-to-us-and-record-what-we-say-in-the-future/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51107078",
-    "source": "fortune.com",
-    "date": "2026-12-29T17:39:07Z",
-    "timestamp": 1798565947,
-    "category": "Machine Learning"
+    "title": "Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second",
+    "url": "https://www.gizmoweek.com/gpu-c-compiler/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51111942",
+    "source": "gizmoweek.com",
+    "date": "2026-12-29T23:35:13Z",
+    "timestamp": 1798587313,
+    "category": "Computer Architecture"
   },
   {
-    "title": "AI Application Security Checklist: 59 Checks by Maturity Level – Konvu",
-    "url": "https://konvu.com/checklists/ai-application-security",
-    "discussion_url": "https://news.ycombinator.com/item?id=51106982",
-    "source": "konvu.com",
-    "date": "2026-12-29T17:32:53Z",
-    "timestamp": 1798565573,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "What if you could send your AI agent on a mission?",
-    "url": "https://loadmission.com/blog/send-your-ai-agent-on-a-mission",
-    "discussion_url": "https://news.ycombinator.com/item?id=51106835",
-    "source": "loadmission.com",
-    "date": "2026-12-29T17:22:15Z",
-    "timestamp": 1798564935,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Frisco – Eye-tracking glasses as an input to LLMs",
-    "url": "https://github.com/M4THYOU/frisco",
-    "discussion_url": "https://news.ycombinator.com/item?id=51106479",
-    "source": "github.com",
-    "date": "2026-12-29T17:00:18Z",
-    "timestamp": 1798563618,
+    "title": "Mundus: World’s first open-source 3D large world model that runs on a single GPU",
+    "url": "https://speridlabs.com/research/mundus",
+    "discussion_url": "https://news.ycombinator.com/item?id=51111478",
+    "source": "speridlabs.com",
+    "date": "2026-12-29T22:55:27Z",
+    "timestamp": 1798584927,
     "category": "Computer Architecture"
   },
   {
@@ -159,15 +186,6 @@
     "source": "kantiai.com",
     "date": "2026-12-29T14:34:56Z",
     "timestamp": 1798554896,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
-    "url": "https://github.com/AmaLS367/AmaFloat",
-    "discussion_url": "https://news.ycombinator.com/item?id=51102408",
-    "source": "github.com",
-    "date": "2026-12-29T12:02:46Z",
-    "timestamp": 1798545766,
     "category": "Computer Architecture"
   },
   {
@@ -195,15 +213,6 @@
     "source": "github.com",
     "date": "2026-12-27T03:17:23Z",
     "timestamp": 1798341443,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
-    "url": "https://github.com/swipt-automation/Swipterm",
-    "discussion_url": "https://news.ycombinator.com/item?id=51067945",
-    "source": "github.com",
-    "date": "2026-12-26T23:11:07Z",
-    "timestamp": 1798326667,
     "category": "Computer Architecture"
   }
 ]
