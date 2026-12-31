@@ -1,146 +1,137 @@
 [
   {
-    "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
-    "url": "https://neargpu.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122505",
-    "source": "neargpu.com",
-    "date": "2026-12-30T18:51:41Z",
-    "timestamp": 1798656701,
+    "title": "Show HN: gpusc – GPU-Based Shader Compiler",
+    "url": "https://github.com/kevmo314/gpusc",
+    "discussion_url": "https://news.ycombinator.com/item?id=51129077",
+    "source": "github.com",
+    "date": "2026-12-31T05:39:32Z",
+    "timestamp": 1798695572,
     "category": "Computer Architecture"
   },
   {
-    "title": "Predictions for AI in 2027 by Mustafa Suleyman",
-    "url": "https://x.com/mustafasuleyman/article/2137942334503370810",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122391",
-    "source": "x.com",
-    "date": "2026-12-30T18:43:26Z",
-    "timestamp": 1798656206,
+    "title": "GRPO from scratch in PyTorch: 35%→57% on Countdown Dataset in 100 steps [video]",
+    "url": "https://www.youtube.com/watch?v=KvHfnQf_Rbc",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128509",
+    "source": "youtube.com",
+    "date": "2026-12-31T04:06:26Z",
+    "timestamp": 1798689986,
     "category": "Machine Learning"
   },
   {
-    "title": "Fleyai is an AI assistant that lives in cmd, PowerShell and any Linux terminal",
-    "url": "https://github.com/AnonimusShamshiAlex/fleyai-terminal",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122149",
+    "title": "Can you please stop selling me AI wrapper apps",
+    "url": "https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128437",
+    "source": "medium.com",
+    "date": "2026-12-31T03:56:20Z",
+    "timestamp": 1798689380,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+    "url": "https://github.com/eliyastein/prometheus.md",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128367",
     "source": "github.com",
-    "date": "2026-12-30T18:26:37Z",
-    "timestamp": 1798655197,
+    "date": "2026-12-31T03:46:33Z",
+    "timestamp": 1798688793,
     "category": "Machine Learning"
   },
   {
-    "title": "Meta and JuiceFS arrived at similar architectures for AI storage",
-    "url": "https://juicefs.com/en/blog/engineering/meta-ai-storage-architecture",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122081",
-    "source": "juicefs.com",
-    "date": "2026-12-30T18:19:59Z",
-    "timestamp": 1798654799,
+    "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
+    "url": "https://arxiv.org/abs/2612.46794",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128340",
+    "source": "arxiv.org",
+    "date": "2026-12-31T03:42:21Z",
+    "timestamp": 1798688541,
     "category": "Machine Learning"
   },
   {
-    "title": "Australian writer with multiple literary prizes in debut year accused of AI use",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122058",
-    "source": "theguardian.com",
-    "date": "2026-12-30T18:18:28Z",
-    "timestamp": 1798654708,
+    "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+    "url": "https://sgyal.ai/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128256",
+    "source": "sgyal.ai",
+    "date": "2026-12-31T03:31:53Z",
+    "timestamp": 1798687913,
     "category": "Machine Learning"
   },
   {
-    "title": "Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0",
-    "url": "https://darklight1.substack.com/p/the-peoples-web-clawing-back-the",
-    "discussion_url": "https://news.ycombinator.com/item?id=51122024",
-    "source": "darklight1.substack.com",
-    "date": "2026-12-30T18:15:16Z",
-    "timestamp": 1798654516,
-    "category": "Machine Learning"
+    "title": "Moore Threads S180 GPU touts RTX 5080-class performance with 96GB of VRAM",
+    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128152",
+    "source": "tomshardware.com",
+    "date": "2026-12-31T03:17:39Z",
+    "timestamp": 1798687059,
+    "category": "Computer Architecture"
   },
   {
-    "title": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
-    "url": "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121971",
-    "source": "github.com",
-    "date": "2026-12-30T18:11:07Z",
-    "timestamp": 1798654267,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "SpaceX covertly used Anthropic AI to train Grok",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121955",
-    "source": "nytimes.com",
-    "date": "2026-12-30T18:09:34Z",
-    "timestamp": 1798654174,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I beat a $10M startup at their own game – Optimizing my own LLM",
-    "url": "https://internetguy.dev/smoltrino.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121764",
-    "source": "internetguy.dev",
-    "date": "2026-12-30T17:53:30Z",
-    "timestamp": 1798653210,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
-    "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121742",
-    "source": "euronews.com",
-    "date": "2026-12-30T17:51:07Z",
-    "timestamp": 1798653067,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "AI will come for historians just as it's come for coders and mathematicians",
-    "url": "https://mansubat.com/1173",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121640",
-    "source": "mansubat.com",
-    "date": "2026-12-30T17:43:15Z",
-    "timestamp": 1798652595,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-    "url": "https://news.ycombinator.com/item?id=51121498",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121498",
+    "title": "Tell HN: I'm sick of the AI witch hunters",
+    "url": "https://news.ycombinator.com/item?id=51128066",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128066",
     "source": "news.ycombinator.com",
-    "date": "2026-12-30T17:32:29Z",
-    "timestamp": 1798651949,
+    "date": "2026-12-31T03:07:00Z",
+    "timestamp": 1798686420,
     "category": "Machine Learning"
   },
   {
-    "title": "Reinforcement Learning in Language Models",
-    "url": "https://neupaneaayush.com.np/post.html?p=reinforcement-learning-in-language-models",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121496",
-    "source": "neupaneaayush.com.np",
-    "date": "2026-12-30T17:32:21Z",
-    "timestamp": 1798651941,
+    "title": "Chinese vs. Western interpretations of AI safety [video]",
+    "url": "https://www.youtube.com/watch?v=4f1M99meWOo",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127806",
+    "source": "youtube.com",
+    "date": "2026-12-31T02:29:59Z",
+    "timestamp": 1798684199,
     "category": "Machine Learning"
   },
   {
-    "title": "OpenBSD ARM64",
-    "url": "https://www.openbsd.org/arm64.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51121133",
-    "source": "openbsd.org",
-    "date": "2026-12-30T17:03:14Z",
-    "timestamp": 1798650194,
-    "category": "Computer Architecture"
+    "title": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
+    "url": "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127766",
+    "source": "momandpop.network",
+    "date": "2026-12-31T02:24:23Z",
+    "timestamp": 1798683863,
+    "category": "Machine Learning"
   },
   {
-    "title": "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World",
-    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
-    "discussion_url": "https://news.ycombinator.com/item?id=51120105",
-    "source": "robotics.xiaomi.com",
-    "date": "2026-12-30T15:38:41Z",
-    "timestamp": 1798645121,
-    "category": "Physical AI"
+    "title": "OpenFactory by Agently: the open standard for AI factories",
+    "url": "https://openfactory.agently.dev/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127668",
+    "source": "openfactory.agently.dev",
+    "date": "2026-12-31T02:13:21Z",
+    "timestamp": 1798683201,
+    "category": "Machine Learning"
   },
   {
-    "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-    "url": "https://github.com/Kaiyao-Ge/vg-api",
-    "discussion_url": "https://news.ycombinator.com/item?id=51113247",
+    "title": "South Korea approves funding for public-private frontier AI company",
+    "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127666",
+    "source": "koreajoongangdaily.com",
+    "date": "2026-12-31T02:12:15Z",
+    "timestamp": 1798683135,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+    "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127319",
+    "source": "nbcnews.com",
+    "date": "2026-12-31T01:32:55Z",
+    "timestamp": 1798680775,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+    "url": "https://github.com/Hilo-Inc/ai-cli-usage",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127221",
     "source": "github.com",
-    "date": "2026-12-30T02:00:08Z",
-    "timestamp": 1798596008,
+    "date": "2026-12-31T01:20:17Z",
+    "timestamp": 1798680017,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Raytraced soft shadows for Area Lights in WebGPU",
+    "url": "https://marcofuga.ro/articles/raytraced-soft-shadows-for-area-light-in-webgpu/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125180",
+    "source": "marcofuga.ro",
+    "date": "2026-12-30T22:08:01Z",
+    "timestamp": 1798668481,
     "category": "Computer Architecture"
   },
   {
@@ -159,24 +150,6 @@
     "source": "github.com",
     "date": "2026-12-27T22:56:12Z",
     "timestamp": 1798412172,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51075712",
-    "source": "chunkofcoal.com",
-    "date": "2026-12-27T16:51:00Z",
-    "timestamp": 1798390260,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-    "url": "https://github.com/everettjf/PocketNT",
-    "discussion_url": "https://news.ycombinator.com/item?id=51069843",
-    "source": "github.com",
-    "date": "2026-12-27T03:17:23Z",
-    "timestamp": 1798341443,
     "category": "Computer Architecture"
   }
 ]
