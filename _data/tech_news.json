@@ -1,146 +1,200 @@
 [
   {
-    "title": "Modders unlock disabled CUDA cores on Nvidia GeForce RTX 40 GPUs",
-    "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137619",
-    "source": "videocardz.com",
-    "date": "2026-12-31T19:27:51Z",
-    "timestamp": 1798745271,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137617",
+    "title": "Gigs, AI and the hellish job hunt in today's San Francisco",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+    "discussion_url": "https://news.ycombinator.com/item?id=51143477",
     "source": "theguardian.com",
-    "date": "2026-12-31T19:27:22Z",
-    "timestamp": 1798745242,
+    "date": "2027-01-01T06:05:29Z",
+    "timestamp": 1798783529,
     "category": "Machine Learning"
   },
   {
-    "title": "Prepping for the AI Hackening",
-    "url": "https://economistwritingeveryday.com/2026/12/31/prepping-for-the-ai-hackening/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137398",
-    "source": "economistwritingeveryday.com",
-    "date": "2026-12-31T19:12:52Z",
-    "timestamp": 1798744372,
+    "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+    "url": "https://bsdproof.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51143237",
+    "source": "bsdproof.com",
+    "date": "2027-01-01T05:24:21Z",
+    "timestamp": 1798781061,
     "category": "Machine Learning"
   },
   {
-    "title": "Why long until there are advertisements between AI prompts?",
-    "url": "https://news.ycombinator.com/item?id=51137387",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137387",
-    "source": "news.ycombinator.com",
-    "date": "2026-12-31T19:11:43Z",
-    "timestamp": 1798744303,
+    "title": "AI Predictions for Software Development in 2027",
+    "url": "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142997",
+    "source": "everydev.ai",
+    "date": "2027-01-01T04:46:55Z",
+    "timestamp": 1798778815,
     "category": "Machine Learning"
   },
   {
-    "title": "Travis Kalanick – An AI Bill of Rights",
-    "url": "https://twitter.com/travisk/status/2137593864391152126",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137328",
-    "source": "twitter.com",
-    "date": "2026-12-31T19:08:13Z",
-    "timestamp": 1798744093,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Can LLMs write correct real-time schedulers? 1.2M tests later",
-    "url": "https://arxiv.org/abs/2612.47509",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137318",
-    "source": "arxiv.org",
-    "date": "2026-12-31T19:07:33Z",
-    "timestamp": 1798744053,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
-    "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51137031",
-    "source": "reuters.com",
-    "date": "2026-12-31T18:45:15Z",
-    "timestamp": 1798742715,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
-    "url": "https://github.com/fritzpaz/agent-web-ranker",
-    "discussion_url": "https://news.ycombinator.com/item?id=51136936",
-    "source": "github.com",
-    "date": "2026-12-31T18:38:48Z",
-    "timestamp": 1798742328,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "DDR5 AI Autorouter",
-    "url": "https://github.com/PureEngineering/coppercompiler-outputs",
-    "discussion_url": "https://news.ycombinator.com/item?id=51136467",
-    "source": "github.com",
-    "date": "2026-12-31T18:10:37Z",
-    "timestamp": 1798740637,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-    "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
-    "discussion_url": "https://news.ycombinator.com/item?id=51136429",
-    "source": "theconversation.com",
-    "date": "2026-12-31T18:08:16Z",
-    "timestamp": 1798740496,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Position w/o Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-    "url": "https://arxiv.org/abs/2612.41896",
-    "discussion_url": "https://news.ycombinator.com/item?id=51135886",
-    "source": "arxiv.org",
-    "date": "2026-12-31T17:32:07Z",
-    "timestamp": 1798738327,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Pump–Local AI Memory and CLI Engine in Blood and Apple Metal",
-    "url": "https://github.com/seedmonkey/pump",
-    "discussion_url": "https://news.ycombinator.com/item?id=51135817",
-    "source": "github.com",
-    "date": "2026-12-31T17:27:32Z",
-    "timestamp": 1798738052,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
-    "url": "https://sciencesignals.com/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51135653",
-    "source": "sciencesignals.com",
-    "date": "2026-12-31T17:14:38Z",
-    "timestamp": 1798737278,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Winc – A Fast, CPU-Rendered Code Editor Written in Rust",
-    "url": "https://winc.si/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51134861",
-    "source": "winc.si",
-    "date": "2026-12-31T16:20:44Z",
-    "timestamp": 1798734044,
-    "category": "Computer Architecture"
-  },
-  {
-    "title": "Worldc a \"compiler\" for generating Isaac environments",
-    "url": "https://github.com/SheepSeb/worldc",
-    "discussion_url": "https://news.ycombinator.com/item?id=51133821",
-    "source": "github.com",
-    "date": "2026-12-31T15:11:35Z",
-    "timestamp": 1798729895,
+    "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+    "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142955",
+    "source": "philosophicalasides.blogspot.com",
+    "date": "2027-01-01T04:39:29Z",
+    "timestamp": 1798778369,
     "category": "Physical AI"
   },
   {
-    "title": "Nvidia VA-API driver adds zero-copy decoding without CUDA",
-    "url": "https://github.com/elFarto/nvidia-vaapi-driver/releases/tag/UD-v0.0.1.alpha",
-    "discussion_url": "https://news.ycombinator.com/item?id=51133763",
+    "title": "Dyalith: Open-source pure-Rust, zero-CUDA GPU inference for Volta and Blackwell",
+    "url": "https://github.com/dyalith/dyalith",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142851",
     "source": "github.com",
-    "date": "2026-12-31T15:07:33Z",
-    "timestamp": 1798729653,
+    "date": "2027-01-01T04:25:21Z",
+    "timestamp": 1798777521,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Why AI Won't Kill Us by 2030, and Probably Ever",
+    "url": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142512",
+    "source": "skepticalpragmatist.substack.com",
+    "date": "2027-01-01T03:33:21Z",
+    "timestamp": 1798774401,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+    "url": "https://news.ycombinator.com/item?id=51142296",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142296",
+    "source": "news.ycombinator.com",
+    "date": "2027-01-01T03:03:39Z",
+    "timestamp": 1798772619,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Finding the training data your robot policy is missing",
+    "url": "https://rerun.com/blog/counterfactual-learning",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142107",
+    "source": "rerun.com",
+    "date": "2027-01-01T02:42:46Z",
+    "timestamp": 1798771366,
+    "category": "Physical AI"
+  },
+  {
+    "title": "A Review of the 2026 AI Predictions",
+    "url": "https://jonathannen.com/2026-ai-predictions-review/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142106",
+    "source": "jonathannen.com",
+    "date": "2027-01-01T02:42:43Z",
+    "timestamp": 1798771363,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "AI Ajax[video]",
+    "url": "https://www.youtube.com/watch?v=49tQU4oochw",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141816",
+    "source": "youtube.com",
+    "date": "2027-01-01T02:13:31Z",
+    "timestamp": 1798769611,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "New Local LLM Application for Windows and macOS",
+    "url": "https://aukenid.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141795",
+    "source": "aukenid.com",
+    "date": "2027-01-01T02:10:44Z",
+    "timestamp": 1798769444,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "url": "https://cozec.github.io/silentdiff/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141737",
+    "source": "cozec.github.io",
+    "date": "2027-01-01T02:03:56Z",
+    "timestamp": 1798769036,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Free AI Recommendations",
+    "url": "https://news.ycombinator.com/item?id=51141577",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141577",
+    "source": "news.ycombinator.com",
+    "date": "2027-01-01T01:46:10Z",
+    "timestamp": 1798767970,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141363",
+    "source": "vllm.ai",
+    "date": "2027-01-01T01:24:45Z",
+    "timestamp": 1798766685,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+    "url": "https://opengamemaster.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141341",
+    "source": "opengamemaster.com",
+    "date": "2027-01-01T01:22:38Z",
+    "timestamp": 1798766558,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Tetris on Sipeed Tang Primer 20K, with No CPU",
+    "url": "https://jayakody2000lk.blogspot.com/2026/12/tetris-on-sipeed-tang-primer-20k.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140889",
+    "source": "jayakody2000lk.blogspot.com",
+    "date": "2027-01-01T00:39:32Z",
+    "timestamp": 1798763972,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Coding Agents Are State-of-the-Art Computer Vision Models",
+    "url": "https://code-vision-model.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140863",
+    "source": "code-vision-model.com",
+    "date": "2027-01-01T00:36:57Z",
+    "timestamp": 1798763817,
+    "category": "Computer Vision"
+  },
+  {
+    "title": "DIY \"Mainframe\" computer with eight Z80 / Z180 CPUs [video]",
+    "url": "https://www.youtube.com/watch?v=izqHdwMnU7g",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140858",
+    "source": "youtube.com",
+    "date": "2027-01-01T00:36:39Z",
+    "timestamp": 1798763799,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Private single-GPU 70B and 30B MoE hosting via E8 lattice CUDA kernels",
+    "url": "https://greenaihosting.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140332",
+    "source": "greenaihosting.com",
+    "date": "2026-12-31T23:41:35Z",
+    "timestamp": 1798760495,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Show HN: SmartLanguage – Native Swift macOS input switcher (per-app, URL, docs)",
+    "url": "https://github.com/feihanwen/SmartLanguage",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139993",
+    "source": "github.com",
+    "date": "2026-12-31T23:08:21Z",
+    "timestamp": 1798758501,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Friends, IT Professionals, Countrymen – Lend Each GPUs",
+    "url": "https://news.ycombinator.com/item?id=51138993",
+    "discussion_url": "https://news.ycombinator.com/item?id=51138993",
+    "source": "news.ycombinator.com",
+    "date": "2026-12-31T21:25:52Z",
+    "timestamp": 1798752352,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+    "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51138525",
+    "source": "jeffgeerling.com",
+    "date": "2026-12-31T20:43:18Z",
+    "timestamp": 1798749798,
     "category": "Computer Architecture"
   },
   {
@@ -151,14 +205,5 @@
     "date": "2026-12-30T14:51:36Z",
     "timestamp": 1798642296,
     "category": "Physical AI"
-  },
-  {
-    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-    "url": "https://github.com/kklemon/gpucc",
-    "discussion_url": "https://news.ycombinator.com/item?id=51079151",
-    "source": "github.com",
-    "date": "2026-12-27T22:56:12Z",
-    "timestamp": 1798412172,
-    "category": "Computer Architecture"
   }
 ]
