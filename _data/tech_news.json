@@ -1,92 +1,146 @@
 [
   {
-    "title": "AI Against Institutions",
-    "url": "https://matthewbilyeu.com/blog/2027-01-01/ai-against-institutions",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150998",
-    "source": "matthewbilyeu.com",
-    "date": "2027-01-01T19:28:49Z",
-    "timestamp": 1798831729,
+    "title": "AI Companies Face Backlash over Mishandling of User Data",
+    "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156886",
+    "source": "wsj.com",
+    "date": "2027-01-02T06:06:32Z",
+    "timestamp": 1798869992,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-    "url": "https://github.com/molarmuaz/SkillForum",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150679",
+    "title": "Paul Krugman talking with Gary Gensler about the economic risks of AI and more",
+    "url": "https://paulkrugman.substack.com/p/talking-with-gary-gensler",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156772",
+    "source": "paulkrugman.substack.com",
+    "date": "2027-01-02T05:47:12Z",
+    "timestamp": 1798868832,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Incoming US House speaker Jeffries urges AI pause",
+    "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156623",
+    "source": "reuters.com",
+    "date": "2027-01-02T05:25:40Z",
+    "timestamp": 1798867540,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Replacing Faster-Whisper with Parakeet TDT 0.6B on CPU (0.68x to 0.08x p95 RTF)",
+    "url": "https://framehold.app/notes/parakeet-cpu-asr/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156208",
+    "source": "framehold.app",
+    "date": "2027-01-02T04:14:22Z",
+    "timestamp": 1798863262,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "This permit, common for dry cleaners, is now being used to build AI power plants",
+    "url": "https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156058",
+    "source": "floodlightnews.org",
+    "date": "2027-01-02T03:52:02Z",
+    "timestamp": 1798861922,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: A CUDA and Vulkan 3D CFD Multiphysics",
+    "url": "https://github.com/tsun3doku/ParaMetal",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156035",
     "source": "github.com",
-    "date": "2027-01-01T19:05:00Z",
-    "timestamp": 1798830300,
+    "date": "2027-01-02T03:48:19Z",
+    "timestamp": 1798861699,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "Stripping PNG and JPEG AI metadata losslessly in pure Node.js (zero deps)",
+    "url": "https://github.com/dtxc0546/ai-label-eraser",
+    "discussion_url": "https://news.ycombinator.com/item?id=51155989",
+    "source": "github.com",
+    "date": "2027-01-02T03:42:08Z",
+    "timestamp": 1798861328,
     "category": "Machine Learning"
   },
   {
-    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
-    "url": "https://www.local.link",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150652",
-    "source": "local.link",
-    "date": "2027-01-01T19:03:23Z",
-    "timestamp": 1798830203,
+    "title": "Reasons to be optimistic about software engineering and AI",
+    "url": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51155421",
+    "source": "seangoedecke.com",
+    "date": "2027-01-02T02:28:11Z",
+    "timestamp": 1798856891,
     "category": "Machine Learning"
   },
   {
-    "title": "China's Draft Artificial Intelligence Law (English Translation)",
-    "url": "https://charlesmok.substack.com/p/the-released-draft-of-the-artificial",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150456",
-    "source": "charlesmok.substack.com",
-    "date": "2027-01-01T18:51:33Z",
-    "timestamp": 1798829493,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Are LLMs aware that they're being trained using RL?",
-    "url": "https://news.ycombinator.com/item?id=51150359",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150359",
+    "title": "AI Has Dehumanized Me",
+    "url": "https://news.ycombinator.com/item?id=51154938",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154938",
     "source": "news.ycombinator.com",
-    "date": "2027-01-01T18:44:54Z",
-    "timestamp": 1798829094,
+    "date": "2027-01-02T01:28:29Z",
+    "timestamp": 1798853309,
     "category": "Machine Learning"
   },
   {
-    "title": "False god: Christian music charts are dominated by AI music",
-    "url": "https://theweek.com/culture-life/music/false-god-christian-music-charts-are-dominated-by-ai-music",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150300",
-    "source": "theweek.com",
-    "date": "2027-01-01T18:41:28Z",
-    "timestamp": 1798828888,
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154827",
+    "source": "simonwillison.net",
+    "date": "2027-01-02T01:14:47Z",
+    "timestamp": 1798852487,
     "category": "Machine Learning"
   },
   {
-    "title": "A spreadsheet of 1000 companies working on inference/training services for LLM's",
-    "url": "https://sfcontext.com/p/bjbjib8ASj8FgnN6gJAD4g",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150237",
-    "source": "sfcontext.com",
-    "date": "2027-01-01T18:36:54Z",
-    "timestamp": 1798828614,
+    "title": "A Brief History of Modern AI Systems",
+    "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154559",
+    "source": "abortretry.fail",
+    "date": "2027-01-02T00:45:13Z",
+    "timestamp": 1798850713,
     "category": "Machine Learning"
   },
   {
-    "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-    "url": "https://news.ycombinator.com/item?id=51150064",
-    "discussion_url": "https://news.ycombinator.com/item?id=51150064",
-    "source": "news.ycombinator.com",
-    "date": "2027-01-01T18:25:29Z",
-    "timestamp": 1798827929,
+    "title": "Show HN: Delta, ARM64 only experimental WASM runtime",
+    "url": "https://github.com/ziggy42/delta",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154340",
+    "source": "github.com",
+    "date": "2027-01-02T00:23:56Z",
+    "timestamp": 1798849436,
+    "category": "Computer Architecture"
+  },
+  {
+    "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+    "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154295",
+    "source": "mathoverflow.net",
+    "date": "2027-01-02T00:19:01Z",
+    "timestamp": 1798849141,
     "category": "Machine Learning"
   },
   {
-    "title": "Doing more with less in the age of AI",
-    "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
-    "discussion_url": "https://news.ycombinator.com/item?id=51149962",
-    "source": "paulox.net",
-    "date": "2027-01-01T18:19:56Z",
-    "timestamp": 1798827596,
+    "title": "AI labs hire outside safety auditors under White House accord",
+    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+    "discussion_url": "https://news.ycombinator.com/item?id=51153830",
+    "source": "semafor.com",
+    "date": "2027-01-01T23:34:53Z",
+    "timestamp": 1798846493,
     "category": "Machine Learning"
   },
   {
-    "title": "Nvidia Woes Could Be Forgotten in 2027 – All IT Needs to Do Is Release New GPUs",
-    "url": "https://stockduty.xyz/signals/gdelt_nvidia_woes_could_be_forgotten_in_2027_a_aabbefe1",
-    "discussion_url": "https://news.ycombinator.com/item?id=51149416",
-    "source": "stockduty.xyz",
-    "date": "2027-01-01T17:41:41Z",
-    "timestamp": 1798825301,
+    "title": "AI is destroying the UK job market, programming roles among the most impacted",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+    "discussion_url": "https://news.ycombinator.com/item?id=51153440",
+    "source": "tomshardware.com",
+    "date": "2027-01-01T22:59:05Z",
+    "timestamp": 1798844345,
+    "category": "Machine Learning"
+  },
+  {
+    "title": "Show HN: SmartQueue – a personal GPU job scheduler for your Mac, in Rust",
+    "url": "https://github.com/drshy-org/smartqueue",
+    "discussion_url": "https://news.ycombinator.com/item?id=51152207",
+    "source": "github.com",
+    "date": "2027-01-01T21:07:51Z",
+    "timestamp": 1798837671,
     "category": "Computer Architecture"
   },
   {
@@ -99,42 +153,6 @@
     "category": "Computer Architecture"
   },
   {
-    "title": "New center for light-based artificial intelligence",
-    "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
-    "discussion_url": "https://news.ycombinator.com/item?id=51149133",
-    "source": "mpl.mpg.de",
-    "date": "2027-01-01T17:22:34Z",
-    "timestamp": 1798824154,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "GLD-LLM 350M at 15.6B tokens: beating GPT-NL 26B on SQuAD-NL",
-    "url": "https://casimirlab.nl/progress-350m-15b",
-    "discussion_url": "https://news.ycombinator.com/item?id=51148559",
-    "source": "casimirlab.nl",
-    "date": "2027-01-01T16:38:39Z",
-    "timestamp": 1798821519,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Show HN: Agent flows that make AI work more predictable",
-    "url": "https://github.com/dockazor/agent-presets",
-    "discussion_url": "https://news.ycombinator.com/item?id=51148539",
-    "source": "github.com",
-    "date": "2027-01-01T16:36:53Z",
-    "timestamp": 1798821413,
-    "category": "Machine Learning"
-  },
-  {
-    "title": "Qubes virtio-GPU Technical Preview",
-    "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-    "discussion_url": "https://news.ycombinator.com/item?id=51148107",
-    "source": "forum.qubes-os.org",
-    "date": "2027-01-01T16:00:34Z",
-    "timestamp": 1798819234,
-    "category": "Computer Architecture"
-  },
-  {
     "title": "DINO.mp4: A tiny vision model compiled to H.264",
     "url": "https://github.com/dimentary/dino-mp4",
     "discussion_url": "https://news.ycombinator.com/item?id=51147777",
@@ -144,13 +162,13 @@
     "category": "Computer Vision"
   },
   {
-    "title": "gpu-486: A PC that runs in a Vulkan compute shader",
-    "url": "https://github.com/theblazehen/gpu-486",
-    "discussion_url": "https://news.ycombinator.com/item?id=51147265",
-    "source": "github.com",
-    "date": "2027-01-01T14:34:16Z",
-    "timestamp": 1798814056,
-    "category": "Computer Architecture"
+    "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+    "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142955",
+    "source": "philosophicalasides.blogspot.com",
+    "date": "2027-01-01T04:39:29Z",
+    "timestamp": 1798778369,
+    "category": "Physical AI"
   },
   {
     "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
